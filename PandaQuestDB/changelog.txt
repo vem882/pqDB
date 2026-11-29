@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.835
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,808 NPCs, 11 objects
+- npc 72349 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+
 0.2.834
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,807 NPCs, 11 objects
 - npc 68353 - Jungle Strider - updated
@@ -125,8 +130,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 71065 - Taran Zhu - updated
   - NPC title added (Lord of the Shado-Pan)
   - NPC level added (92)
-
-0.2.824
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,768 NPCs, 11 objects
-- npc 69002 - Warlord Bloodhilt - updated
-  - NPC level added (90)
