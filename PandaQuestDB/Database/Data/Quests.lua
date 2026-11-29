@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.15.0+v1.1.6 (MoP database + corrections from QuestieDB 1.1.6). DO NOT EDIT.
--- Built: 2026-11-26T00:08:46Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.16.0+v1.1.7 (MoP database + corrections from QuestieDB 1.1.7). DO NOT EDIT.
+-- Built: 2026-11-29T02:10:15Z. Schema version 1.
 -- Format: ns.Data.quests is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- questKeys schema (36 fields). Load with loadstring(ns.Data.quests)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -3293,7 +3293,7 @@ ns.Data.quests = [=[return {
 [8242] = {"Restoring Fiery Flux Supplies via Heavy Leather",nil,{{14624}},45,60,0,nil,nil,nil,{nil,nil,{{18944},{4234},{3857}}},nil,nil,{7722},nil,nil,nil,51,nil,nil,{59,3000},nil,nil,16384,1,nil,{{59,2}}},
 [8243] = {"Zanza's Potent Potables",{{14921}},{{14921}},58,60,0,nil,nil,nil,{nil,nil,{{19858}},{270,21000}},nil,nil,nil,nil,nil,nil,1977,nil,{270,21000},nil,nil,nil,nil,1},
 [8246] = {"Signets of the Zandalar",{{14921}},{{14921}},58,60,0,nil,nil,nil,{nil,nil,{{19858}},{270,42000}},nil,nil,{8196},nil,nil,nil,1977,nil,{270,42000},nil,nil,nil,8,1},
-[8249] = {"Junkboxes Needed",{{7323}},{{7323}},50,60,0,0,nil,nil,{nil,nil,{{16885}}},nil,nil,nil,nil,nil,nil,-162,nil,nil,nil,nil,nil,8,1,nil,{{70,-3},{349,3}}},
+[8249] = {"Junkboxes Needed",{{7323}},{{7323}},50,60,0,0,nil,nil,{nil,nil,{{16885}}},nil,nil,nil,nil,nil,nil,36,nil,nil,nil,nil,nil,8,1,nil,{{70,-3},{349,3}}},
 [8250] = {"Magecraft",{{331,3047,4567,7311,7312,16652,17513}},{{8395}},50,52,0,128,{"Seek out Sanath Lim-yo and gain passage to see Archmage Xylem."},nil,nil,nil,nil,nil,nil,nil,nil,-161,nil,nil,nil,nil,nil,16384},
 [8251] = {"Magic Dust",nil,{{8379}},50,52,0,128,{"Bring 10 Glittering Dust to Archmage Xylem."},nil,{nil,nil,{{20028}}},nil,nil,{},nil,nil,nil,-161,nil,nil,nil,nil,8252,16384},
 [8252] = {"The Siren's Coral",nil,{{8379}},50,52,0,128,{"Collect 6 Enchanted Coral and return them to Archmage Xylem."},nil,{nil,nil,{{20029}}},nil,nil,{8251},nil,nil,nil,-161,nil,nil,nil,nil,8253,16384},
