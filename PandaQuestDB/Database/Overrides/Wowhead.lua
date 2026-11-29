@@ -83358,6 +83358,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5805,
         },
+        [66745] = {spawns = {[6134] = {{16, 63.6}, {17.4, 63}}}, zoneID = 6134},
         [66975] = {spawns = {[5840] = {{84.8, 67}}}, zoneID = 5840},
         [67386] = {maxLevel = 90, minLevel = 90},
         [67387] = {rank = 0, subName = "Chief Architect of Gnomish Engineering"},
