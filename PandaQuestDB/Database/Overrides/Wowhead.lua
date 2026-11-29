@@ -80419,6 +80419,7 @@ ns.Overrides.wowhead = {
             zoneID = 1497,
         },
         [31638] = {spawns = {[85] = {{50.6, 69.8}, {51.6, 70.2}}}, zoneID = 85},
+        [31649] = {spawns = {[85] = {{61.8, 62.4}, {61.8, 62.6}}}, zoneID = 85},
         [31650] = {
             spawns = {
                 [85] = {{61.8, 62.4}, {61.8, 62.6}, {61.8, 64.4}, {61.8, 64.8}},
@@ -83432,6 +83433,7 @@ ns.Overrides.wowhead = {
         [68125] = {subName = "Head of Megaera"},
         [68126] = {maxLevel = 90, minLevel = 90, subName = "Reliquary"},
         [68128] = {maxLevel = 90, minLevel = 90, subName = "The Metal Brewmaster"},
+        [68129] = {maxLevel = 90, minLevel = 90},
         [68130] = {maxLevel = 9999, minLevel = 9999},
         [68150] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68162] = {subName = "Head of Megaera"},
