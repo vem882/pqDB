@@ -83800,6 +83800,7 @@ ns.Overrides.wowhead = {
         [72254] = {maxLevel = 90, minLevel = 90},
         [72302] = {subName = "Leader of the Kirin Tor"},
         [72317] = {maxLevel = 90, minLevel = 90},
+        [72349] = {subName = "Warchief"},
         [72426] = {maxLevel = 90, minLevel = 90},
         [72429] = {subName = "Meat Vendor"},
         [72493] = {subName = "General Goods"},
