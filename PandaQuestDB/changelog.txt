@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.815
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,757 NPCs, 11 objects
+- npc 70475 - Sanofal - updated
+  - NPC title added (The Biting Wind)
+
 0.2.814
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,756 NPCs, 11 objects
 - npc 19566 - Nethergarde Advisor - updated
@@ -443,14 +448,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,581 NPCs, 9 objects
 - npc 11710 - Mirador - updated
   - coordinates: 2 spawn points added in Eastern Plaguelands
-
-0.2.804
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,580 NPCs, 9 objects
-- npc 25052 - Galley Chief Halumvorea - updated
-  - coordinates: 5 spawn points added in Azuremyst Isle
-  - coordinates: 3 spawn points added in Teldrassil
-  - coordinates: 2 spawn points added in Darkshore
-- npc 50338 - Nimble - updated
-  - coordinates: 15 spawn points added in The Jade Forest
-- npc 51256 - Knight-Lieutenant T'Maire Sydes - updated
-  - coordinates: 1 spawn point added in Stormwind City
