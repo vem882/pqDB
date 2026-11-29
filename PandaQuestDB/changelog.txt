@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.832
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,804 NPCs, 11 objects
+- npc 71825 - Foul Slime - updated
+  - NPC level added (90)
+
 0.2.831
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,803 NPCs, 11 objects
 - npc 73023 - Moori - updated
@@ -122,10 +127,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,766 NPCs, 11 objects
 - npc 68669 - S.H.A.R.K. Rocketeer - updated
   - NPC level added (90)
-
-0.2.821
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,765 NPCs, 11 objects
-- npc 69615 - Vereesa Windrunner - updated
-  - NPC title added (Alliance Assault Leader)
-- npc 69743 - Shan Bu - updated
-  - NPC level added (93)
