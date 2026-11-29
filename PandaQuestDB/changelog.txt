@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.825
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,770 NPCs, 11 objects
+- npc 69967 - Lucan Malory - updated
+  - NPC title added (Conquest Quartermaster)
+  - NPC level added (91)
+- npc 71065 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+  - NPC level added (92)
+
 0.2.824
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,768 NPCs, 11 objects
 - npc 69002 - Warlord Bloodhilt - updated
@@ -55,12 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,757 NPCs, 11 objects
 - npc 70475 - Sanofal - updated
   - NPC title added (The Biting Wind)
-
-0.2.814
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,756 NPCs, 11 objects
-- npc 19566 - Nethergarde Advisor - updated
-  - coordinates: 9 spawn points added in Blasted Lands
-- npc 71617 - Doris Chiltonius - updated
-  - NPC title added (Conquest Quartermaster)
-  - NPC level added (91)
-  - coordinates: 1 spawn point added in Kun-Lai Summit
