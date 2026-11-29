@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.816
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,759 NPCs, 11 objects
+- npc 31649 - Vol'jin - updated
+  - coordinates: 2 spawn points added in Tirisfal Glades
+- npc 68129 - Ashtongue Shaman - updated
+  - NPC level added (90)
+
 0.2.815
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,757 NPCs, 11 objects
 - npc 70475 - Sanofal - updated
@@ -443,8 +450,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 21 spawn points added in Shattrath City
 - npc 50746 - Bornix the Burrower - updated
   - coordinates: 2 spawn points added in Silithus
-
-0.2.805
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,581 NPCs, 9 objects
-- npc 11710 - Mirador - updated
-  - coordinates: 2 spawn points added in Eastern Plaguelands
