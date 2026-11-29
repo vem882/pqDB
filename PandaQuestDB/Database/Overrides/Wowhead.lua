@@ -83816,6 +83816,7 @@ ns.Overrides.wowhead = {
         [72939] = {maxLevel = 90, minLevel = 90, subName = "Shaman Trainer"},
         [73015] = {maxLevel = 90, minLevel = 90},
         [73017] = {maxLevel = 85, minLevel = 85},
+        [73023] = {maxLevel = 86, minLevel = 86, subName = "Lyalia's Pet"},
         [73061] = {subName = "Prince of Stormwind"},
         [73082] = {subName = "Celestial Tournament Host"},
         [73103] = {subName = "Warchief"},
