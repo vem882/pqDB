@@ -23911,6 +23911,11 @@ ns.Overrides.wowhead = {
                 "will set things in motion for us and inform Tyrande of our plans without alerting " ..
                 "Staghelm.\n\n<Malfurion sighs.>\n\nA fall from grace a thousand years in the making...",
         },
+        [8734] = {
+            description = "Tyrande will be notifed, mortal. Shan'do Stormrage has prepared me for this " ..
+                "contingency.\n\nNow you must venture to the Moonglade and speak with Remulos. He will " ..
+                "have further instruction as to the summoning of Eranikus.\n\nWe all wish you great luck.",
+        },
         [8735] = {
             description = "You must travel to the four dream portals of Azeroth. From each you must draw " ..
                 "a fragment of the Nightmare's corruption. The dragonkin that inhabit these areas will " ..
@@ -40294,6 +40299,12 @@ ns.Overrides.wowhead = {
             },
             zoneID = 28,
         },
+        [1860] = {
+            spawns = {[331] = {{25.2, 60.6}, {25.4, 60.4}, {25.6, 61}, {25.8, 61.6}, {25.8, 62.8}}},
+            zoneID = 331,
+        },
+        [1863] = {spawns = {[361] = {{44.8, 14}}, [440] = {{52.2, 27.8}}}, zoneID = 361},
+        [1871] = {spawns = {[10] = {{28, 30.6}, {28.4, 31.6}, {28.8, 31}, {28.8, 31.8}}}, zoneID = 10},
         [2540] = {
             spawns = {
                 [130] = {
