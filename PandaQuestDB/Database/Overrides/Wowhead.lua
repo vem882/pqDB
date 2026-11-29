@@ -83496,6 +83496,7 @@ ns.Overrides.wowhead = {
         [68669] = {maxLevel = 90, minLevel = 90},
         [68685] = {maxLevel = 90, minLevel = 90},
         [68687] = {subName = "Ranger General of the Silver Covenant"},
+        [68689] = {subName = "Leader of the Kirin Tor"},
         [68690] = {subName = "King of Stormwind"},
         [68691] = {subName = "Prince of Stormwind"},
         [68695] = {maxLevel = 90, minLevel = 90},
@@ -83586,6 +83587,7 @@ ns.Overrides.wowhead = {
         [70034] = {subName = "Jurassic Expedition"},
         [70048] = {maxLevel = 91, minLevel = 91},
         [70068] = {maxLevel = 93, minLevel = 93, subName = "The Unsullied"},
+        [70073] = {maxLevel = 92, minLevel = 92},
         [70100] = {maxLevel = 90, minLevel = 90},
         [70149] = {maxLevel = 86, minLevel = 86},
         [70160] = {subName = "Lord of the Shado-Pan"},
@@ -83683,6 +83685,7 @@ ns.Overrides.wowhead = {
         [72536] = {subName = "Proving Grounds Instructor"},
         [72549] = {maxLevel = 89, minLevel = 89},
         [72561] = {subName = "Banshee Queen"},
+        [72570] = {maxLevel = 90, minLevel = 90},
         [72695] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [72723] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [72758] = {
