@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.822
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,766 NPCs, 11 objects
+- npc 68669 - S.H.A.R.K. Rocketeer - updated
+  - NPC level added (90)
+
 0.2.821
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,765 NPCs, 11 objects
 - npc 69615 - Vereesa Windrunner - updated
@@ -59,8 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,753 NPCs, 11 objects
 - npc 68885 - Place Boomsticks Here! - updated
   - NPC level added (1)
-
-0.2.811
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,752 NPCs, 11 objects
-- npc 66745 - Hippocampus Mysticus - updated
-  - coordinates: 2 spawn points added in Krasarang Wilds
