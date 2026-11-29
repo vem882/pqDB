@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.821
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,765 NPCs, 11 objects
+- npc 69615 - Vereesa Windrunner - updated
+  - NPC title added (Alliance Assault Leader)
+- npc 69743 - Shan Bu - updated
+  - NPC level added (93)
+
 0.2.820
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,763 NPCs, 11 objects
 - npc 72302 - Lady Jaina Proudmoore - updated
@@ -57,8 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,752 NPCs, 11 objects
 - npc 66745 - Hippocampus Mysticus - updated
   - coordinates: 2 spawn points added in Krasarang Wilds
-
-0.2.810
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,751 NPCs, 11 objects
-- npc 73103 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
