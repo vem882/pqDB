@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.829
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,777 NPCs, 11 objects
+- npc 25080 - Grunt Umgor - updated
+  - coordinates: 16 spawn points added in Durotar
+  - coordinates: 16 spawn points added in Orgrimmar
+  - coordinates: 12 spawn points added in Northern Stranglethorn
+  - coordinates: 3 spawn points added in The Cape of Stranglethorn
+- npc 72429 - Olvia - updated
+  - NPC title added (Meat Vendor)
+
 0.2.828
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,775 NPCs, 11 objects
 - npc 68689 - Lady Jaina Proudmoore - updated
@@ -62,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,762 NPCs, 11 objects
 - npc 70480 - Scout Captain Elsia - updated
   - NPC level added (90)
-
-0.2.818
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,761 NPCs, 11 objects
-- npc 63131 - Shao-Tien Reclaimer - updated
-  - coordinates: 12 spawn points added in Vale of Eternal Blossoms
