@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.824
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,768 NPCs, 11 objects
+- npc 69002 - Warlord Bloodhilt - updated
+  - NPC level added (90)
+
 0.2.823
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,767 NPCs, 11 objects
 - npc 68068 - Poison Head - updated
@@ -59,8 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Conquest Quartermaster)
   - NPC level added (91)
   - coordinates: 1 spawn point added in Kun-Lai Summit
-
-0.2.813
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,754 NPCs, 11 objects
-- npc 69746 - Twisted Fate - updated
-  - NPC level added (92)
