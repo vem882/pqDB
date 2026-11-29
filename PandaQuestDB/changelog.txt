@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.808
+- database - rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
+- database - Classic Era rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
+- database - TBC Anniversary rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
+- database - WoW Forever rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
+- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 87 NPCs, 11 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,329 quests, 146 NPCs, 8 objects
+- quest 8249 - Junkboxes Needed - fixed
+  - zone corrected (category 162 -> Alterac Mountains)
+
 0.2.807
 - database - rebuilt from Questie 12.15.0+v1.1.6 (was 12.14.0+v1.1.6)
 - database - Classic Era rebuilt from Questie 12.15.0+v1.1.6 (was 12.14.0+v1.1.6)
@@ -451,15 +461,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Eastern Plaguelands
 - npc 50351 - Ki'ri - updated
   - coordinates: 6 spawn points added in Valley of the Four Winds
-
-0.2.797
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,567 NPCs, 8 objects
-- npc 10949 - Silver Hand Disciple - updated
-  - coordinates: 5 spawn points added in Eastern Plaguelands
-- npc 40271 - Tamed Crawler - updated
-  - coordinates: 12 spawn points added in Darkshore
-  - coordinates: 10 spawn points added in Shimmering Expanse
-- npc 50352 - Qu'nas - updated
-  - coordinates: 8 spawn points added in Krasarang Wilds
-- npc 52535 - Ecton Brasstumbler - updated
-  - coordinates: 1 spawn point added in Tanaris
