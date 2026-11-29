@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.14.0+v1.1.6 (TBC Anniversary database + corrections from QuestieDB 1.1.6). DO NOT EDIT.
--- Built: 2026-11-24T18:09:42Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.15.0+v1.1.6 (TBC Anniversary database + corrections from QuestieDB 1.1.6). DO NOT EDIT.
+-- Built: 2026-11-26T00:08:46Z. Schema version 1.
 -- ns.Data.meta: build info and counts. ns.Data.questTagCorrections[questID] = {tagID, tagName} (GetQuestTagInfo fixes).
 -- ns.Data.hiddenQuests[questID] = true (Questie blacklist, plus quests named as Blizzard placeholders such as <NYI>:
 -- not shown at all; see "Placeholder quests" in the generator); ns.Data.hideOnMapQuests[questID] = true
@@ -15,12 +15,12 @@ local _, ns = ...
 ns.Data = ns.Data or {}
 ns.Data.game = "anniversary"
 ns.Data.meta = {
-  ["built"] = "2026-11-24T18:09:42Z",
+  ["built"] = "2026-11-26T00:08:46Z",
   ["contentPhase"] = 4,
   ["counts"] = {["items"]=25023,["npcs"]=18509,["objects"]=9151,["questXP"]=5304,["quests"]=6657},
   ["expansion"] = "TBC",
   ["schemaVersion"] = 1,
-  ["source"] = "Questie 12.14.0+v1.1.6",
+  ["source"] = "Questie 12.15.0+v1.1.6",
 }
 ns.Data.questTagCorrections = {
   [19] = {1,"Elite"},
@@ -5268,6 +5268,7 @@ ns.Data.hiddenQuests = {
   [79593] = true,
   [79594] = true,
   [79595] = true,
+  [79637] = true,
   [80001] = true,
   [80164] = true,
   [80165] = true,
@@ -5276,12 +5277,14 @@ ns.Data.hiddenQuests = {
   [80168] = true,
   [80169] = true,
   [80170] = true,
+  [80241] = true,
   [80324] = true,
   [80325] = true,
   [80417] = true,
   [80421] = true,
   [80422] = true,
   [80423] = true,
+  [81570] = true,
   [81730] = true,
   [81731] = true,
   [81732] = true,
@@ -5351,6 +5354,9 @@ ns.Data.hiddenQuests = {
   [82282] = true,
   [82283] = true,
   [82323] = true,
+  [82656] = true,
+  [82657] = true,
+  [82662] = true,
   [82948] = true,
   [82949] = true,
   [82983] = true,
@@ -5358,6 +5364,8 @@ ns.Data.hiddenQuests = {
   [82989] = true,
   [84385] = true,
   [84555] = true,
+  [85712] = true,
+  [85713] = true,
   [87318] = true,
   [88757] = true,
   [88758] = true,
