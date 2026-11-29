@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.823
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,767 NPCs, 11 objects
+- npc 68068 - Poison Head - updated
+  - NPC title added (Head of Megaera)
+
 0.2.822
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,766 NPCs, 11 objects
 - npc 68669 - S.H.A.R.K. Rocketeer - updated
@@ -59,8 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,754 NPCs, 11 objects
 - npc 69746 - Twisted Fate - updated
   - NPC level added (92)
-
-0.2.812
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,753 NPCs, 11 objects
-- npc 68885 - Place Boomsticks Here! - updated
-  - NPC level added (1)
