@@ -77803,6 +77803,15 @@ ns.Overrides.wowhead = {
             zoneID = 3483,
         },
         [19464] = {spawns = {[3483] = {{69.4, 76.2}, {70.2, 76.6}}}, zoneID = 3483},
+        [19566] = {
+            spawns = {
+                [4] = {
+                    {58.2, 56.6}, {58.4, 54.2}, {58.4, 55}, {58.4, 55.8}, {58.6, 54.2}, {58.6, 55.2},
+                    {58.6, 56}, {58.8, 53}, {59.2, 58.4},
+                },
+            },
+            zoneID = 4,
+        },
         [19599] = {
             spawns = {[3483] = {{80.4, 78.4}, {80.4, 78.6}, {80.6, 78.4}, {80.6, 79.6}, {81, 78.8}}},
             zoneID = 3483,
@@ -83618,6 +83627,13 @@ ns.Overrides.wowhead = {
         [71426] = {subName = "The Black Prince"},
         [71504] = {subName = "Blackfuse Company"},
         [71585] = {maxLevel = 40, minLevel = 40},
+        [71617] = {
+            maxLevel = 91,
+            minLevel = 91,
+            spawns = {[5841] = {{35.4, 83.4}}},
+            subName = "Conquest Quartermaster",
+            zoneID = 5841,
+        },
         [71622] = {
             maxLevel = 91,
             minLevel = 91,

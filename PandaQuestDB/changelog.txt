@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.814
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,756 NPCs, 11 objects
+- npc 19566 - Nethergarde Advisor - updated
+  - coordinates: 9 spawn points added in Blasted Lands
+- npc 71617 - Doris Chiltonius - updated
+  - NPC title added (Conquest Quartermaster)
+  - NPC level added (91)
+  - coordinates: 1 spawn point added in Kun-Lai Summit
+
 0.2.813
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,754 NPCs, 11 objects
 - npc 69746 - Twisted Fate - updated
@@ -445,8 +454,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 15 spawn points added in The Jade Forest
 - npc 51256 - Knight-Lieutenant T'Maire Sydes - updated
   - coordinates: 1 spawn point added in Stormwind City
-
-0.2.803
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,577 NPCs, 9 objects
-- npc 53288 - General Rajaxx - updated
-  - coordinates: 4 spawn points added in Moonglade
