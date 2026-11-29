@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.810
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,751 NPCs, 11 objects
+- npc 73103 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+
 0.2.809
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,750 NPCs, 11 objects
 - npc 70893 - Lieutenant Blasthammer - updated
@@ -445,12 +450,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,574 NPCs, 9 objects
 - npc 48703 - Harrison Jones - updated
   - coordinates: 1 spawn point added in Uldum
-
-0.2.799
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,573 NPCs, 9 objects
-- npc 11828 - Kelly Grant - updated
-  - coordinates: 9 spawn points added in Stormwind City
-- npc 51848 - Thelsamar Mountaineer - updated
-  - coordinates: 4 spawn points added in Loch Modan
-- object 222684 - Glinting Sand - updated
-  - coordinates: 22 spawn points added in Timeless Isle
