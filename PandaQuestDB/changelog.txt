@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.819
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,762 NPCs, 11 objects
+- npc 70480 - Scout Captain Elsia - updated
+  - NPC level added (90)
+
 0.2.818
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,761 NPCs, 11 objects
 - npc 63131 - Shao-Tien Reclaimer - updated
@@ -58,13 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70893 - Lieutenant Blasthammer - updated
   - NPC title added (Demolitionist)
   - NPC level added (92)
-
-0.2.808
-- database - rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
-- database - Classic Era rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
-- database - TBC Anniversary rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
-- database - WoW Forever rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 87 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,329 quests, 146 NPCs, 8 objects
-- quest 8249 - Junkboxes Needed - fixed
-  - zone corrected (category 162 -> Alterac Mountains)

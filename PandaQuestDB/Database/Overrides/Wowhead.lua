@@ -83607,6 +83607,7 @@ ns.Overrides.wowhead = {
         [70440] = {subName = "The Last Queen"},
         [70475] = {subName = "The Biting Wind"},
         [70476] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
+        [70480] = {maxLevel = 90, minLevel = 90},
         [70535] = {subName = "Shado-Pan Assault Quartermaster"},
         [70544] = {subName = "Herald of Rastakhan"},
         [70616] = {maxLevel = 93, minLevel = 93},
