@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.827
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,772 NPCs, 11 objects
+- npc 71103 - Laz Madwire - updated
+  - NPC title added (Hired Mercenary)
+- npc 71279 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+
 0.2.826
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 88 NPCs, 11 objects
 
@@ -55,10 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,760 NPCs, 11 objects
 - npc 68372 - Pit Boss Buxdoggle - updated
   - NPC title added (Financier)
-
-0.2.816
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,759 NPCs, 11 objects
-- npc 31649 - Vol'jin - updated
-  - coordinates: 2 spawn points added in Tirisfal Glades
-- npc 68129 - Ashtongue Shaman - updated
-  - NPC level added (90)
