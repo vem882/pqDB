@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.828
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,775 NPCs, 11 objects
+- npc 68689 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+- npc 70073 - Doom Lord - updated
+  - NPC level added (92)
+- npc 72570 - Kor'kron Guard - updated
+  - NPC level added (90)
+
 0.2.827
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,772 NPCs, 11 objects
 - npc 71103 - Laz Madwire - updated
@@ -58,8 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,761 NPCs, 11 objects
 - npc 63131 - Shao-Tien Reclaimer - updated
   - coordinates: 12 spawn points added in Vale of Eternal Blossoms
-
-0.2.817
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,760 NPCs, 11 objects
-- npc 68372 - Pit Boss Buxdoggle - updated
-  - NPC title added (Financier)
