@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.809
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,750 NPCs, 11 objects
+- npc 70893 - Lieutenant Blasthammer - updated
+  - NPC title added (Demolitionist)
+  - NPC level added (92)
+
 0.2.808
 - database - rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
 - database - Classic Era rebuilt from Questie 12.16.0+v1.1.7 (was 12.15.0+v1.1.6)
@@ -448,16 +454,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Loch Modan
 - object 222684 - Glinting Sand - updated
   - coordinates: 22 spawn points added in Timeless Isle
-
-0.2.798
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,571 NPCs, 8 objects
-- npc 40312 - Tiger Matriarch - updated
-  - coordinates: 21 spawn points added in Durotar
-- npc 40373 - Ritual Drummer - updated
-  - coordinates: 2 spawn points added in Durotar
-- npc 42850 - Bloodworm - updated
-  - coordinates: 4 spawn points added in Swamp of Sorrows
-  - coordinates: 3 spawn points added in Redridge Mountains
-  - coordinates: 1 spawn point added in Eastern Plaguelands
-- npc 50351 - Ki'ri - updated
-  - coordinates: 6 spawn points added in Valley of the Four Winds
