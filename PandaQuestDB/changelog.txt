@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.820
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,763 NPCs, 11 objects
+- npc 72302 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+
 0.2.819
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,762 NPCs, 11 objects
 - npc 70480 - Scout Captain Elsia - updated
@@ -57,9 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,751 NPCs, 11 objects
 - npc 73103 - Garrosh Hellscream - updated
   - NPC title added (Warchief)
-
-0.2.809
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,750 NPCs, 11 objects
-- npc 70893 - Lieutenant Blasthammer - updated
-  - NPC title added (Demolitionist)
-  - NPC level added (92)
