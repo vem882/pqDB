@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.813
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,754 NPCs, 11 objects
+- npc 69746 - Twisted Fate - updated
+  - NPC level added (92)
+
 0.2.812
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,753 NPCs, 11 objects
 - npc 68885 - Place Boomsticks Here! - updated
@@ -445,10 +450,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,577 NPCs, 9 objects
 - npc 53288 - General Rajaxx - updated
   - coordinates: 4 spawn points added in Moonglade
-
-0.2.802
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,576 NPCs, 9 objects
-- npc 41872 - Succubus Minion - updated
-  - coordinates: 40 spawn points added in Desolace
-- npc 52258 - Gri'lek - updated
-  - coordinates: 1 spawn point added in Zul'Gurub
