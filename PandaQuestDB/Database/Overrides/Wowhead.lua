@@ -83654,6 +83654,7 @@ ns.Overrides.wowhead = {
         [73015] = {maxLevel = 90, minLevel = 90},
         [73061] = {subName = "Prince of Stormwind"},
         [73082] = {subName = "Celestial Tournament Host"},
+        [73103] = {subName = "Warchief"},
         [73138] = {subName = "The Black Prince"},
         [73145] = {subName = "Glorious Conquest Quartermaster"},
         [73148] = {subName = "Conquest Quartermaster"},
