@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.831
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,803 NPCs, 11 objects
+- npc 73023 - Moori - updated
+  - NPC title added (Lyalia's Pet)
+  - NPC level added (86)
+
 0.2.830
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,802 NPCs, 11 objects
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 90 NPCs, 11 objects
@@ -123,8 +129,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Alliance Assault Leader)
 - npc 69743 - Shan Bu - updated
   - NPC level added (93)
-
-0.2.820
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,763 NPCs, 11 objects
-- npc 72302 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
