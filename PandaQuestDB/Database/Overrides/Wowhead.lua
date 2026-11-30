@@ -83616,6 +83616,7 @@ ns.Overrides.wowhead = {
         [68565] = {subName = "The Midnight Plunderer"},
         [68587] = {maxLevel = 90, minLevel = 90},
         [68591] = {maxLevel = 85, minLevel = 85},
+        [68596] = {maxLevel = 85, minLevel = 85},
         [68617] = {maxLevel = 90, minLevel = 90},
         [68632] = {maxLevel = 90, minLevel = 90},
         [68633] = {maxLevel = 9999, minLevel = 9999},
