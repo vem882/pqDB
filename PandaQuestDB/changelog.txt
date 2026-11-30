@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.851
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,826 NPCs, 11 objects
+- npc 68123 - Frost Head - updated
+  - NPC title added (Head of Megaera)
+
 0.2.850
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,825 NPCs, 11 objects
 - npc 71467 - Duke Studlington - updated
@@ -53,7 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,815 NPCs, 11 objects
 - npc 71249 - Baine Bloodhoof - updated
   - NPC title added (High Chieftain)
-
-0.2.840
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 91 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,330 quests, 150 NPCs, 8 objects
