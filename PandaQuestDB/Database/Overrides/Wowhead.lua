@@ -83784,6 +83784,7 @@ ns.Overrides.wowhead = {
         [70544] = {subName = "Herald of Rastakhan"},
         [70609] = {maxLevel = 90, minLevel = 90, subName = "Gob Squad"},
         [70616] = {maxLevel = 93, minLevel = 93},
+        [70619] = {maxLevel = 93, minLevel = 93},
         [70659] = {maxLevel = 93, minLevel = 93},
         [70666] = {maxLevel = 92, minLevel = 92},
         [70677] = {maxLevel = 92, minLevel = 92, subName = "The Dynamite Monkey Monk"},
