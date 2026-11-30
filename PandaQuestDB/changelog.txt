@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.862
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,841 NPCs, 11 objects
+- npc 68080 - Quet'zal - updated
+  - NPC title added (The Stormcaller)
+- npc 70706 - Trillium-Bladed Rock Cutter - updated
+  - NPC level added (90)
+
 0.2.861
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,839 NPCs, 11 objects
 - npc 70214 - Silver Covenant Hippogryph - updated
@@ -60,8 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,827 NPCs, 11 objects
 - npc 69148 - Bloodrender Devilsaur - updated
   - NPC level added (90)
-
-0.2.851
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,826 NPCs, 11 objects
-- npc 68123 - Frost Head - updated
-  - NPC title added (Head of Megaera)
