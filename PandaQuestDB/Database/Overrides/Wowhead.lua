@@ -83778,6 +83778,7 @@ ns.Overrides.wowhead = {
         [70313] = {maxLevel = 90, minLevel = 90},
         [70321] = {maxLevel = 90, minLevel = 90},
         [70333] = {maxLevel = 90, minLevel = 90},
+        [70336] = {subName = "Master of Tushui"},
         [70339] = {maxLevel = 90, minLevel = 90},
         [70343] = {maxLevel = 90, minLevel = 90},
         [70349] = {maxLevel = 90, minLevel = 90},
