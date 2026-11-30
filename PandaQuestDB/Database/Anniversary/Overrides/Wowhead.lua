@@ -21811,6 +21811,15 @@ ns.Overrides.wowhead = {
                 "vindicator's belt. You will receive real power.\n\nGo.",
             rewardItems = {{19823, 1}},
         },
+        [8079] = {
+            description = "The vindicator's symbol of power is the breastplate. It is forged with " ..
+                "powerful mojo. It is trusted only to those we revere. It is the Zandalar symbol of " ..
+                "vengeance.\n\nTo become a vindicator is to become vengeance. Take the Paragons of Power " ..
+                "we need from Zul'Gurub. Bring them to us. We will take the mojo stolen from us. We will " ..
+                "make the minions of Hakkar pay. We will reward you with the vindicator's " ..
+                "breastplate.\n\nGo. Be our vengeance, <name>.",
+            rewardItems = {{19822, 1}},
+        },
         [8101] = {rewardItems = {{19598, 1}}},
         [8102] = {rewardItems = {{19599, 1}}},
         [8103] = {rewardItems = {{19600, 1}}},
