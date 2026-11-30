@@ -83555,6 +83555,7 @@ ns.Overrides.wowhead = {
         [68225] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
         [68234] = {subName = "Earthen Ring"},
         [68242] = {subName = "King of Stormwind"},
+        [68253] = {maxLevel = 92, minLevel = 92},
         [68259] = {maxLevel = 90, minLevel = 90},
         [68274] = {subName = "Reliquary"},
         [68275] = {maxLevel = 90, minLevel = 90, subName = "Explorer's League"},
