@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.853
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,828 NPCs, 11 objects
+- npc 10580 - Fetid Zombie - updated
+  - coordinates: 17 spawn points added in Western Plaguelands
+
 0.2.852
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,827 NPCs, 11 objects
 - npc 69148 - Bloodrender Devilsaur - updated
@@ -53,8 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,817 NPCs, 11 objects
 - npc 68024 - Wandering Eye - updated
   - NPC level added (92)
-
-0.2.842
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,816 NPCs, 11 objects
-- npc 71340 - Darkspear Headhunter - updated
-  - NPC level added (90)
