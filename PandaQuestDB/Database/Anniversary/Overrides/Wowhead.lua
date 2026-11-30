@@ -39260,6 +39260,10 @@ ns.Overrides.wowhead = {
                 "not quite right in the head.\n\nIf you're headed northwest on the road out of Theramore, " ..
                 "you'll find Swamplight Manor in the Witch Hill area, before the road turns west.",
         },
+        [11178] = {
+            description = "As you examine the pulsating vial, your thoughts turn to the petulant little " ..
+                "man outside Zul'Aman.\n\nYou can't wait to see Budd's expression when he sees this!",
+        },
         [11180] = {
             description = "I traveled out here to pay Jarl a visit at his new home and it's been a " ..
                 "nonstop horror show ever since! There's something seriously wrong here and I can't be " ..
