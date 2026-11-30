@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.849
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,824 NPCs, 11 objects
+- npc 70946 - Din Ayala - updated
+  - NPC level added (87)
+
 0.2.848
 - database - TBC Anniversary: data from the PandaQuest portal: 5,332 quests, 150 NPCs, 8 objects
 
@@ -54,8 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Head of Megaera)
 - npc 70956 - Grizzle Gearslip - updated
   - NPC title added (Foreman)
-
-0.2.838
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,812 NPCs, 11 objects
-- npc 73143 - Hayden Christophen - updated
-  - NPC title added (Honor Quartermaster)

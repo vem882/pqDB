@@ -83756,6 +83756,7 @@ ns.Overrides.wowhead = {
         [70794] = {maxLevel = 92, minLevel = 92},
         [70893] = {maxLevel = 92, minLevel = 92, subName = "Demolitionist"},
         [70921] = {subName = "The Black Prince"},
+        [70946] = {maxLevel = 87, minLevel = 87},
         [70956] = {subName = "Foreman"},
         [70977] = {maxLevel = 93, minLevel = 93},
         [71027] = {subName = "SI:7"},
