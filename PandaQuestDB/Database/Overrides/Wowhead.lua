@@ -83598,6 +83598,7 @@ ns.Overrides.wowhead = {
         [68378] = {maxLevel = 90, minLevel = 90, subName = "Korune Warlord"},
         [68384] = {subName = "Blood Knight"},
         [68392] = {subName = "King of Stormwind"},
+        [68401] = {maxLevel = 90, minLevel = 90},
         [68410] = {maxLevel = 90, minLevel = 90},
         [68417] = {maxLevel = 88, minLevel = 88},
         [68430] = {subName = "Grand Magister Rommath's Guardian"},
