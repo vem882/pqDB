@@ -83893,6 +83893,7 @@ ns.Overrides.wowhead = {
         [72493] = {subName = "General Goods"},
         [72536] = {subName = "Proving Grounds Instructor"},
         [72549] = {maxLevel = 89, minLevel = 89},
+        [72553] = {maxLevel = 92, minLevel = 92, subName = "Shadowmage Lord"},
         [72561] = {subName = "Banshee Queen"},
         [72570] = {maxLevel = 90, minLevel = 90},
         [72695] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
