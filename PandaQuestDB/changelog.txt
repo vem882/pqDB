@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.884
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,870 NPCs, 11 objects
+- npc 69436 - Possessed Blood - updated
+  - NPC level added (90)
+
 0.2.883
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,869 NPCs, 11 objects
 - npc 72152 - Mirket - updated
@@ -56,9 +61,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.874
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,859 NPCs, 11 objects
 - npc 68401 - Korune Mutilator - updated
-  - NPC level added (90)
-
-0.2.873
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,858 NPCs, 11 objects
-- npc 69387 - Skumblade Ritualist - updated
   - NPC level added (90)
