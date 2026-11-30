@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.892
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,881 NPCs, 11 objects
+- npc 68922 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+
 0.2.891
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,880 NPCs, 11 objects
 - npc 69824 - Shan'ze Pyromancer - updated
@@ -66,8 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Leader of the Kirin Tor)
 - npc 69314 - Venomous Effusion - updated
   - NPC level added (92)
-
-0.2.881
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,865 NPCs, 11 objects
-- npc 69622 - Drakkari God-Hulk - updated
-  - NPC level added (90)
