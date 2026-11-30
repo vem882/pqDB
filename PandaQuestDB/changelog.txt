@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.886
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,874 NPCs, 11 objects
+- npc 70336 - Aysa Cloudsinger - updated
+  - NPC title added (Master of Tushui)
+
 0.2.885
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,873 NPCs, 11 objects
 - npc 69374 - War-God Jalak - updated
@@ -62,8 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,861 NPCs, 11 objects
 - npc 37536 - Bristleback Assault Boar - updated
   - coordinates: 2 spawn points added in Southern Barrens
-
-0.2.875
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,860 NPCs, 11 objects
-- npc 73502 - Watcher Nazzik - updated
-  - NPC title added (The Timewalkers)
