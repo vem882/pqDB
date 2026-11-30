@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.839
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,814 NPCs, 11 objects
+- npc 68067 - Frost Head - updated
+  - NPC title added (Head of Megaera)
+- npc 70956 - Grizzle Gearslip - updated
+  - NPC title added (Foreman)
+
 0.2.838
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,812 NPCs, 11 objects
 - npc 73143 - Hayden Christophen - updated
@@ -118,12 +125,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in The Cape of Stranglethorn
 - npc 72429 - Olvia - updated
   - NPC title added (Meat Vendor)
-
-0.2.828
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,775 NPCs, 11 objects
-- npc 68689 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-- npc 70073 - Doom Lord - updated
-  - NPC level added (92)
-- npc 72570 - Kor'kron Guard - updated
-  - NPC level added (90)
