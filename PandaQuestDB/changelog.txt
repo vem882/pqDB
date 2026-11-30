@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.873
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,858 NPCs, 11 objects
+- npc 69387 - Skumblade Ritualist - updated
+  - NPC level added (90)
+
 0.2.872
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,857 NPCs, 11 objects
 - npc 69052 - Azure Fog - updated
@@ -66,9 +71,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68080 - Quet'zal - updated
   - NPC title added (The Stormcaller)
 - npc 70706 - Trillium-Bladed Rock Cutter - updated
-  - NPC level added (90)
-
-0.2.861
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,839 NPCs, 11 objects
-- npc 70214 - Silver Covenant Hippogryph - updated
   - NPC level added (90)
