@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.881
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,865 NPCs, 11 objects
+- npc 69622 - Drakkari God-Hulk - updated
+  - NPC level added (90)
+
 0.2.880
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,864 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 151 NPCs, 8 objects
@@ -58,8 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Pet Medic)
 - npc 72289 - Oban Oju - updated
   - NPC title added (The Vale Rumbler)
-
-0.2.870
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,852 NPCs, 11 objects
-- npc 70729 - Itta Bitta Boom - updated
-  - NPC level added (92)
