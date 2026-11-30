@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.858
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,835 NPCs, 11 objects
+- npc 69717 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+  - NPC level added (90)
+
 0.2.857
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,834 NPCs, 11 objects
 - npc 11819 - Jory Zaga - updated
@@ -55,8 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.848
 - database - TBC Anniversary: data from the PandaQuest portal: 5,332 quests, 150 NPCs, 8 objects
-
-0.2.847
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,823 NPCs, 11 objects
-- npc 68253 - Ixx - updated
-  - NPC level added (92)
