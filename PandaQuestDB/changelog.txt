@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.848
+- database - TBC Anniversary: data from the PandaQuest portal: 5,332 quests, 150 NPCs, 8 objects
+
 0.2.847
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,823 NPCs, 11 objects
 - npc 68253 - Ixx - updated
@@ -56,10 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,812 NPCs, 11 objects
 - npc 73143 - Hayden Christophen - updated
   - NPC title added (Honor Quartermaster)
-
-0.2.837
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,811 NPCs, 11 objects
-- npc 68470 - Skyglaive Sentinel - updated
-  - NPC level added (90)
-- npc 69522 - Dread Wastes Flame Guardian - updated
-  - NPC level added (89)

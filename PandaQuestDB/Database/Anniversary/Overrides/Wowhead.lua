@@ -38997,6 +38997,17 @@ ns.Overrides.wowhead = {
                 "have your gear ready in no time!",
             rewardMoney = 4000,
         },
+        [11140] = {
+            description = "Well, I was able to make enough repairs to this gear to let you dive for " ..
+                "awhile, anyway. I wouldn't count on it holding out for a long time, though.\n\nThe " ..
+                "wreckage of the ship is strewn along the bottom from the east coast of this island out " ..
+                "toward Alcaz Island. While that helm holds out, locate pieces of the wreckage on the " ..
+                "bottom between this island and Alcaz. Use this salvage kit to search the wreckage for " ..
+                "pieces of the cargo. Be careful not to venture too close to Alcaz Island. Those hydra " ..
+                "are fierce.",
+            rewardChoices = {{33267, 1}, {33259, 1}, {33270, 1}},
+            rewardMoney = 4000,
+        },
         [11141] = {
             description = "You must bring news of our findings to Lady Jaina without delay! If the Defias " ..
                 "were transporting a prisoner, there's no telling who it might be or if the person is " ..
