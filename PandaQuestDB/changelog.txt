@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.883
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,869 NPCs, 11 objects
+- npc 72152 - Mirket - updated
+  - NPC title added (Warlock Trainer)
+  - NPC level added (40)
+
 0.2.882
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,868 NPCs, 11 objects
 - npc 14457 - Princess Tempestria - updated
@@ -56,12 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,858 NPCs, 11 objects
 - npc 69387 - Skumblade Ritualist - updated
   - NPC level added (90)
-
-0.2.872
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,857 NPCs, 11 objects
-- npc 69052 - Azure Fog - updated
-  - NPC level added (93)
-- npc 70723 - Dame Jesepha - updated
-  - NPC title added (Luxury Food Vendor)
-- npc 70727 - Badda Boom - updated
-  - NPC level added (92)

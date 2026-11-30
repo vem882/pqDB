@@ -83877,6 +83877,7 @@ ns.Overrides.wowhead = {
         [71955] = {subName = "The Jade Serpent"},
         [72005] = {subName = "Pet Medic"},
         [72006] = {maxLevel = 14, minLevel = 14, subName = "Oriana's Companion"},
+        [72152] = {maxLevel = 40, minLevel = 40, subName = "Warlock Trainer"},
         [72254] = {maxLevel = 90, minLevel = 90},
         [72289] = {subName = "The Vale Rumbler"},
         [72302] = {subName = "Leader of the Kirin Tor"},
