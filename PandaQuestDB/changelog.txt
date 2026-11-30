@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.897
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,886 NPCs, 11 objects
+- npc 64192 - Shao-Tien Subjugator - updated
+  - coordinates: 16 spawn points added in Vale of Eternal Blossoms
+
 0.2.896
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,885 NPCs, 11 objects
 - npc 70274 - Wizak Blastbait - updated
@@ -60,8 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 72553 - Ureda of the Black Flame - updated
   - NPC title added (Shadowmage Lord)
   - NPC level added (92)
-
-0.2.886
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,874 NPCs, 11 objects
-- npc 70336 - Aysa Cloudsinger - updated
-  - NPC title added (Master of Tushui)
