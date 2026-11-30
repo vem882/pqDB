@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.889
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,879 NPCs, 11 objects
+- npc 71462 - Tabula - updated
+  - NPC level added (1)
+
 0.2.888
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,878 NPCs, 11 objects
 - npc 68141 - Kor'kron Infiltrator - updated
@@ -68,7 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,863 NPCs, 11 objects
 - npc 70619 - The Untiring Watcher - updated
   - NPC level added (93)
-
-0.2.878
-- database - flight times: 9 measured, 1,624 estimated
-- database - TBC Anniversary: data from the PandaQuest portal: 5,333 quests, 151 NPCs, 8 objects
