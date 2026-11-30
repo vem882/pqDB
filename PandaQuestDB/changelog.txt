@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.898
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,887 NPCs, 11 objects
+- npc 71931 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+
 0.2.897
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,886 NPCs, 11 objects
 - npc 64192 - Shao-Tien Subjugator - updated
@@ -59,9 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (93)
 - npc 71530 - Grievous Flaskataur, Esq. - updated
   - NPC title added (Test Realm Purveyor of PvP Pi...)
-
-0.2.887
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,875 NPCs, 11 objects
-- npc 72553 - Ureda of the Black Flame - updated
-  - NPC title added (Shadowmage Lord)
-  - NPC level added (92)
