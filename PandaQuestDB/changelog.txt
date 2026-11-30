@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.837
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,811 NPCs, 11 objects
+- npc 68470 - Skyglaive Sentinel - updated
+  - NPC level added (90)
+- npc 69522 - Dread Wastes Flame Guardian - updated
+  - NPC level added (89)
+
 0.2.836
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,809 NPCs, 11 objects
 - npc 73526 - Starved Yeti - updated
@@ -123,6 +130,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 71279 - Wrathion - updated
   - NPC title added (The Black Prince)
   - NPC level added (90)
-
-0.2.826
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 88 NPCs, 11 objects
