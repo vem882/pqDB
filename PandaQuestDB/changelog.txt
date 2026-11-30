@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.845
+- database - TBC Anniversary: data from the PandaQuest portal: 5,331 quests, 150 NPCs, 8 objects
+
 0.2.844
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,819 NPCs, 11 objects
 - npc 70694 - Big Badda Boom - updated
@@ -56,11 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,808 NPCs, 11 objects
 - npc 72349 - Garrosh Hellscream - updated
   - NPC title added (Warchief)
-
-0.2.834
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,807 NPCs, 11 objects
-- npc 68353 - Jungle Strider - updated
-  - NPC level added (90)
-- npc 68956 - Bound Water Elemental - updated
-  - NPC title added (Lady Jaina Proudmoore's Guardian)
-  - NPC level added (90)
