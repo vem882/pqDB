@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.841
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,815 NPCs, 11 objects
+- npc 71249 - Baine Bloodhoof - updated
+  - NPC title added (High Chieftain)
+
 0.2.840
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 91 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,330 quests, 150 NPCs, 8 objects
@@ -58,64 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 73023 - Moori - updated
   - NPC title added (Lyalia's Pet)
   - NPC level added (86)
-
-0.2.830
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,802 NPCs, 11 objects
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 90 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,330 quests, 149 NPCs, 8 objects
-- npc 10698 - Summoned Zombie - updated
-  - coordinates: 40 spawn points added in Eastern Plaguelands
-- npc 65096 - Helpful Wikky - updated
-  - coordinates: 40 spawn points added in Valley of the Four Winds
-  - coordinates: 40 spawn points added in Dread Wastes
-  - coordinates: 36 spawn points added in Townlong Steppes
-  - coordinates: 20 spawn points added in Isle of Thunder
-  - coordinates: also changed in 8 more zones
-- npc 68065 - Megaera - updated
-  - NPC title added (Terror of the Depths)
-- npc 68164 - REUSE ME - updated
-  - NPC title added (Champion of Ogudei)
-- npc 68234 - Farseer Nobundo - updated
-  - NPC title added (Earthen Ring)
-- npc 68485 - Alliance Footman - updated
-  - NPC level added (90)
-- npc 68591 - Night Elf Laborer - updated
-  - NPC level added (85)
-- npc 68769 - Royal Jibstabber - updated
-  - NPC title added (The Entourage)
-- npc 69099 - Nalak - updated
-  - NPC title added (The Storm Lord)
-- npc 69530 - Shan Bu - updated
-  - NPC level added (9,999)
-- npc 69544 - Taoshi - updated
-  - NPC level added (90)
-- npc 69572 - Vale of Eternal Blossoms Flame Warden - updated
-  - NPC level added (90)
-- npc 69613 - Violet Rise Peasant - updated
-  - NPC level added (90)
-- npc 69628 - Mature Egg of Ji-Kun - updated
-  - NPC level added (92)
-- npc 70126 - Willy Wilder - updated
-  - NPC level added (90)
-- npc 70313 - Hawkmaster Nurong - updated
-  - NPC level added (90)
-- npc 70343 - Violet Rise Peasant - updated
-  - NPC level added (90)
-- npc 70349 - Kirin Tor Scholar - updated
-  - NPC level added (90)
-- npc 70354 - Stabby Joe - updated
-  - NPC level added (90)
-- npc 70659 - Hexos - updated
-  - NPC level added (93)
-- npc 70762 - Lieutenant Sparklighter - updated
-  - NPC title added (Demolitionist)
-  - NPC level added (92)
-- npc 71744 - Skumblade Captive - updated
-  - NPC level added (9,999)
-- npc 71924 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
-- npc 73017 - Clever Ashyo - updated
-  - NPC level added (85)
-- npc 74070 - Gnomebot Siren - updated
-  - NPC level added (92)
