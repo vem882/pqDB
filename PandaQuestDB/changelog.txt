@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.857
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,834 NPCs, 11 objects
+- npc 11819 - Jory Zaga - updated
+  - coordinates: 1 spawn point added in Darkshore
+
 0.2.856
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,833 NPCs, 11 objects
 - npc 68373 - Defiant Darkspear Citizen - updated
@@ -55,12 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,823 NPCs, 11 objects
 - npc 68253 - Ixx - updated
   - NPC level added (92)
-
-0.2.846
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,822 NPCs, 11 objects
-- npc 68215 - Snickleblaster - updated
-  - NPC level added (90)
-- npc 69836 - Juvenile - updated
-  - NPC level added (92)
-- npc 73650 - Han Stormstout - updated
-  - NPC level added (90)
