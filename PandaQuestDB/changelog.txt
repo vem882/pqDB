@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.864
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,843 NPCs, 11 objects
+- npc 69486 - Sunreaver Bloodhawk - updated
+  - NPC level added (90)
+
 0.2.863
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,842 NPCs, 11 objects
 - npc 69949 - Vereesa Windrunner - updated
@@ -62,8 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,829 NPCs, 11 objects
 - npc 68980 - Voidbinder Sturzah - updated
   - NPC title added (Item Upgrade)
-
-0.2.853
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,828 NPCs, 11 objects
-- npc 10580 - Fetid Zombie - updated
-  - coordinates: 17 spawn points added in Western Plaguelands
