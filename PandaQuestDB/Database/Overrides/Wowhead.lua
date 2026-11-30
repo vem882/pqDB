@@ -83648,6 +83648,7 @@ ns.Overrides.wowhead = {
         [68944] = {subName = "Prince of Stormwind"},
         [68956] = {maxLevel = 90, minLevel = 90, subName = "Lady Jaina Proudmoore's Guardian"},
         [68960] = {maxLevel = 90, minLevel = 90},
+        [68980] = {subName = "Item Upgrade"},
         [68987] = {subName = "Prince of Stormwind"},
         [69002] = {maxLevel = 90, minLevel = 90},
         [69007] = {maxLevel = 90, minLevel = 90},
