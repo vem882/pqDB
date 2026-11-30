@@ -83579,6 +83579,7 @@ ns.Overrides.wowhead = {
         [68128] = {maxLevel = 90, minLevel = 90, subName = "The Metal Brewmaster"},
         [68129] = {maxLevel = 90, minLevel = 90},
         [68130] = {maxLevel = 9999, minLevel = 9999},
+        [68141] = {maxLevel = 90, minLevel = 90},
         [68150] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68162] = {subName = "Head of Megaera"},
         [68164] = {subName = "Champion of Ogudei"},
@@ -83595,6 +83596,7 @@ ns.Overrides.wowhead = {
         [68259] = {maxLevel = 90, minLevel = 90},
         [68274] = {subName = "Reliquary"},
         [68275] = {maxLevel = 90, minLevel = 90, subName = "Explorer's League"},
+        [68278] = {maxLevel = 93, minLevel = 93, subName = "Regent Lord of Quel'Thalas"},
         [68284] = {maxLevel = 90, minLevel = 90},
         [68287] = {subName = "High Chieftain"},
         [68312] = {subName = "Explorer's League"},
@@ -83851,6 +83853,7 @@ ns.Overrides.wowhead = {
         [71426] = {subName = "The Black Prince"},
         [71467] = {maxLevel = 90, minLevel = 90},
         [71504] = {subName = "Blackfuse Company"},
+        [71530] = {subName = "Test Realm Purveyor of PvP Pieces"},
         [71585] = {maxLevel = 40, minLevel = 40},
         [71617] = {
             maxLevel = 91,
