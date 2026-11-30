@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.896
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,885 NPCs, 11 objects
+- npc 70274 - Wizak Blastbait - updated
+  - NPC level added (90)
+
 0.2.895
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,884 NPCs, 11 objects
 - npc 19284 - Invading Felguard - updated
@@ -60,13 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,874 NPCs, 11 objects
 - npc 70336 - Aysa Cloudsinger - updated
   - NPC title added (Master of Tushui)
-
-0.2.885
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,873 NPCs, 11 objects
-- npc 69374 - War-God Jalak - updated
-  - NPC title added (Ward of Beasts)
-  - NPC level added (9,999)
-- npc 70138 - Royal Bodyguard - updated
-  - NPC level added (90)
-- npc 70443 - Flaskataur, Esq. - updated
-  - NPC title added (Gentlecow Of Test Realm Leisure)
