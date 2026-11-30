@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.867
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,848 NPCs, 11 objects
+- npc 68828 - Sky Admiral Rogers - updated
+  - NPC level added (90)
+- npc 71111 - Fiery Anger - updated
+  - NPC title added (Servant of Y'Shaarj)
+- npc 73004 - Brewmaster Blanche - updated
+  - NPC title added (Brews)
+- npc 74019 - Tu'aho Pathcutter - updated
+  - NPC title added (Heroic Vendor)
+
 0.2.865
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,844 NPCs, 11 objects
 - npc 14485 - Plagued Peasant - updated
@@ -60,10 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 70790 - Kergil Sparkwrench - updated
   - NPC level added (90)
-
-0.2.855
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,830 NPCs, 11 objects
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 92 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,332 quests, 151 NPCs, 8 objects
-- npc 63129 - Shao-Tien Mindbender - updated
-  - coordinates: 15 spawn points added in Vale of Eternal Blossoms
