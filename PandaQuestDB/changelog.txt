@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.880
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,864 NPCs, 11 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 151 NPCs, 8 objects
+- npc 70185 - Kazmo - updated
+  - NPC level added (90)
+
 0.2.879
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,863 NPCs, 11 objects
 - npc 70619 - The Untiring Watcher - updated
@@ -57,10 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,852 NPCs, 11 objects
 - npc 70729 - Itta Bitta Boom - updated
   - NPC level added (92)
-
-0.2.869
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,851 NPCs, 11 objects
-- npc 69073 - Kor'kron Bodyguard - updated
-  - NPC level added (90)
-- npc 69972 - Nargle Lashcord - updated
-  - NPC title added (Glorious Conquest Quartermaster)
