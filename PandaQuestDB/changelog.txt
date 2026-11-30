@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.859
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,837 NPCs, 11 objects
+- npc 70427 - Hozen Fishnibbler - updated
+  - NPC level added (90)
+- npc 71946 - Manifestation of Pride - updated
+  - NPC level added (91)
+
 0.2.858
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,835 NPCs, 11 objects
 - npc 69717 - Taran Zhu - updated
@@ -58,6 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,824 NPCs, 11 objects
 - npc 70946 - Din Ayala - updated
   - NPC level added (87)
-
-0.2.848
-- database - TBC Anniversary: data from the PandaQuest portal: 5,332 quests, 150 NPCs, 8 objects
