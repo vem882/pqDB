@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.870
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,852 NPCs, 11 objects
+- npc 70729 - Itta Bitta Boom - updated
+  - NPC level added (92)
+
 0.2.869
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,851 NPCs, 11 objects
 - npc 69073 - Kor'kron Bodyguard - updated
@@ -63,9 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 71946 - Manifestation of Pride - updated
   - NPC level added (91)
-
-0.2.858
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,835 NPCs, 11 objects
-- npc 69717 - Taran Zhu - updated
-  - NPC title added (Lord of the Shado-Pan)
-  - NPC level added (90)
