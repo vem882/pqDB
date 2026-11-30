@@ -14737,6 +14737,14 @@ ns.Overrides.wowhead = {
             rewardChoices = {{11902, 1}, {11904, 1}},
             rewardItems = {{11905, 1}},
         },
+        [3981] = {
+            description = "Poor Gargal... didn't even see it coming. WHAM! The arrow landed dead center " ..
+                "on the top of his head. He was no genius before but now...\n\n<Galamav " ..
+                "grimaces.>\n\nWhen we dislodged the arrow, we noticed a rolled up note attached to the " ..
+                "shaft. On the note was a crudely drawn picture of an orc behind bars with the signature " ..
+                "of Commander Gor'shak attached.\n\nIf he's still alive in the Depths, you'll have to " ..
+                "find him.\n\nA trap you say? Well no kidding, numb hooves! That's why you're going!",
+        },
         [3982] = {
             description = "I was sent here under the auspices of Thrall. Do you actually think these " ..
                 "buffoons could capture me? I allowed myself to be captured so that I could gather " ..
