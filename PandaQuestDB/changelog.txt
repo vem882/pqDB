@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.877
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,862 NPCs, 11 objects
+- npc 70609 - Ticker - updated
+  - NPC title added (Gob Squad)
+  - NPC level added (90)
+
 0.2.876
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,861 NPCs, 11 objects
 - npc 37536 - Bristleback Assault Boar - updated
@@ -65,8 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Brews)
 - npc 74019 - Tu'aho Pathcutter - updated
   - NPC title added (Heroic Vendor)
-
-0.2.865
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,844 NPCs, 11 objects
-- npc 14485 - Plagued Peasant - updated
-  - coordinates: 4 spawn points added in Eastern Plaguelands
