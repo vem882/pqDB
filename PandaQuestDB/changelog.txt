@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.888
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,878 NPCs, 11 objects
+- npc 68141 - Kor'kron Infiltrator - updated
+  - NPC level added (90)
+- npc 68278 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+  - NPC level added (93)
+- npc 71530 - Grievous Flaskataur, Esq. - updated
+  - NPC title added (Test Realm Purveyor of PvP Pi...)
+
 0.2.887
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,875 NPCs, 11 objects
 - npc 72553 - Ureda of the Black Flame - updated
@@ -62,9 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.878
 - database - flight times: 9 measured, 1,624 estimated
 - database - TBC Anniversary: data from the PandaQuest portal: 5,333 quests, 151 NPCs, 8 objects
-
-0.2.877
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,862 NPCs, 11 objects
-- npc 70609 - Ticker - updated
-  - NPC title added (Gob Squad)
-  - NPC level added (90)
