@@ -2,6 +2,10 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.878
+- database - flight times: 9 measured, 1,624 estimated
+- database - TBC Anniversary: data from the PandaQuest portal: 5,333 quests, 151 NPCs, 8 objects
+
 0.2.877
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,862 NPCs, 11 objects
 - npc 70609 - Ticker - updated
@@ -60,14 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,849 NPCs, 11 objects
 - npc 70213 - Silver Covenant Archer - updated
   - NPC level added (90)
-
-0.2.867
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,848 NPCs, 11 objects
-- npc 68828 - Sky Admiral Rogers - updated
-  - NPC level added (90)
-- npc 71111 - Fiery Anger - updated
-  - NPC title added (Servant of Y'Shaarj)
-- npc 73004 - Brewmaster Blanche - updated
-  - NPC title added (Brews)
-- npc 74019 - Tu'aho Pathcutter - updated
-  - NPC title added (Heroic Vendor)
