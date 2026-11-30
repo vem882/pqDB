@@ -75630,6 +75630,17 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1377,
         },
+        [14457] = {
+            spawns = {
+                [618] = {
+                    {51.4, 42.2}, {51.4, 42.8}, {51.8, 43.6}, {52, 43.4}, {52.4, 42}, {52.8, 41.4},
+                    {52.8, 41.8}, {52.8, 43.4}, {53, 43.6}, {53.4, 44.8}, {53.8, 44}, {54.2, 40.4},
+                    {54.2, 40.8}, {54.4, 42.4}, {54.4, 43}, {54.6, 42.6}, {54.8, 41.2}, {54.8, 42.2},
+                    {55.2, 39.8}, {55.2, 43.6}, {55.8, 41.4}, {56.2, 41.8}, {60.4, 38.2}, {60.6, 38.2},
+                },
+            },
+            zoneID = 618,
+        },
         [14458] = {
             spawns = {
                 [618] = {
@@ -83666,6 +83677,7 @@ ns.Overrides.wowhead = {
         [68944] = {subName = "Prince of Stormwind"},
         [68956] = {maxLevel = 90, minLevel = 90, subName = "Lady Jaina Proudmoore's Guardian"},
         [68960] = {maxLevel = 90, minLevel = 90},
+        [68966] = {subName = "Leader of the Kirin Tor"},
         [68980] = {subName = "Item Upgrade"},
         [68987] = {subName = "Prince of Stormwind"},
         [69002] = {maxLevel = 90, minLevel = 90},
@@ -83691,6 +83703,7 @@ ns.Overrides.wowhead = {
         [69285] = {subName = "Harbinger of the Loa"},
         [69293] = {maxLevel = 90, minLevel = 90},
         [69309] = {maxLevel = 90, minLevel = 90},
+        [69314] = {maxLevel = 92, minLevel = 92},
         [69334] = {subName = "Tushui Quartermaster"},
         [69339] = {maxLevel = 92, minLevel = 92},
         [69347] = {maxLevel = 92, minLevel = 92},

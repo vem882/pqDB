@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.882
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,868 NPCs, 11 objects
+- npc 14457 - Princess Tempestria - updated
+  - coordinates: 24 spawn points added in Winterspring
+- npc 68966 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+- npc 69314 - Venomous Effusion - updated
+  - NPC level added (92)
+
 0.2.881
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,865 NPCs, 11 objects
 - npc 69622 - Drakkari God-Hulk - updated
@@ -56,10 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Luxury Food Vendor)
 - npc 70727 - Badda Boom - updated
   - NPC level added (92)
-
-0.2.871
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,854 NPCs, 11 objects
-- npc 72005 - Oriana - updated
-  - NPC title added (Pet Medic)
-- npc 72289 - Oban Oju - updated
-  - NPC title added (The Vale Rumbler)
