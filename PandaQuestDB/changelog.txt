@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.846
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,822 NPCs, 11 objects
+- npc 68215 - Snickleblaster - updated
+  - NPC level added (90)
+- npc 69836 - Juvenile - updated
+  - NPC level added (92)
+- npc 73650 - Han Stormstout - updated
+  - NPC level added (90)
+
 0.2.845
 - database - TBC Anniversary: data from the PandaQuest portal: 5,331 quests, 150 NPCs, 8 objects
 
@@ -54,8 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,809 NPCs, 11 objects
 - npc 73526 - Starved Yeti - updated
   - NPC level added (92)
-
-0.2.835
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,808 NPCs, 11 objects
-- npc 72349 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
