@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.844
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,819 NPCs, 11 objects
+- npc 70694 - Big Badda Boom - updated
+  - NPC level added (92)
+- npc 74021 - Clarice Chapmann - updated
+  - NPC title added (Raid Vendor)
+
 0.2.843
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,817 NPCs, 11 objects
 - npc 68024 - Wandering Eye - updated
@@ -56,9 +63,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 68956 - Bound Water Elemental - updated
   - NPC title added (Lady Jaina Proudmoore's Guardian)
-  - NPC level added (90)
-
-0.2.833
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,805 NPCs, 11 objects
-- npc 70522 - Dead Raptor - updated
   - NPC level added (90)
