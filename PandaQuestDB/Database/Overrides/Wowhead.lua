@@ -83723,6 +83723,7 @@ ns.Overrides.wowhead = {
         [69836] = {maxLevel = 92, minLevel = 92},
         [69838] = {maxLevel = 9999, minLevel = 9999, subName = "Grand Magister Rommath's Guardian"},
         [69843] = {maxLevel = 92, minLevel = 92, subName = "The Emperor's Shield"},
+        [69949] = {subName = "Ranger General of the Silver Covenant"},
         [69965] = {maxLevel = 91, minLevel = 91, subName = "Conquest Quartermaster"},
         [69966] = {maxLevel = 91, minLevel = 91, subName = "Glorious Conquest Quartermaster"},
         [69967] = {maxLevel = 91, minLevel = 91, subName = "Conquest Quartermaster"},
