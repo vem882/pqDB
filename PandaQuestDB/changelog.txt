@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.916
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,911 NPCs, 12 objects
+- npc 69997 - Progenitus - updated
+  - NPC title added (The Firstborn)
+
 0.2.915
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 98 NPCs, 11 objects
 
@@ -61,8 +66,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,897 NPCs, 12 objects
 - npc 10938 - Redpath the Corrupted - updated
   - coordinates: 13 spawn points added in Eastern Plaguelands
-
-0.2.905
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,896 NPCs, 12 objects
-- npc 72554 - Mezlik - updated
-  - NPC title added (Banker)
