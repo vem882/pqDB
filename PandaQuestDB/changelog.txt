@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.925
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,926 NPCs, 12 objects
+- npc 68941 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+  - NPC level added (9,999)
+- npc 70045 - Sunreaver Assassin - updated
+  - NPC level added (90)
+- npc 71619 - Ethan Natice - updated
+  - NPC title added (Glorious Conquest Quartermaster)
+  - NPC level added (91)
+  - coordinates: 1 spawn point added in Valley of the Four Winds
+
 0.2.924
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,923 NPCs, 12 objects
 - npc 68597 - Night Elf Laborer - updated
@@ -62,10 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.915
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 98 NPCs, 11 objects
-
-0.2.914
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,910 NPCs, 12 objects
-- npc 68115 - Skyfire Gyrocopter - updated
-  - NPC level added (90)
-- npc 70125 - Green Flame Infernal - updated
-  - NPC title added (Test Realm Inhabitant)
