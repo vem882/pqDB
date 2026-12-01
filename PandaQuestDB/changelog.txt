@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.952
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,960 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 166 NPCs, 8 objects
+- npc 69054 - 7th Legion Champion - updated
+  - NPC level added (90)
+
 0.2.951
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,959 NPCs, 12 objects
 - npc 50249 - Camel - updated
@@ -59,9 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 162 NPCs, 8 objects
 - npc 31654 - Horde Demolitionist - updated
   - coordinates: 3 spawn points added in Tirisfal Glades
-
-0.2.941
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,948 NPCs, 12 objects
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 101 NPCs, 11 objects
-- npc 71656 - Kor'kron Sniper - updated
-  - NPC level added (92)
