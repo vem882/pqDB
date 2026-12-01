@@ -83758,6 +83758,7 @@ ns.Overrides.wowhead = {
         [68768] = {maxLevel = 90, minLevel = 90, subName = "Statistics"},
         [68769] = {subName = "The Entourage"},
         [68787] = {maxLevel = 90, minLevel = 90},
+        [68794] = {maxLevel = 90, minLevel = 90, subName = "Purveyor of Underhanded Things"},
         [68795] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68798] = {maxLevel = 90, minLevel = 90},
         [68812] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
