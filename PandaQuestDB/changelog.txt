@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.904
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,895 NPCs, 12 objects
+- npc 71404 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+
 0.2.903
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,894 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 158 NPCs, 8 objects
@@ -67,10 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 154 NPCs, 8 objects
 - npc 73206 - King Varian Wrynn - updated
   - NPC title added (King of Stormwind)
-
-0.2.893
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,882 NPCs, 11 objects
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 94 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 153 NPCs, 8 objects
-- npc 72193 - Karkanos - updated
-  - NPC title added (The Gushing Maw)
