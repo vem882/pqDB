@@ -83484,6 +83484,15 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5840,
         },
+        [65079] = {
+            spawns = {
+                [616] = {{44, 29}},
+                [6134] = {{86.4, 27.6}},
+                [6507] = {{34, 76.2}, {45.2, 58.8}},
+                [6661] = {{25.2, 61}},
+            },
+            zoneID = 6507,
+        },
         [65096] = {
             spawns = {
                 [67] = {{42, 43}, {43.8, 25.6}, {51.2, 70.8}},
@@ -83911,6 +83920,7 @@ ns.Overrides.wowhead = {
         [70729] = {maxLevel = 92, minLevel = 92},
         [70736] = {maxLevel = 93, minLevel = 93},
         [70740] = {maxLevel = 93, minLevel = 93, subName = "Last Year's Model"},
+        [70741] = {subName = "Grizzle's Bodyguard"},
         [70748] = {maxLevel = 92, minLevel = 92, subName = "\"The Lady\""},
         [70749] = {maxLevel = 93, minLevel = 93},
         [70751] = {maxLevel = 90, minLevel = 90},
