@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.941
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,948 NPCs, 12 objects
+- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 101 NPCs, 11 objects
+- npc 71656 - Kor'kron Sniper - updated
+  - NPC level added (92)
+
 0.2.940
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,947 NPCs, 12 objects
 - database - advisor suggestions: 0 items, 13,535 quests from 3 game versions
@@ -68,9 +74,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (The White Tiger)
   - NPC level added (90)
 - npc 71995 - Leven Dawnblade - updated
-  - NPC level added (90)
-
-0.2.929
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,931 NPCs, 12 objects
-- npc 70450 - Farmer Yoon - updated
   - NPC level added (90)
