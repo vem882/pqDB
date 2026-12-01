@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.943
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,950 NPCs, 12 objects
+- npc 72014 - Gorgoth - updated
+  - NPC title added (Avatar of the Flame Lord)
+
 0.2.942
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,949 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 162 NPCs, 8 objects
@@ -66,10 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68794 - Esme Sunshadow - updated
   - NPC title added (Purveyor of Underhanded Things)
   - NPC level added (90)
-
-0.2.931
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,935 NPCs, 12 objects
-- npc 70059 - Stunted Direhorn - updated
-  - NPC level added (90)
-- npc 71836 - Small Illusionary Flamecaller - updated
-  - NPC level added (92)
