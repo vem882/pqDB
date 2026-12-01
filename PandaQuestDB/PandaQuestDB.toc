@@ -20,5 +20,6 @@ Database\Data\Items.lua
 Database\Data\Seed.lua
 Database\Overrides\Wowhead.lua
 Database\Overrides\Portal.lua
+Database\Overrides\Advisor.lua
 Database\Overrides\Flights.lua
 Database\Export.lua
