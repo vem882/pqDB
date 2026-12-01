@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.950
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 165 NPCs, 8 objects
+
 0.2.949
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,958 NPCs, 12 objects
 - npc 69869 - Essence of Anima - updated
@@ -65,8 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Krasarang Wilds
 - npc 71151 - Baine Bloodhoof - updated
   - NPC title added (High Chieftain)
-
-0.2.938
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,945 NPCs, 12 objects
-- npc 68948 - Sha-touched Claw - updated
-  - NPC level added (90)
