@@ -83662,6 +83662,7 @@ ns.Overrides.wowhead = {
         [68225] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
         [68234] = {subName = "Earthen Ring"},
         [68242] = {subName = "King of Stormwind"},
+        [68246] = {maxLevel = 85, minLevel = 85},
         [68253] = {maxLevel = 92, minLevel = 92},
         [68259] = {maxLevel = 90, minLevel = 90},
         [68274] = {subName = "Reliquary"},
@@ -83683,6 +83684,7 @@ ns.Overrides.wowhead = {
         [68384] = {subName = "Blood Knight"},
         [68392] = {subName = "King of Stormwind"},
         [68401] = {maxLevel = 90, minLevel = 90},
+        [68405] = {maxLevel = 90, minLevel = 90},
         [68410] = {maxLevel = 90, minLevel = 90},
         [68417] = {maxLevel = 88, minLevel = 88},
         [68430] = {subName = "Grand Magister Rommath's Guardian"},
@@ -84136,6 +84138,7 @@ ns.Overrides.wowhead = {
         [213765] = {spawns = {[5841] = {{44.7, 52.3}}}, zoneID = 5841},
         [214341] = {spawns = {[6138] = {{38.7, 31.9}, {41.8, 32.5}, {41.9, 36.6}, {42, 34.4}}}, zoneID = 6138},
         [214439] = {spawns = {[6134] = {{52.3, 88.7}, {52.5, 88.7}}}, zoneID = 6134},
+        [221013] = {spawns = {[6757] = {{58.8, 40.2}, {58.8, 40.5}}}, zoneID = 6757},
         [222684] = {
             spawns = {
                 [6757] = {
