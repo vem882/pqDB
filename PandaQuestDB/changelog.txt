@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.935
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,941 NPCs, 12 objects
+- npc 46298 - Abyssal Seahorse, Action Trigger Test, Events - updated
+  - coordinates: 1 spawn point added in Vashj'ir
+- npc 71140 - Halfhill Kid - updated
+  - NPC level added (90)
+- npc 72175 - Ormok - updated
+  - NPC title added (Rogue Trainer)
+
 0.2.934
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,938 NPCs, 12 objects
 - npc 69797 - Lor'themar Theron - updated
@@ -69,10 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Glorious Conquest Quartermaster)
   - NPC level added (91)
   - coordinates: 1 spawn point added in Valley of the Four Winds
-
-0.2.924
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,923 NPCs, 12 objects
-- npc 68597 - Night Elf Laborer - updated
-  - NPC level added (85)
-- npc 72724 - Wrathion - updated
-  - NPC title added (The Black Prince)
