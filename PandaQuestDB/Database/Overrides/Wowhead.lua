@@ -83726,6 +83726,7 @@ ns.Overrides.wowhead = {
         [68347] = {maxLevel = 90, minLevel = 90},
         [68353] = {maxLevel = 90, minLevel = 90},
         [68357] = {subName = "Korune Warlord"},
+        [68365] = {subName = "Financier"},
         [68370] = {subName = "Regent Lord of Quel'Thalas"},
         [68372] = {subName = "Financier"},
         [68373] = {maxLevel = 2, minLevel = 2},
