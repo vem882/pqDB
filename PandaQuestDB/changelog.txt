@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.930
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,933 NPCs, 12 objects
+- npc 71107 - Xuen - updated
+  - NPC title added (The White Tiger)
+  - NPC level added (90)
+- npc 71995 - Leven Dawnblade - updated
+  - NPC level added (90)
+
 0.2.929
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,931 NPCs, 12 objects
 - npc 70450 - Farmer Yoon - updated
@@ -70,8 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,915 NPCs, 12 objects
 - npc 71314 - Chi-Ji - updated
   - NPC level added (90)
-
-0.2.919
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,914 NPCs, 12 objects
-- npc 73003 - Brewmaster Bo - updated
-  - NPC title added (Brews)
