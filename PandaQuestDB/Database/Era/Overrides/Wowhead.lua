@@ -6578,6 +6578,14 @@ ns.Overrides.wowhead = {
                 "grove.",
             rewardChoices = {{5596, 1}, {5595, 1}},
         },
+        [936] = {
+            description = "Excuse me <class>, but I'd like just a moment of your time if possible.\n\nThe " ..
+                "Cenarion Circle in Thunder Bluff is most interested in seasoned adventurers such as " ..
+                "yourself to lend them aid in a vital research project. While I do not know the " ..
+                "specifics, I can inform you that none other than Hamuul Runetotem is spearheading this " ..
+                "research.\n\nPlease - if you are interested, speak with him directly on the Elder Rise " ..
+                "within Thunder Bluff proper.",
+        },
         [937] = {
             description = "I was dispatched with a small group of Sentinels here to protect the Oracle " ..
                 "Tree from the harpies that have made nests all around the glade. Little by little we are " ..
