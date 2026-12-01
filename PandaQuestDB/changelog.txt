@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.958
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,969 NPCs, 12 objects
+- npc 34719 - Crewman Grit - updated
+  - coordinates: 9 spawn points added in The Barrens
+  - coordinates: 8 spawn points added in Durotar
+  - coordinates: 7 spawn points added in Mulgore
+  - coordinates: 4 spawn points added in Orgrimmar
+  - coordinates: also changed in 1 more zone
+
 0.2.957
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,968 NPCs, 12 objects
 - npc 34837 - Tiny Raptor - updated
@@ -60,11 +69,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 164 NPCs, 8 objects
 - npc 70688 - Direhorn Spirit - updated
   - NPC level added (92)
-
-0.2.947
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,955 NPCs, 12 objects
-- npc 69811 - Yalia's Tiger - updated
-  - NPC level added (90)
-- npc 71444 - Cow - updated
-  - NPC level added (1)
-  - coordinates: 1 spawn point added in Timeless Isle
