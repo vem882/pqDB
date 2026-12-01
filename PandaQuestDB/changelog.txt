@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.942
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,949 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 162 NPCs, 8 objects
+- npc 31654 - Horde Demolitionist - updated
+  - coordinates: 3 spawn points added in Tirisfal Glades
+
 0.2.941
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,948 NPCs, 12 objects
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 101 NPCs, 11 objects
@@ -67,11 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 71836 - Small Illusionary Flamecaller - updated
   - NPC level added (92)
-
-0.2.930
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,933 NPCs, 12 objects
-- npc 71107 - Xuen - updated
-  - NPC title added (The White Tiger)
-  - NPC level added (90)
-- npc 71995 - Leven Dawnblade - updated
-  - NPC level added (90)
