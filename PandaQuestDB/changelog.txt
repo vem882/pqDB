@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.963
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,975 NPCs, 12 objects
+- npc 51794 - Taunka'le Brave - updated
+  - coordinates: 3 spawn points added in Dragonblight
+  - coordinates: 1 spawn point added in Borean Tundra
+
 0.2.962
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,974 NPCs, 12 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 104 NPCs, 11 objects
@@ -80,9 +86,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Turalyon's Might)
 - npc 73814 - Noodle-Maker Monmon - updated
   - NPC title added (Jungle Style Noodles)
-
-0.2.952
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,960 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 166 NPCs, 8 objects
-- npc 69054 - 7th Legion Champion - updated
-  - NPC level added (90)
