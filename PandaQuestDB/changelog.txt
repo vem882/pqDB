@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.932
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,936 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 161 NPCs, 8 objects
+- npc 68794 - Esme Sunshadow - updated
+  - NPC title added (Purveyor of Underhanded Things)
+  - NPC level added (90)
+
 0.2.931
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,935 NPCs, 12 objects
 - npc 70059 - Stunted Direhorn - updated
@@ -74,9 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (SI:7)
 - npc 73091 - Blackfuse Sellsword - updated
   - NPC title added (Blackfuse Company)
-
-0.2.921
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,916 NPCs, 12 objects
-- npc 72144 - Zevrost - updated
-  - NPC title added (Warlock Trainer)
-  - NPC level added (60)
