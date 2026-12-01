@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.938
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,945 NPCs, 12 objects
+- npc 68948 - Sha-touched Claw - updated
+  - NPC level added (90)
+
 0.2.937
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,944 NPCs, 12 objects
 - npc 71862 - Eternal Warrior Boss - updated
@@ -67,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 100 NPCs, 11 objects
 - npc 68102 - Wakened Mogu - updated
   - NPC level added (90)
-
-0.2.927
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,929 NPCs, 12 objects
-- npc 73422 - Miss Jadepaw - updated
-  - NPC title added (Jewelcrafting Supplies)
