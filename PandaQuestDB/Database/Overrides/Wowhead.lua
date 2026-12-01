@@ -83818,6 +83818,7 @@ ns.Overrides.wowhead = {
         [69050] = {maxLevel = 93, minLevel = 93},
         [69051] = {maxLevel = 93, minLevel = 93},
         [69052] = {maxLevel = 93, minLevel = 93},
+        [69054] = {maxLevel = 90, minLevel = 90},
         [69062] = {subName = "Trade Supplies"},
         [69073] = {maxLevel = 90, minLevel = 90},
         [69099] = {subName = "The Storm Lord"},
