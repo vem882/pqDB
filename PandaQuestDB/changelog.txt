@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.940
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,947 NPCs, 12 objects
+- database - advisor suggestions: 0 items, 13,535 quests from 3 game versions
+- npc 50816 - Spothide - updated
+  - coordinates: 7 spawn points added in Krasarang Wilds
+- npc 71151 - Baine Bloodhoof - updated
+  - NPC title added (High Chieftain)
+
 0.2.938
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,945 NPCs, 12 objects
 - npc 68948 - Sha-touched Claw - updated
@@ -65,10 +73,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.929
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,931 NPCs, 12 objects
 - npc 70450 - Farmer Yoon - updated
-  - NPC level added (90)
-
-0.2.928
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,930 NPCs, 12 objects
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 100 NPCs, 11 objects
-- npc 68102 - Wakened Mogu - updated
   - NPC level added (90)
