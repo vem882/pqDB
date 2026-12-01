@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.957
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,968 NPCs, 12 objects
+- npc 34837 - Tiny Raptor - updated
+  - coordinates: 1 spawn point added in The Barrens
+- npc 50945 - Scruff - updated
+  - coordinates: 5 spawn points added in Dustwallow Marsh
+  - coordinates: 2 spawn points added in Southern Barrens
+- npc 50951 - Carapin - updated
+  - coordinates: 3 spawn points added in Vale of Eternal Blossoms
+
 0.2.956
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,965 NPCs, 12 objects
 - npc 50949 - Finn's Gambit - updated
@@ -58,6 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 71444 - Cow - updated
   - NPC level added (1)
   - coordinates: 1 spawn point added in Timeless Isle
-
-0.2.946
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 103 NPCs, 11 objects
