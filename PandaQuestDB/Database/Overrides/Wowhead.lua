@@ -83861,6 +83861,7 @@ ns.Overrides.wowhead = {
         [69754] = {subName = "Kirin Tor"},
         [69782] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [69784] = {maxLevel = 90, minLevel = 90},
+        [69797] = {maxLevel = 93, minLevel = 93, subName = "Regent Lord of Quel'Thalas"},
         [69824] = {maxLevel = 91, minLevel = 91},
         [69836] = {maxLevel = 92, minLevel = 92},
         [69838] = {maxLevel = 9999, minLevel = 9999, subName = "Grand Magister Rommath's Guardian"},
