@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.928
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,930 NPCs, 12 objects
+- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 100 NPCs, 11 objects
+- npc 68102 - Wakened Mogu - updated
+  - NPC level added (90)
+
 0.2.927
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,929 NPCs, 12 objects
 - npc 73422 - Miss Jadepaw - updated
@@ -74,7 +80,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Isle of Giants
 - npc 70741 - Hamfisted Bruiser - updated
   - NPC title added (Grizzle's Bodyguard)
-
-0.2.917
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 99 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 160 NPCs, 8 objects
