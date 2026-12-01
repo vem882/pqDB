@@ -82546,6 +82546,7 @@ ns.Overrides.wowhead = {
         },
         [46200] = {spawns = {[139] = {{48.8, 24.8}, {53.2, 32.2}, {58.2, 41.6}}}, zoneID = 139},
         [46201] = {spawns = {[139] = {{61.4, 43.6}}}, zoneID = 139},
+        [46298] = {spawns = {[5146] = {{63, 23}}}, zoneID = 5146},
         [46479] = {
             spawns = {[440] = {{61.6, 28}, {62.2, 23.8}, {62.4, 23.4}, {65, 27.2}, {66.8, 23.6}}},
             zoneID = 440,
@@ -83966,6 +83967,7 @@ ns.Overrides.wowhead = {
         [71111] = {subName = "Servant of Y'Shaarj"},
         [71131] = {subName = "Horde Logistics Officer"},
         [71139] = {subName = "The Black Prince"},
+        [71140] = {maxLevel = 90, minLevel = 90},
         [71165] = {subName = "The Black Prince"},
         [71169] = {maxLevel = 90, minLevel = 90, subName = "The Red Crane"},
         [71249] = {subName = "High Chieftain"},
@@ -84032,6 +84034,7 @@ ns.Overrides.wowhead = {
         [72006] = {maxLevel = 14, minLevel = 14, subName = "Oriana's Companion"},
         [72144] = {maxLevel = 60, minLevel = 60, subName = "Warlock Trainer"},
         [72152] = {maxLevel = 40, minLevel = 40, subName = "Warlock Trainer"},
+        [72175] = {subName = "Rogue Trainer"},
         [72193] = {subName = "The Gushing Maw"},
         [72254] = {maxLevel = 90, minLevel = 90},
         [72264] = {maxLevel = 92, minLevel = 92},
