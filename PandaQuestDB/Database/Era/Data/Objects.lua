@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.16.0+v1.1.7 (Classic Era database + corrections from QuestieDB 1.1.7). DO NOT EDIT.
--- Built: 2026-11-29T02:10:15Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.17.0+v1.1.8 (Classic Era database + corrections from QuestieDB 1.1.8). DO NOT EDIT.
+-- Built: 2026-12-01T22:11:33Z. Schema version 1.
 -- Format: ns.Data.objects is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- objectKeys schema (7 fields). Load with loadstring(ns.Data.objects)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.

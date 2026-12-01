@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.16.0+v1.1.7 (Forever database + corrections from QuestieDB 1.1.7). DO NOT EDIT.
--- Built: 2026-11-29T02:10:15Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.17.0+v1.1.8 (Forever database + corrections from QuestieDB 1.1.8). DO NOT EDIT.
+-- Built: 2026-12-01T22:11:33Z. Schema version 1.
 -- Zone tables merged like Questie's ZoneDB.Initialize() (base table + MoP override table).
 -- ns.Data.dungeons[areaId] = { name, alternativeAreaIds|nil, parentAreaId, { {areaId, x, y}, ... } entrances (Alliance),
 --   [5] = Horde entrances when they differ (Alterac Valley, Warsong Gulch) }.
@@ -3711,8 +3711,13 @@ ns.Data.dungeons = {
   [16074] = {"Karazhan Crypts",nil,41,{{41,39.99,74.16}}},
   [16236] = {"Scarlet Enclave",nil,139,{{139,60.14,75.32}}},
   [16544] = {"City of Dalaran",nil,36,{{36,8.46,59.21}}},
+  [16550] = {"The Drowned City",nil,33,{{33,21.24,27.81}}},
+  [16554] = {"Blackmaw Hold",nil,16,{{16,38.58,33.22}}},
   [16611] = {"Ruins of Lordaeron",nil,1497,{{1497,72.41,11.37}}},
+  [16620] = {"Alcaz Prison",nil,15,{{15,75.27,14.09}}},
+  [16667] = {"The Shaper's Terrace",nil,490,{{490,48,6.03}}},
   [16732] = {"Excavation Site: Wetlands",nil,11,{{11,47.79,56.16}}},
+  [16842] = {"Krol'dok Stronghold",nil,16591,{{16591,37.45,37.3}}},
   [16919] = {"The Hall of Thanes",nil,1537,{{1537,27.63,47.83}}},
 }
 ns.Data.instanceIdToAreaId = {
