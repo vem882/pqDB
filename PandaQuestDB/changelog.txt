@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.947
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,955 NPCs, 12 objects
+- npc 69811 - Yalia's Tiger - updated
+  - NPC level added (90)
+- npc 71444 - Cow - updated
+  - NPC level added (1)
+  - coordinates: 1 spawn point added in Timeless Isle
+
 0.2.946
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 103 NPCs, 11 objects
 
@@ -62,12 +70,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,942 NPCs, 12 objects
 - npc 71100 - Underpaid Engineer - updated
   - NPC level added (90)
-
-0.2.935
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,941 NPCs, 12 objects
-- npc 46298 - Abyssal Seahorse, Action Trigger Test, Events - updated
-  - coordinates: 1 spawn point added in Vashj'ir
-- npc 71140 - Halfhill Kid - updated
-  - NPC level added (90)
-- npc 72175 - Ormok - updated
-  - NPC title added (Rogue Trainer)
