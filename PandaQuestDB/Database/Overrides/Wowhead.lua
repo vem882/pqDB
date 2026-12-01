@@ -83974,6 +83974,7 @@ ns.Overrides.wowhead = {
         [73657] = {subName = "Food & Drink"},
         [73666] = {maxLevel = 93, minLevel = 93},
         [73691] = {subName = "The Timewalkers"},
+        [73818] = {maxLevel = 90, minLevel = 90},
         [73913] = {maxLevel = 85, minLevel = 85, subName = "Pandaran Brews"},
         [73919] = {subName = "Removes a Racing Ram's fatigue."},
         [73927] = {subName = "King of Gnomes"},
