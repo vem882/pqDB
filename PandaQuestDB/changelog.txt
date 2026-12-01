@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.937
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,944 NPCs, 12 objects
+- npc 71862 - Eternal Warrior Boss - updated
+  - NPC title added (Blades of Eternity)
+- npc 73633 - Sassy Seedling - updated
+  - NPC title added (Cowardly Zue's Companion)
+  - NPC level added (90)
+
 0.2.936
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,942 NPCs, 12 objects
 - npc 71100 - Underpaid Engineer - updated
@@ -64,10 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,929 NPCs, 12 objects
 - npc 73422 - Miss Jadepaw - updated
   - NPC title added (Jewelcrafting Supplies)
-
-0.2.926
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,928 NPCs, 12 objects
-- npc 69740 - Twisted Fate - updated
-  - NPC level added (92)
-- npc 73725 - Xiang-Lin - updated
-  - NPC title added (The Jade Shaper)
