@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.920
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,915 NPCs, 12 objects
+- npc 71314 - Chi-Ji - updated
+  - NPC level added (90)
+
 0.2.919
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,914 NPCs, 12 objects
 - npc 73003 - Brewmaster Bo - updated
@@ -59,10 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (100)
 - npc 72407 - Roxxik - updated
   - NPC title added (Engineering Trainer)
-
-0.2.909
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,903 NPCs, 12 objects
-- npc 68971 - Explorers' League Researcher - updated
-  - NPC level added (90)
-- npc 69493 - Wall Worm - updated
-  - NPC level added (5)

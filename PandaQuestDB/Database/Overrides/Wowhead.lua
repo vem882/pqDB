@@ -83950,6 +83950,7 @@ ns.Overrides.wowhead = {
         [71270] = {maxLevel = 100, minLevel = 100, subName = "The Jade Serpent"},
         [71279] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [71312] = {maxLevel = 90, minLevel = 90},
+        [71314] = {maxLevel = 90, minLevel = 90},
         [71318] = {maxLevel = 90, minLevel = 90},
         [71321] = {maxLevel = 92, minLevel = 92, subName = "Aspect of Death"},
         [71323] = {maxLevel = 92, minLevel = 92},
