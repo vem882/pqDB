@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.936
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,942 NPCs, 12 objects
+- npc 71100 - Underpaid Engineer - updated
+  - NPC level added (90)
+
 0.2.935
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,941 NPCs, 12 objects
 - npc 46298 - Abyssal Seahorse, Action Trigger Test, Events - updated
@@ -66,15 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 73725 - Xiang-Lin - updated
   - NPC title added (The Jade Shaper)
-
-0.2.925
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,926 NPCs, 12 objects
-- npc 68941 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
-  - NPC level added (9,999)
-- npc 70045 - Sunreaver Assassin - updated
-  - NPC level added (90)
-- npc 71619 - Ethan Natice - updated
-  - NPC title added (Glorious Conquest Quartermaster)
-  - NPC level added (91)
-  - coordinates: 1 spawn point added in Valley of the Four Winds

@@ -83960,6 +83960,7 @@ ns.Overrides.wowhead = {
         [71065] = {maxLevel = 92, minLevel = 92, subName = "Lord of the Shado-Pan"},
         [71081] = {maxLevel = 93, minLevel = 93},
         [71085] = {maxLevel = 93, minLevel = 93, subName = "Terror of the High Seas"},
+        [71100] = {maxLevel = 90, minLevel = 90},
         [71103] = {subName = "Hired Mercenary"},
         [71105] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [71107] = {maxLevel = 90, minLevel = 90, subName = "The White Tiger"},
