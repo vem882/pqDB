@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.910
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,906 NPCs, 12 objects
+- npc 69184 - Risen Drakkari Warrior - updated
+  - NPC level added (91)
+- npc 71270 - Yu'lon - updated
+  - NPC title added (The Jade Serpent)
+  - NPC level added (100)
+- npc 72407 - Roxxik - updated
+  - NPC title added (Engineering Trainer)
+
 0.2.909
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,903 NPCs, 12 objects
 - npc 68971 - Explorers' League Researcher - updated
@@ -72,8 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 155 NPCs, 8 objects
 - npc 73818 - Trillium-Bladed Rock Cutter - updated
   - NPC level added (90)
-
-0.2.899
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,888 NPCs, 11 objects
-- npc 72264 - Manifestation of Corruption - updated
-  - NPC level added (92)
