@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.929
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,931 NPCs, 12 objects
+- npc 70450 - Farmer Yoon - updated
+  - NPC level added (90)
+
 0.2.928
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,930 NPCs, 12 objects
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 100 NPCs, 11 objects
@@ -70,13 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,914 NPCs, 12 objects
 - npc 73003 - Brewmaster Bo - updated
   - NPC title added (Brews)
-
-0.2.918
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,913 NPCs, 12 objects
-- npc 65079 - Salyin Warscout - updated
-  - coordinates: 2 spawn points added in Isle of Thunder
-  - coordinates: 1 spawn point added in Mount Hyjal
-  - coordinates: 1 spawn point added in Krasarang Wilds
-  - coordinates: 1 spawn point added in Isle of Giants
-- npc 70741 - Hamfisted Bruiser - updated
-  - NPC title added (Grizzle's Bodyguard)
