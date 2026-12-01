@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.927
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,929 NPCs, 12 objects
+- npc 73422 - Miss Jadepaw - updated
+  - NPC title added (Jewelcrafting Supplies)
+
 0.2.926
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,928 NPCs, 12 objects
 - npc 69740 - Twisted Fate - updated
@@ -73,8 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.917
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 99 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 160 NPCs, 8 objects
-
-0.2.916
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,911 NPCs, 12 objects
-- npc 69997 - Progenitus - updated
-  - NPC title added (The Firstborn)
