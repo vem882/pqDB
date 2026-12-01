@@ -2,6 +2,20 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.901
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,892 NPCs, 11 objects
+- npc 27855 - Plagued Vermin - updated
+  - coordinates: 38 spawn points added in Stormwind City
+  - coordinates: 32 spawn points added in Shattrath City
+  - coordinates: 17 spawn points added in Orgrimmar
+  - coordinates: 10 spawn points added in Ironforge
+  - coordinates: also changed in 4 more zones
+- npc 37946 - Duskhaven Watchman - updated
+  - coordinates: 15 spawn points added in Gilneas
+- npc 71105 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+
 0.2.900
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,889 NPCs, 11 objects
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 96 NPCs, 11 objects
@@ -57,7 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,880 NPCs, 11 objects
 - npc 69824 - Shan'ze Pyromancer - updated
   - NPC level added (91)
-
-0.2.890
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 93 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 152 NPCs, 8 objects
