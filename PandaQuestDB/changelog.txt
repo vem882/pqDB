@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.960
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,972 NPCs, 12 objects
+- npc 50859 - Glimmer - updated
+  - coordinates: 17 spawn points added in The Jade Forest
+
 0.2.959
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,971 NPCs, 12 objects
 - npc 34066 - Raging Ancient - updated
@@ -63,10 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.950
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 165 NPCs, 8 objects
-
-0.2.949
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,958 NPCs, 12 objects
-- npc 69869 - Essence of Anima - updated
-  - NPC level added (92)
-- npc 72049 - Cranegnasher - updated
-  - NPC level added (90)
