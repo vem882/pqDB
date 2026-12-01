@@ -84044,6 +84044,7 @@ ns.Overrides.wowhead = {
         [73607] = {subName = "Prince of Stormwind"},
         [73622] = {subName = "Innkeeper"},
         [73632] = {subName = "Stable Master"},
+        [73642] = {maxLevel = 90, minLevel = 90},
         [73650] = {maxLevel = 90, minLevel = 90},
         [73656] = {subName = "Arms & Armor Repairs"},
         [73657] = {subName = "Food & Drink"},
