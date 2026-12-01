@@ -83728,6 +83728,7 @@ ns.Overrides.wowhead = {
         [68587] = {maxLevel = 90, minLevel = 90},
         [68591] = {maxLevel = 85, minLevel = 85},
         [68596] = {maxLevel = 85, minLevel = 85},
+        [68597] = {maxLevel = 85, minLevel = 85},
         [68617] = {maxLevel = 90, minLevel = 90},
         [68632] = {maxLevel = 90, minLevel = 90},
         [68633] = {maxLevel = 9999, minLevel = 9999},
@@ -84022,6 +84023,7 @@ ns.Overrides.wowhead = {
         [72570] = {maxLevel = 90, minLevel = 90},
         [72695] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [72723] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
+        [72724] = {subName = "The Black Prince"},
         [72758] = {
             spawns = {
                 [65] = {{87.4, 50.8}},
