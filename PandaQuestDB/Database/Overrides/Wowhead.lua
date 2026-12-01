@@ -83684,6 +83684,7 @@ ns.Overrides.wowhead = {
         [68326] = {maxLevel = 90, minLevel = 90},
         [68337] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
         [68342] = {maxLevel = 90, minLevel = 90},
+        [68345] = {maxLevel = 90, minLevel = 90},
         [68347] = {maxLevel = 90, minLevel = 90},
         [68353] = {maxLevel = 90, minLevel = 90},
         [68357] = {subName = "Korune Warlord"},
@@ -83916,6 +83917,7 @@ ns.Overrides.wowhead = {
         [70956] = {subName = "Foreman"},
         [70977] = {maxLevel = 93, minLevel = 93},
         [71027] = {subName = "SI:7"},
+        [71030] = {maxLevel = 92, minLevel = 92},
         [71065] = {maxLevel = 92, minLevel = 92, subName = "Lord of the Shado-Pan"},
         [71081] = {maxLevel = 93, minLevel = 93},
         [71085] = {maxLevel = 93, minLevel = 93, subName = "Terror of the High Seas"},
@@ -83943,6 +83945,7 @@ ns.Overrides.wowhead = {
         [71504] = {subName = "Blackfuse Company"},
         [71530] = {subName = "Test Realm Purveyor of PvP Pieces"},
         [71585] = {maxLevel = 40, minLevel = 40},
+        [71610] = {maxLevel = 90, minLevel = 90},
         [71617] = {
             maxLevel = 91,
             minLevel = 91,
