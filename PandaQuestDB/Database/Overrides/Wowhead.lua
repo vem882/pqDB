@@ -83907,6 +83907,7 @@ ns.Overrides.wowhead = {
         [70438] = {subName = "The Black Prince"},
         [70440] = {subName = "The Last Queen"},
         [70443] = {subName = "Gentlecow Of Test Realm Leisure"},
+        [70450] = {maxLevel = 90, minLevel = 90},
         [70475] = {subName = "The Biting Wind"},
         [70476] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [70480] = {maxLevel = 90, minLevel = 90},
