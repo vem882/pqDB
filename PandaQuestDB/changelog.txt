@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.907
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,900 NPCs, 12 objects
+- npc 68345 - Vengeful Soul - updated
+  - NPC level added (90)
+- npc 71030 - Overseer Elaglo - updated
+  - NPC level added (92)
+- npc 71610 - Healing Tide Totem - updated
+  - NPC level added (90)
+
 0.2.906
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,897 NPCs, 12 objects
 - npc 10938 - Redpath the Corrupted - updated
@@ -66,8 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,886 NPCs, 11 objects
 - npc 64192 - Shao-Tien Subjugator - updated
   - coordinates: 16 spawn points added in Vale of Eternal Blossoms
-
-0.2.896
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,885 NPCs, 11 objects
-- npc 70274 - Wizak Blastbait - updated
-  - NPC level added (90)
