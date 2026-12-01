@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.926
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,928 NPCs, 12 objects
+- npc 69740 - Twisted Fate - updated
+  - NPC level added (92)
+- npc 73725 - Xiang-Lin - updated
+  - NPC title added (The Jade Shaper)
+
 0.2.925
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,926 NPCs, 12 objects
 - npc 68941 - Garrosh Hellscream - updated
@@ -71,6 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,911 NPCs, 12 objects
 - npc 69997 - Progenitus - updated
   - NPC title added (The Firstborn)
-
-0.2.915
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 98 NPCs, 11 objects
