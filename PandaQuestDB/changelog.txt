@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.922
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,920 NPCs, 12 objects
+- npc 68064 - Dwarf Laborer - updated
+  - NPC level added (85)
+- npc 69050 - Crimson Fog - updated
+  - NPC level added (93)
+- npc 71929 - Sully "The Pickle" McLeary - updated
+  - NPC title added (SI:7)
+- npc 73091 - Blackfuse Sellsword - updated
+  - NPC title added (Blackfuse Company)
+
 0.2.921
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,916 NPCs, 12 objects
 - npc 72144 - Zevrost - updated
@@ -55,8 +66,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,908 NPCs, 12 objects
 - npc 73642 - Carman Cheung - updated
   - NPC level added (90)
-
-0.2.911
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,907 NPCs, 12 objects
-- npc 71323 - Glacial Freeze Totem - updated
-  - NPC level added (92)
