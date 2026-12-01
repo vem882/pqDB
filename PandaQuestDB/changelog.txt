@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.948
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,956 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 164 NPCs, 8 objects
+- npc 70688 - Direhorn Spirit - updated
+  - NPC level added (92)
+
 0.2.947
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,955 NPCs, 12 objects
 - npc 69811 - Yalia's Tiger - updated
@@ -64,9 +70,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Blades of Eternity)
 - npc 73633 - Sassy Seedling - updated
   - NPC title added (Cowardly Zue's Companion)
-  - NPC level added (90)
-
-0.2.936
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,942 NPCs, 12 objects
-- npc 71100 - Underpaid Engineer - updated
   - NPC level added (90)
