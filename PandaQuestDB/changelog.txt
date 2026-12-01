@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.906
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,897 NPCs, 12 objects
+- npc 10938 - Redpath the Corrupted - updated
+  - coordinates: 13 spawn points added in Eastern Plaguelands
+
 0.2.905
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,896 NPCs, 12 objects
 - npc 72554 - Mezlik - updated
@@ -66,8 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,885 NPCs, 11 objects
 - npc 70274 - Wizak Blastbait - updated
   - NPC level added (90)
-
-0.2.895
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,884 NPCs, 11 objects
-- npc 19284 - Invading Felguard - updated
-  - coordinates: 17 spawn points added in Blasted Lands
