@@ -83950,6 +83950,7 @@ ns.Overrides.wowhead = {
         [70666] = {maxLevel = 92, minLevel = 92},
         [70677] = {maxLevel = 92, minLevel = 92, subName = "The Dynamite Monkey Monk"},
         [70678] = {maxLevel = 92, minLevel = 92},
+        [70688] = {maxLevel = 92, minLevel = 92},
         [70694] = {maxLevel = 92, minLevel = 92},
         [70706] = {maxLevel = 90, minLevel = 90},
         [70723] = {subName = "Luxury Food Vendor"},
