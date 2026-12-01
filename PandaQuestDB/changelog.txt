@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.956
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,965 NPCs, 12 objects
+- npc 50949 - Finn's Gambit - updated
+  - coordinates: 2 spawn points added in Silverpine Forest
+
 0.2.955
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,964 NPCs, 12 objects
 - npc 68365 - Lord Winifred Browne - updated
@@ -56,8 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.946
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 103 NPCs, 11 objects
-
-0.2.945
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,953 NPCs, 12 objects
-- npc 54241 - Mysterious Stranger - updated
-  - coordinates: 1 spawn point added in Mount Hyjal
