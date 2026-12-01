@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.954
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,963 NPCs, 12 objects
+- npc 69463 - Zandalari Wingrider - updated
+  - NPC level added (90)
+
 0.2.953
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,962 NPCs, 12 objects
 - npc 72315 - First Mate Laura Powley - updated
@@ -61,8 +66,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68986 - Li the Tamer - updated
   - NPC title added (Stable Master)
   - NPC level added (5)
-
-0.2.943
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,950 NPCs, 12 objects
-- npc 72014 - Gorgoth - updated
-  - NPC title added (Avatar of the Flame Lord)
