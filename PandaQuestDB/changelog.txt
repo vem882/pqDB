@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.908
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,901 NPCs, 12 objects
+- npc 69644 - Tinzo the Emberkeeper - updated
+  - NPC level added (92)
+
 0.2.907
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,900 NPCs, 12 objects
 - npc 68345 - Vengeful Soul - updated
@@ -70,8 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,887 NPCs, 11 objects
 - npc 71931 - Taran Zhu - updated
   - NPC title added (Lord of the Shado-Pan)
-
-0.2.897
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,886 NPCs, 11 objects
-- npc 64192 - Shao-Tien Subjugator - updated
-  - coordinates: 16 spawn points added in Vale of Eternal Blossoms

@@ -83817,6 +83817,7 @@ ns.Overrides.wowhead = {
         [69619] = {maxLevel = 90, minLevel = 90},
         [69622] = {maxLevel = 90, minLevel = 90},
         [69628] = {maxLevel = 92, minLevel = 92},
+        [69644] = {maxLevel = 92, minLevel = 92},
         [69663] = {subName = "The Hunt Master"},
         [69668] = {subName = "Kirin Tor"},
         [69670] = {subName = "The Silver Covenant"},
