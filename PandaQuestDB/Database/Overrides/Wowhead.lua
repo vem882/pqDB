@@ -84025,6 +84025,7 @@ ns.Overrides.wowhead = {
             zoneID = 6757,
         },
         [72939] = {maxLevel = 90, minLevel = 90, subName = "Shaman Trainer"},
+        [73003] = {subName = "Brews"},
         [73004] = {subName = "Brews"},
         [73015] = {maxLevel = 90, minLevel = 90},
         [73017] = {maxLevel = 85, minLevel = 85},

@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.919
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,914 NPCs, 12 objects
+- npc 73003 - Brewmaster Bo - updated
+  - NPC title added (Brews)
+
 0.2.918
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,913 NPCs, 12 objects
 - npc 65079 - Salyin Warscout - updated
@@ -61,8 +66,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 69493 - Wall Worm - updated
   - NPC level added (5)
-
-0.2.908
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,901 NPCs, 12 objects
-- npc 69644 - Tinzo the Emberkeeper - updated
-  - NPC level added (92)
