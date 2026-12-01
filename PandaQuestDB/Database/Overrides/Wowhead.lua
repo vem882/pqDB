@@ -83845,6 +83845,7 @@ ns.Overrides.wowhead = {
         [69967] = {maxLevel = 91, minLevel = 91, subName = "Conquest Quartermaster"},
         [69972] = {subName = "Glorious Conquest Quartermaster"},
         [69978] = {subName = "Conquest Quartermaster"},
+        [69997] = {subName = "The Firstborn"},
         [70022] = {subName = "The Bone Collector"},
         [70030] = {subName = "Jurassic Expedition"},
         [70034] = {subName = "Jurassic Expedition"},
