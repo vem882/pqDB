@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.966
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,978 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 168 NPCs, 8 objects
+- npc 40694 - Stormwind Soldier - updated
+  - coordinates: 1 spawn point added in Kelp'thar Forest
+
 0.2.965
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,977 NPCs, 12 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 105 NPCs, 11 objects
@@ -80,8 +86,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,965 NPCs, 12 objects
 - npc 50949 - Finn's Gambit - updated
   - coordinates: 2 spawn points added in Silverpine Forest
-
-0.2.955
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,964 NPCs, 12 objects
-- npc 68365 - Lord Winifred Browne - updated
-  - NPC title added (Financier)
