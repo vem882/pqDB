@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.949
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,958 NPCs, 12 objects
+- npc 69869 - Essence of Anima - updated
+  - NPC level added (92)
+- npc 72049 - Cranegnasher - updated
+  - NPC level added (90)
+
 0.2.948
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,956 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 164 NPCs, 8 objects
@@ -62,12 +69,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.938
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,945 NPCs, 12 objects
 - npc 68948 - Sha-touched Claw - updated
-  - NPC level added (90)
-
-0.2.937
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,944 NPCs, 12 objects
-- npc 71862 - Eternal Warrior Boss - updated
-  - NPC title added (Blades of Eternity)
-- npc 73633 - Sassy Seedling - updated
-  - NPC title added (Cowardly Zue's Companion)
   - NPC level added (90)
