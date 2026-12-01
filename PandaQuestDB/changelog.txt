@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.921
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,916 NPCs, 12 objects
+- npc 72144 - Zevrost - updated
+  - NPC title added (Warlock Trainer)
+  - NPC level added (60)
+
 0.2.920
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,915 NPCs, 12 objects
 - npc 71314 - Chi-Ji - updated
@@ -54,13 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,907 NPCs, 12 objects
 - npc 71323 - Glacial Freeze Totem - updated
   - NPC level added (92)
-
-0.2.910
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,906 NPCs, 12 objects
-- npc 69184 - Risen Drakkari Warrior - updated
-  - NPC level added (91)
-- npc 71270 - Yu'lon - updated
-  - NPC title added (The Jade Serpent)
-  - NPC level added (100)
-- npc 72407 - Roxxik - updated
-  - NPC title added (Engineering Trainer)
