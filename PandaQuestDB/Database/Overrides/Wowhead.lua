@@ -83913,6 +83913,7 @@ ns.Overrides.wowhead = {
         [72152] = {maxLevel = 40, minLevel = 40, subName = "Warlock Trainer"},
         [72193] = {subName = "The Gushing Maw"},
         [72254] = {maxLevel = 90, minLevel = 90},
+        [72264] = {maxLevel = 92, minLevel = 92},
         [72289] = {subName = "The Vale Rumbler"},
         [72302] = {subName = "Leader of the Kirin Tor"},
         [72317] = {maxLevel = 90, minLevel = 90},

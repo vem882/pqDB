@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.899
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,888 NPCs, 11 objects
+- npc 72264 - Manifestation of Corruption - updated
+  - NPC level added (92)
+
 0.2.898
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,887 NPCs, 11 objects
 - npc 71931 - Taran Zhu - updated
@@ -54,13 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,879 NPCs, 11 objects
 - npc 71462 - Tabula - updated
   - NPC level added (1)
-
-0.2.888
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,878 NPCs, 11 objects
-- npc 68141 - Kor'kron Infiltrator - updated
-  - NPC level added (90)
-- npc 68278 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
-  - NPC level added (93)
-- npc 71530 - Grievous Flaskataur, Esq. - updated
-  - NPC title added (Test Realm Purveyor of PvP Pi...)
