@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.964
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,976 NPCs, 12 objects
+- npc 38822 - Rageroar Siege Operator - updated
+  - coordinates: 1 spawn point added in Southern Barrens
+
 0.2.963
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,975 NPCs, 12 objects
 - npc 51794 - Taunka'le Brave - updated
@@ -79,10 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,963 NPCs, 12 objects
 - npc 69463 - Zandalari Wingrider - updated
   - NPC level added (90)
-
-0.2.953
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,962 NPCs, 12 objects
-- npc 72315 - First Mate Laura Powley - updated
-  - NPC title added (Turalyon's Might)
-- npc 73814 - Noodle-Maker Monmon - updated
-  - NPC title added (Jungle Style Noodles)
