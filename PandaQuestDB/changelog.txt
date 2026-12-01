@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.951
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,959 NPCs, 12 objects
+- npc 50249 - Camel - updated
+  - coordinates: 5 spawn points added in Feralas
+
 0.2.950
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 165 NPCs, 8 objects
 
@@ -60,11 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Classic Era: data from the PandaQuest portal: 3,713 quests, 101 NPCs, 11 objects
 - npc 71656 - Kor'kron Sniper - updated
   - NPC level added (92)
-
-0.2.940
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,947 NPCs, 12 objects
-- database - advisor suggestions: 0 items, 13,535 quests from 3 game versions
-- npc 50816 - Spothide - updated
-  - coordinates: 7 spawn points added in Krasarang Wilds
-- npc 71151 - Baine Bloodhoof - updated
-  - NPC title added (High Chieftain)
