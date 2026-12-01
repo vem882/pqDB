@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.903
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,894 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 158 NPCs, 8 objects
+- npc 68246 - Pandaren Laborer - updated
+  - NPC level added (85)
+- npc 68405 - Brawl Enthusiast - updated
+  - NPC level added (90)
+- object 221013 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+
 0.2.902
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 157 NPCs, 8 objects
 
@@ -64,8 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 153 NPCs, 8 objects
 - npc 72193 - Karkanos - updated
   - NPC title added (The Gushing Maw)
-
-0.2.892
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,881 NPCs, 11 objects
-- npc 68922 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
