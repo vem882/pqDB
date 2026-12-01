@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.944
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,952 NPCs, 12 objects
+- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 102 NPCs, 11 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 163 NPCs, 8 objects
+- npc 68968 - 7th Legion Champion - updated
+  - NPC level added (90)
+- npc 68986 - Li the Tamer - updated
+  - NPC title added (Stable Master)
+  - NPC level added (5)
+
 0.2.943
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,950 NPCs, 12 objects
 - npc 72014 - Gorgoth - updated
@@ -64,10 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,937 NPCs, 12 objects
 - npc 15138 - Silverpine Elite - updated
   - coordinates: 13 spawn points added in Silverpine Forest
-
-0.2.932
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,936 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 161 NPCs, 8 objects
-- npc 68794 - Esme Sunshadow - updated
-  - NPC title added (Purveyor of Underhanded Things)
-  - NPC level added (90)
