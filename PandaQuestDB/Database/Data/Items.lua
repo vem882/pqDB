@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.16.0+v1.1.7 (MoP database + corrections from QuestieDB 1.1.7). DO NOT EDIT.
--- Built: 2026-11-29T02:10:15Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.17.0+v1.1.8 (MoP database + corrections from QuestieDB 1.1.8). DO NOT EDIT.
+-- Built: 2026-12-01T22:11:33Z. Schema version 1.
 -- Format: ns.Data.items is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- itemKeys schema (16 fields). Load with loadstring(ns.Data.items)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -10070,7 +10070,7 @@ ns.Data.items = [=[return {
 [13542] = {"Demon Box",{11876},nil,nil,nil,nil,2048,nil,1,0,0,12,0},
 [13543] = {"Krastinov's Bag of Horrors UNUSED",nil,nil,nil,nil,nil,2048,nil,1,0,0,12,0},
 [13544] = {"Spectral Essence",nil,nil,nil,nil,{5384},nil,nil,60,0,0,4,0},
-[13545] = {"Shellfish",{11562,11563},{176582},nil,nil,nil,nil,nil,1,0,0,12,0},
+[13545] = {"Shellfish",{},{176582},nil,nil,nil,nil,nil,1,0,0,12,0},
 [13546] = {"Bloodbelly Fish",{11317},{},nil,nil,{5421},nil,nil,35,25,0,0,5,nil,{5386}},
 [13562] = {"Remains of Trey Lightforge",nil,nil,nil,nil,{5204},nil,nil,1,0,0,0,0},
 [13582] = {"Zergling Leash",nil,nil,nil,nil,{5805,5841,5842,5843,5844,5847,8547,9278,12781},134250560,nil,20,0,0,15,2},

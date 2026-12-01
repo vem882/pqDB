@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.16.0+v1.1.7 (MoP database + corrections from QuestieDB 1.1.7). DO NOT EDIT.
--- Built: 2026-11-29T02:10:15Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.17.0+v1.1.8 (MoP database + corrections from QuestieDB 1.1.8). DO NOT EDIT.
+-- Built: 2026-12-01T22:11:33Z. Schema version 1.
 -- ns.Data.meta: build info and counts. ns.Data.questTagCorrections[questID] = {tagID, tagName} (GetQuestTagInfo fixes).
 -- ns.Data.hiddenQuests[questID] = true (Questie blacklist, plus quests named as Blizzard placeholders such as <NYI>:
 -- not shown at all; see "Placeholder quests" in the generator); ns.Data.hideOnMapQuests[questID] = true
@@ -15,12 +15,12 @@ local _, ns = ...
 ns.Data = ns.Data or {}
 ns.Data.game = "mop"
 ns.Data.meta = {
-  ["built"] = "2026-11-29T02:10:15Z",
+  ["built"] = "2026-12-01T22:11:33Z",
   ["contentPhase"] = 5,
   ["counts"] = {["items"]=80049,["npcs"]=60224,["objects"]=20327,["questXP"]=17930,["quests"]=17693},
   ["expansion"] = "MoP",
   ["schemaVersion"] = 1,
-  ["source"] = "Questie 12.16.0+v1.1.7",
+  ["source"] = "Questie 12.17.0+v1.1.8",
 }
 ns.Data.questTagCorrections = {
   [19] = {1,"Elite"},
@@ -2543,6 +2543,10 @@ ns.Data.questTagCorrections = {
   [96776] = {81,"Dungeon"},
   [96800] = {81,"Dungeon"},
   [96876] = {1,"Elite"},
+  [96912] = {41,"PvP"},
+  [96913] = {41,"PvP"},
+  [96914] = {41,"PvP"},
+  [96915] = {41,"PvP"},
   [96983] = {1,"Elite"},
   [96984] = {81,"Dungeon"},
   [96986] = {81,"Dungeon"},
@@ -9403,6 +9407,7 @@ ns.Data.hiddenQuests = {
   [79594] = true,
   [79595] = true,
   [79637] = true,
+  [79731] = true,
   [80001] = true,
   [80164] = true,
   [80165] = true,
@@ -9541,6 +9546,7 @@ ns.Data.hiddenQuests = {
   [95457] = true,
   [96253] = true,
   [96254] = true,
+  [98426] = true,
   [99267] = true,
 }
 ns.Data.hideOnMapQuests = {

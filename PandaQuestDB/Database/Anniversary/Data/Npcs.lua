@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.16.0+v1.1.7 (TBC Anniversary database + corrections from QuestieDB 1.1.7). DO NOT EDIT.
--- Built: 2026-11-29T02:10:15Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.17.0+v1.1.8 (TBC Anniversary database + corrections from QuestieDB 1.1.8). DO NOT EDIT.
+-- Built: 2026-12-01T22:11:33Z. Schema version 1.
 -- Format: ns.Data.npcs is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- npcKeys schema (15 fields; waypoints = {[areaId] = { {{x,y},...} polylines }}). Load with loadstring(ns.Data.npcs)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -5400,7 +5400,7 @@ ns.Data.npcs = [=[return {
 [6846] = {"Defias Dockmaster",198,198,10,10,0,{[12]={{48.06,86.96}}},{[12]={{{48.05,87.26},{48.41,87.62},{48.09,86.9},{48.02,87.22}}}},12,nil,nil,27,nil,nil,0},
 [6866] = {"Defias Bodyguard",198,198,10,10,0,{[12]={{48.23,87.39}}},nil,12,nil,nil,17,nil,nil,0},
 [6867] = {"Tracking Hound",478,478,30,30,0,nil,nil,0,nil,nil,2,"H",nil,0},
-[6868] = {"Jarkal Mossmeld",2000,2000,35,35,0,{nil,nil,{{2.42,46.06}}},{nil,nil,{{{2.67,46.14},{3.18,46.33},{4.07,47.26},{3.64,47.73},{4.07,47.26},{3.18,46.33},{2.42,46.06}}}},3,{2202,2203,2258,2338,2339,2340},{2202,2203,2258,2318,2338,2339,2341},126,"H",nil,2},
+[6868] = {"Jarkal Mossmeld",2000,2000,35,35,0,{nil,nil,{{2.42,46.06}}},{},3,{2202,2203,2258,2338,2339,2340},{2202,2203,2258,2318,2338,2339,2341},126,"H",nil,2},
 [6886] = {"Onin MacHammar",137,137,12,12,0,{{{25.16,44.45}}},nil,1,{2239},{2238},55,"A",nil,2},
 [6887] = {"Yalda",1800,2100,50,55,0,{[148]={{37.42,45.18}}},nil,148,nil,nil,80,"A",nil,2},
 [6906] = {"Baelog",4800,4800,41,41,1,{[1337]={{-1,-1}}},nil,1337,{2240},{2398},122,"A",nil,2},

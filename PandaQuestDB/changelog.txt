@@ -2,6 +2,23 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.961
+- database - rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
+- database - Classic Era rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
+- database - TBC Anniversary rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
+- database - WoW Forever rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
+- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 104 NPCs, 11 objects
+- quest 5381 - Hand of Iruxos - updated
+  - data rewritten, nothing a player sees changed
+- quest 5386 - Catch of the Day - updated
+  - items it needs: +1
+- quest 5581 - Portals of the Legion - updated
+  - data rewritten, nothing a player sees changed
+- npc 6868 - Jarkal Mossmeld - updated
+  - patrol path removed
+- item 13545 - Shellfish - updated
+  - dropped by NPCs: -2
+
 0.2.960
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,972 NPCs, 12 objects
 - npc 50859 - Glimmer - updated
@@ -65,6 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,959 NPCs, 12 objects
 - npc 50249 - Camel - updated
   - coordinates: 5 spawn points added in Feralas
-
-0.2.950
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 165 NPCs, 8 objects
