@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.902
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 157 NPCs, 8 objects
+
 0.2.901
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,892 NPCs, 11 objects
 - npc 27855 - Plagued Vermin - updated
@@ -66,8 +69,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,881 NPCs, 11 objects
 - npc 68922 - Lady Jaina Proudmoore - updated
   - NPC title added (Leader of the Kirin Tor)
-
-0.2.891
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,880 NPCs, 11 objects
-- npc 69824 - Shan'ze Pyromancer - updated
-  - NPC level added (91)
