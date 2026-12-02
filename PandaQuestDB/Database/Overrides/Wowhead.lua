@@ -83901,6 +83901,7 @@ ns.Overrides.wowhead = {
         [69374] = {maxLevel = 9999, minLevel = 9999, subName = "Ward of Beasts"},
         [69387] = {maxLevel = 90, minLevel = 90},
         [69389] = {maxLevel = 90, minLevel = 90, subName = "The Reliquary"},
+        [69411] = {maxLevel = 90, minLevel = 90},
         [69433] = {subName = "Illusions and Transformations"},
         [69436] = {maxLevel = 90, minLevel = 90},
         [69461] = {subName = "Master of the Forge"},
