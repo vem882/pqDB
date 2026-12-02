@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.971
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,986 NPCs, 12 objects
+- npc 50388 - The Skitterer - updated
+  - coordinates: 12 spawn points added in Krasarang Wilds
+  - coordinates: 10 spawn points added in Valley of the Four Winds
+- npc 51001 - Venomclaw - updated
+  - coordinates: 3 spawn points added in Thousand Needles
+- npc 51510 - Grove Protector - updated
+  - coordinates: 1 spawn point added in Darkshore
+- npc 64400 - Mistfeather Gull - updated
+  - coordinates: 1 spawn point added in Dread Wastes
+
 0.2.970
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,982 NPCs, 12 objects
 - npc 72392 - Vol'jin - updated
@@ -71,8 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - patrol path removed
 - item 13545 - Shellfish - updated
   - dropped by NPCs: -2
-
-0.2.960
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,972 NPCs, 12 objects
-- npc 50859 - Glimmer - updated
-  - coordinates: 17 spawn points added in The Jade Forest
