@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1008
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 183 NPCs, 8 objects
+
 0.2.1007
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,045 NPCs, 12 objects
 - npc 50903 - Orlix the Swamplord - updated
@@ -70,8 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.998
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 180 NPCs, 8 objects
-
-0.2.997
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,031 NPCs, 12 objects
-- npc 70075 - Pit Lord - updated
-  - NPC level added (91)
