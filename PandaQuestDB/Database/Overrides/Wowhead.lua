@@ -84165,6 +84165,7 @@ ns.Overrides.wowhead = {
         [70427] = {maxLevel = 90, minLevel = 90},
         [70429] = {maxLevel = 92, minLevel = 92, subName = "Primordial Saurok Horror"},
         [70430] = {maxLevel = 92, minLevel = 92},
+        [70437] = {subName = "The Thunder King"},
         [70438] = {subName = "The Black Prince"},
         [70440] = {subName = "The Last Queen"},
         [70443] = {subName = "Gentlecow Of Test Realm Leisure"},

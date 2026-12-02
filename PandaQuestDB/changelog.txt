@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1000
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,033 NPCs, 12 objects
+- npc 70437 - Lei Shen - updated
+  - NPC title added (The Thunder King)
+
 0.2.999
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,032 NPCs, 12 objects
 - npc 70516 - Image of Wrathion - updated
@@ -52,10 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,023 NPCs, 12 objects
 - npc 71225 - Shadow Step-o-matic 5000 - updated
   - NPC title added (SI:7 Spygear)
-
-0.2.989
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,022 NPCs, 12 objects
-- npc 23230 - Shartuul - updated
-  - coordinates: 11 spawn points added in Blade's Edge Mountains
-- npc 50738 - Shimmerscale - updated
-  - coordinates: 12 spawn points added in Swamp of Sorrows
