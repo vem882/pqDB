@@ -81801,6 +81801,12 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1537,
         },
+        [35603] = {
+            spawns = {
+                [1638] = {{56.4, 54.8}, {59.2, 77.4}, {59.2, 77.6}, {59.6, 77.6}, {59.6, 78.6}, {59.8, 77.4}},
+            },
+            zoneID = 1638,
+        },
         [36472] = {subName = "Secret Laboratory Archives"},
         [36601] = {
             spawns = {[16] = {{48.8, 26}, {49, 28.2}, {49.2, 30}, {49.4, 28.6}, {49.6, 28.4}, {49.6, 28.6}}},
@@ -83890,6 +83896,7 @@ ns.Overrides.wowhead = {
         [68284] = {maxLevel = 90, minLevel = 90},
         [68287] = {subName = "High Chieftain"},
         [68312] = {subName = "Explorer's League"},
+        [68322] = {subName = "Champion of the Light"},
         [68326] = {maxLevel = 90, minLevel = 90},
         [68337] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
         [68342] = {maxLevel = 90, minLevel = 90},
@@ -83961,6 +83968,7 @@ ns.Overrides.wowhead = {
         [68794] = {maxLevel = 90, minLevel = 90, subName = "Purveyor of Underhanded Things"},
         [68795] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68798] = {maxLevel = 90, minLevel = 90},
+        [68801] = {maxLevel = 90, minLevel = 90},
         [68812] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68821] = {maxLevel = 90, minLevel = 90},
         [68828] = {maxLevel = 90, minLevel = 90},
