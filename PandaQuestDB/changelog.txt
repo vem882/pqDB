@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.997
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,031 NPCs, 12 objects
+- npc 70075 - Pit Lord - updated
+  - NPC level added (91)
+
 0.2.996
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,030 NPCs, 12 objects
 - npc 69354 - Lightning Elemental - updated
@@ -67,9 +72,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68322 - Muerta - updated
   - NPC title added (Champion of the Light)
 - npc 68801 - Flora - updated
-  - NPC level added (90)
-
-0.2.986
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,012 NPCs, 12 objects
-- npc 68990 - Brawl Enthusiast - updated
   - NPC level added (90)

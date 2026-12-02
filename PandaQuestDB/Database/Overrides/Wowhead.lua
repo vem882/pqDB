@@ -84125,6 +84125,7 @@ ns.Overrides.wowhead = {
         [70059] = {maxLevel = 90, minLevel = 90},
         [70068] = {maxLevel = 93, minLevel = 93, subName = "The Unsullied"},
         [70073] = {maxLevel = 92, minLevel = 92},
+        [70075] = {maxLevel = 91, minLevel = 91},
         [70100] = {maxLevel = 90, minLevel = 90},
         [70125] = {subName = "Test Realm Inhabitant"},
         [70126] = {maxLevel = 90, minLevel = 90},
