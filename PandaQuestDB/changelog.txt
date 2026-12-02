@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1030
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,077 NPCs, 12 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 115 NPCs, 11 objects
+- npc 68140 - Hungering Soul Fragment - updated
+  - NPC level added (90)
+- npc 69907 - Kroshik - updated
+  - NPC level added (90)
+
 0.2.1029
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,075 NPCs, 12 objects
 - npc 69322 - Capps Carlin - updated
@@ -60,10 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1020
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 113 NPCs, 11 objects
-
-0.2.1019
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,062 NPCs, 12 objects
-- npc 68475 - Bort Fizzwaggle - updated
-  - NPC level added (91)
-- npc 72515 - Orgrimmar Peon - updated
-  - NPC level added (90)
