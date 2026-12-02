@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.980
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,004 NPCs, 12 objects
+- npc 37211 - Sunwell Defender - updated
+  - coordinates: 1 spawn point added in Isle of Quel'Danas
+- npc 51897 - Scryer Arcane Guardian - updated
+  - coordinates: 1 spawn point added in Shattrath City
+- npc 68733 - Silver Covenant Subduer - updated
+  - NPC level added (90)
+- npc 71028 - Mercenary Bombardier - updated
+  - NPC level added (90)
+
 0.2.979
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,000 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 175 NPCs, 8 objects
@@ -82,9 +93,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,982 NPCs, 12 objects
 - npc 72392 - Vol'jin - updated
   - NPC level added (93)
-
-0.2.969
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,981 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 169 NPCs, 8 objects
-- npc 68677 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
