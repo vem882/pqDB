@@ -84219,6 +84219,7 @@ ns.Overrides.wowhead = {
             zoneID = 1497,
         },
         [198875] = {rank = 1},
+        [211332] = {rank = 0, subName = "Defiler's Scourgestone Exchange"},
         [244975] = {maxLevel = 91, minLevel = 91, rank = 1},
         [244995] = {maxLevel = 91, minLevel = 91, rank = 1},
         [245153] = {maxLevel = 91, minLevel = 91, rank = 1},
