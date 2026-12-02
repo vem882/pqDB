@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.989
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,022 NPCs, 12 objects
+- npc 23230 - Shartuul - updated
+  - coordinates: 11 spawn points added in Blade's Edge Mountains
+- npc 50738 - Shimmerscale - updated
+  - coordinates: 12 spawn points added in Swamp of Sorrows
+
 0.2.988
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,020 NPCs, 12 objects
 - npc 32359 - Argex Irongut - updated
@@ -83,13 +90,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 73604 - Trade Prince Gallywix - updated
   - NPC title added (Leader of the Bilgewater Cartel)
-
-0.2.978
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,996 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 174 NPCs, 8 objects
-- npc 50245 - Dormus the Camel-Hoarder - updated
-  - coordinates: 4 spawn points added in Feralas
-- npc 70047 - Glacial Freeze Totem - updated
-  - NPC level added (92)
-- npc 70379 - Lion's Landing Peasant - updated
-  - NPC level added (90)
