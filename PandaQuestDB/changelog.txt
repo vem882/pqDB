@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1022
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,066 NPCs, 12 objects
+- npc 71518 - Kor'kron Assassin - updated
+  - NPC level added (92)
+- npc 73147 - Ethan Natice - updated
+  - NPC title added (Glorious Conquest Quartermaster)
+
 0.2.1021
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,064 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 189 NPCs, 8 objects
@@ -72,6 +79,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 187 NPCs, 8 objects
 - npc 68700 - Fallen Shieldwall Soldier - updated
   - NPC level added (90)
-
-0.2.1011
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 110 NPCs, 11 objects
