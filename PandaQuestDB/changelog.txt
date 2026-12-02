@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1034
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 119 NPCs, 11 objects
+
 0.2.1033
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 118 NPCs, 11 objects
 
@@ -48,15 +51,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1024
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 190 NPCs, 8 objects
-
-0.2.1023
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,070 NPCs, 12 objects
-- npc 68514 - King Varian Wrynn - updated
-  - NPC title added (King of Stormwind)
-  - NPC level added (9,999)
-- npc 69391 - The Royal Chamberlain - updated
-  - NPC level added (90)
-- npc 73208 - Thrall - updated
-  - NPC title added (The Earthen Ring)
-- npc 73816 - Master Miantiao - updated
-  - NPC title added (Golden Dragon Noodles)
