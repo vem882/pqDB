@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.973
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,990 NPCs, 12 objects
+- npc 69904 - Violet Rise Peasant - updated
+  - NPC level added (90)
+
 0.2.972
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,989 NPCs, 12 objects
 - npc 25305 - Dancing Flames - updated
@@ -70,12 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 51794 - Taunka'le Brave - updated
   - coordinates: 3 spawn points added in Dragonblight
   - coordinates: 1 spawn point added in Borean Tundra
-
-0.2.962
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,974 NPCs, 12 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 104 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 167 NPCs, 8 objects
-- npc 26203 - Image of the Lich King - updated
-  - coordinates: 1 spawn point added in Borean Tundra
-- npc 50940 - Swee - updated
-  - coordinates: 3 spawn points added in Arathi Highlands
