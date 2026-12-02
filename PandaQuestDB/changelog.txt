@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1002
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,037 NPCs, 12 objects
+- npc 68250 - Unguloxx - updated
+  - NPC title added (The Murderaffe)
+- npc 70372 - Vereesa Windrunner - updated
+  - NPC title added (Ranger General of the Silver...)
+  - NPC level added (9,999)
+- npc 71620 - Armsmaster Holinka - updated
+  - NPC title added (Conquest Quartermaster)
+  - NPC level added (93)
+  - coordinates: 1 spawn point added in Valley of the Four Winds
+
 0.2.1001
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,034 NPCs, 12 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 108 NPCs, 11 objects
@@ -50,12 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,027 NPCs, 12 objects
 - npc 60000 - Shao-Tien Magus - updated
   - coordinates: 12 spawn points added in Vale of Eternal Blossoms
-
-0.2.991
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,026 NPCs, 12 objects
-- npc 52549 - Sergeant Thunderhorn - updated
-  - coordinates: 2 spawn points added in Orgrimmar
-- npc 69529 - Jade Forest Flame Guardian - updated
-  - NPC level added (85)
-- npc 72173 - Kareth - updated
-  - NPC title added (Blade Merchant)
