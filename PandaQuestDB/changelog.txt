@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1003
+- database - rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
+- database - Classic Era rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
+- database - TBC Anniversary rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
+- database - WoW Forever rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,039 NPCs, 12 objects
+- npc 50733 - Arness - updated
+  - coordinates: 5 spawn points added in Kun-Lai Summit
+- npc 68581 - Daggin Windbeard - updated
+  - NPC level added (90)
+
 0.2.1002
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,037 NPCs, 12 objects
 - npc 68250 - Unguloxx - updated
@@ -57,8 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,028 NPCs, 12 objects
 - npc 71358 - Crafty the Ambitious - updated
   - NPC title added (Big Blossom Mechanic)
-
-0.2.992
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,027 NPCs, 12 objects
-- npc 60000 - Shao-Tien Magus - updated
-  - coordinates: 12 spawn points added in Vale of Eternal Blossoms

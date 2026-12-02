@@ -82954,6 +82954,10 @@ ns.Overrides.wowhead = {
         [50664] = {spawns = {[5034] = {{39.2, 21.4}}}, zoneID = 5034},
         [50727] = {spawns = {[400] = {{94.2, 82}, {94.6, 81.4}, {94.6, 81.8}}}, zoneID = 400},
         [50730] = {spawns = {[46] = {{5, 38.4}, {5.2, 38.6}, {5.6, 38.4}, {5.8, 38.6}}}, zoneID = 46},
+        [50733] = {
+            spawns = {[5841] = {{36.4, 79.4}, {36.4, 79.6}, {36.6, 78}, {36.6, 79.4}, {36.6, 79.6}}},
+            zoneID = 5841,
+        },
         [50735] = {spawns = {[15] = {{51, 18}, {51.4, 16.8}, {51.6, 17.4}, {51.8, 16.4}}}, zoneID = 15},
         [50738] = {
             spawns = {
@@ -83963,6 +83967,7 @@ ns.Overrides.wowhead = {
         [68554] = {subName = "The Entourage"},
         [68560] = {subName = "Calf of Darkhide"},
         [68565] = {subName = "The Midnight Plunderer"},
+        [68581] = {maxLevel = 90, minLevel = 90},
         [68587] = {maxLevel = 90, minLevel = 90},
         [68591] = {maxLevel = 85, minLevel = 85},
         [68596] = {maxLevel = 85, minLevel = 85},

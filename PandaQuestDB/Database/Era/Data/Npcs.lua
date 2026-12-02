@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.17.0+v1.1.8 (Classic Era database + corrections from QuestieDB 1.1.8). DO NOT EDIT.
--- Built: 2026-12-01T22:11:33Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.17.1+v1.1.9 (Classic Era database + corrections from QuestieDB 1.1.9). DO NOT EDIT.
+-- Built: 2026-12-02T10:08:09Z. Schema version 1.
 -- Format: ns.Data.npcs is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- npcKeys schema (15 fields; waypoints = {[areaId] = { {{x,y},...} polylines }}). Load with loadstring(ns.Data.npcs)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
