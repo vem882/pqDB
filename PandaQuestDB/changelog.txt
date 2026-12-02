@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.979
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,000 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 175 NPCs, 8 objects
+- npc 40481 - Troll Celebrant - updated
+  - coordinates: 6 spawn points added in Durotar
+- npc 69430 - Darkeye Raven - updated
+  - NPC level added (1)
+- npc 69957 - Corrupted Anima - updated
+  - NPC level added (92)
+- npc 73604 - Trade Prince Gallywix - updated
+  - NPC title added (Leader of the Bilgewater Cartel)
+
 0.2.978
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,996 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 174 NPCs, 8 objects
@@ -76,8 +88,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 169 NPCs, 8 objects
 - npc 68677 - Lady Jaina Proudmoore - updated
   - NPC title added (Leader of the Kirin Tor)
-
-0.2.968
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,980 NPCs, 12 objects
-- npc 211332 - Korralin Hoperender - updated
-  - NPC title added (Defiler's Scourgestone Exchange)
