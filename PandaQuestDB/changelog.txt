@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1015
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,056 NPCs, 12 objects
+- npc 34310 - Keristrasza - updated
+  - coordinates: 6 spawn points added in Borean Tundra
+- npc 69004 - Lion's Faithful - updated
+  - NPC level added (90)
+
 0.2.1014
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,054 NPCs, 12 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 110 NPCs, 11 objects
@@ -61,10 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1005
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 109 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 182 NPCs, 8 objects
-
-0.2.1004
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,041 NPCs, 12 objects
-- npc 68979 - Voidbinder Zorlan - updated
-  - NPC title added (Item Upgrade)
-- npc 69664 - Mumta - updated
-  - NPC title added (Thief of Souls)
