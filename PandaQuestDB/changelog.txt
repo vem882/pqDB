@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.967
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,979 NPCs, 12 objects
+- npc 69411 - Zandalari Skyscreamer - updated
+  - NPC level added (90)
+
 0.2.966
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,978 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 168 NPCs, 8 objects
@@ -81,8 +86,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Southern Barrens
 - npc 50951 - Carapin - updated
   - coordinates: 3 spawn points added in Vale of Eternal Blossoms
-
-0.2.956
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,965 NPCs, 12 objects
-- npc 50949 - Finn's Gambit - updated
-  - coordinates: 2 spawn points added in Silverpine Forest
