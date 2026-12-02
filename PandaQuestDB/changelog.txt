@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1024
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 190 NPCs, 8 objects
+
 0.2.1023
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,070 NPCs, 12 objects
 - npc 68514 - King Varian Wrynn - updated
@@ -78,10 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Twix Gearspark's Companion)
 - npc 68981 - Voidbinder Shadzor - updated
   - NPC title added (Item Upgrade)
-
-0.2.1013
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,051 NPCs, 12 objects
-- npc 69625 - Sunreaver Ranger - updated
-  - NPC level added (90)
-- npc 71083 - Taran Zhu - updated
-  - NPC title added (Lord of the Shado-Pan)
