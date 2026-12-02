@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.998
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 180 NPCs, 8 objects
+
 0.2.997
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,031 NPCs, 12 objects
 - npc 70075 - Pit Lord - updated
@@ -63,13 +66,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Rare and Luxury Drink Vendor)
   - NPC level added (90)
 - npc 73900 - Darkspear Marksman - updated
-  - NPC level added (90)
-
-0.2.987
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,015 NPCs, 12 objects
-- npc 35603 - Magister Dalhyr - updated
-  - coordinates: 6 spawn points added in Thunder Bluff
-- npc 68322 - Muerta - updated
-  - NPC title added (Champion of the Light)
-- npc 68801 - Flora - updated
   - NPC level added (90)
