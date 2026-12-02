@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.992
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,027 NPCs, 12 objects
+- npc 60000 - Shao-Tien Magus - updated
+  - coordinates: 12 spawn points added in Vale of Eternal Blossoms
+
 0.2.991
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,026 NPCs, 12 objects
 - npc 52549 - Sergeant Thunderhorn - updated
@@ -72,12 +77,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 73142 - Armsmaster Holinka - updated
   - NPC title added (Conquest Quartermaster)
-
-0.2.981
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,007 NPCs, 12 objects
-- npc 39179 - Twinbraid's Flying Machine - updated
-  - coordinates: 4 spawn points added in Southern Barrens
-- npc 50836 - Cournith - updated
-  - coordinates: 5 spawn points added in Dread Wastes
-- npc 50901 - Teromak - updated
-  - coordinates: 3 spawn points added in Dustwallow Marsh
