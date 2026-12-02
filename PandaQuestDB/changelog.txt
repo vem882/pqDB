@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1028
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,073 NPCs, 12 objects
+- npc 39910 - Hinkles Fastblast - updated
+  - coordinates: 14 spawn points added in Dun Morogh
+
 0.2.1027
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 192 NPCs, 8 objects
 
@@ -67,7 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Twilight Highlands
 - npc 50842 - Magmagan - updated
   - coordinates: 5 spawn points added in Burning Steppes
-
-0.2.1017
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 111 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 188 NPCs, 8 objects
