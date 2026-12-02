@@ -84055,6 +84055,7 @@ ns.Overrides.wowhead = {
         [69334] = {subName = "Tushui Quartermaster"},
         [69339] = {maxLevel = 92, minLevel = 92},
         [69347] = {maxLevel = 92, minLevel = 92},
+        [69354] = {maxLevel = 91, minLevel = 91},
         [69355] = {subName = "The Sunreavers"},
         [69356] = {subName = "The Sunreavers"},
         [69357] = {subName = "The Sunreavers"},
