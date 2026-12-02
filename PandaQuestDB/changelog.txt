@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1006
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,044 NPCs, 12 objects
+- npc 50337 - Cackle - updated
+  - coordinates: 11 spawn points added in Arathi Highlands
+- npc 70271 - Kanrethad Ebonlocke - updated
+  - NPC title added (Leader of the Black Harvest)
+- npc 70362 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+
 0.2.1005
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 109 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 182 NPCs, 8 objects
@@ -66,8 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,030 NPCs, 12 objects
 - npc 69354 - Lightning Elemental - updated
   - NPC level added (91)
-
-0.2.995
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,029 NPCs, 12 objects
-- npc 39826 - Irradiated Trogg - updated
-  - coordinates: 4 spawn points added in Dun Morogh
