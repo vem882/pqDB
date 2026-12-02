@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1011
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 110 NPCs, 11 objects
+
 0.2.1010
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,048 NPCs, 12 objects
 - npc 32355 - Big Zokk Torquewrench - updated
@@ -72,8 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 181 NPCs, 8 objects
 - npc 73499 - Warden Drom'kor - updated
   - NPC title added (The Timewalkers)
-
-0.2.1000
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,033 NPCs, 12 objects
-- npc 70437 - Lei Shen - updated
-  - NPC title added (The Thunder King)
