@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.999
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,032 NPCs, 12 objects
+- npc 70516 - Image of Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+
 0.2.998
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 180 NPCs, 8 objects
 
@@ -53,17 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 11 spawn points added in Blade's Edge Mountains
 - npc 50738 - Shimmerscale - updated
   - coordinates: 12 spawn points added in Swamp of Sorrows
-
-0.2.988
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,020 NPCs, 12 objects
-- npc 32359 - Argex Irongut - updated
-  - coordinates: 2 spawn points added in Tanaris
-- npc 68078 - Iron Qon - updated
-  - NPC title added (Master of Quilen)
-- npc 70403 - Darkeye Raven - updated
-  - NPC level added (90)
-- npc 70713 - Haxxil Drinkmeister - updated
-  - NPC title added (Rare and Luxury Drink Vendor)
-  - NPC level added (90)
-- npc 73900 - Darkspear Marksman - updated
-  - NPC level added (90)
