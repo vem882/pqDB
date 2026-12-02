@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.977
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,993 NPCs, 12 objects
+- npc 34718 - Crewman Deadbolt - updated
+  - coordinates: 16 spawn points added in The Barrens
+  - coordinates: 12 spawn points added in Mulgore
+  - coordinates: 8 spawn points added in Durotar
+  - coordinates: 5 spawn points added in Southern Barrens
+  - coordinates: also changed in 2 more zones
+
 0.2.976
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,992 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 173 NPCs, 8 objects
@@ -67,9 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,979 NPCs, 12 objects
 - npc 69411 - Zandalari Skyscreamer - updated
   - NPC level added (90)
-
-0.2.966
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,978 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 168 NPCs, 8 objects
-- npc 40694 - Stormwind Soldier - updated
-  - coordinates: 1 spawn point added in Kelp'thar Forest
