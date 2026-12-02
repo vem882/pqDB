@@ -83288,6 +83288,7 @@ ns.Overrides.wowhead = {
         [52543] = {spawns = {[440] = {{51.4, 28}}}, zoneID = 440},
         [52545] = {spawns = {[1519] = {{74.8, 67.4}, {74.8, 67.6}}}, zoneID = 1519},
         [52546] = {spawns = {[1519] = {{74.8, 67.6}, {75, 67.4}}}, zoneID = 1519},
+        [52549] = {spawns = {[1637] = {{38.4, 70}, {38.6, 70}}}, zoneID = 1637},
         [52578] = {
             spawns = {
                 [16] = {
@@ -84062,6 +84063,7 @@ ns.Overrides.wowhead = {
         [69486] = {maxLevel = 90, minLevel = 90},
         [69493] = {maxLevel = 5, minLevel = 5},
         [69522] = {maxLevel = 89, minLevel = 89},
+        [69529] = {maxLevel = 85, minLevel = 85},
         [69530] = {maxLevel = 9999, minLevel = 9999},
         [69544] = {maxLevel = 90, minLevel = 90},
         [69566] = {maxLevel = 69, minLevel = 42},
@@ -84282,6 +84284,7 @@ ns.Overrides.wowhead = {
         [72049] = {maxLevel = 90, minLevel = 90},
         [72144] = {maxLevel = 60, minLevel = 60, subName = "Warlock Trainer"},
         [72152] = {maxLevel = 40, minLevel = 40, subName = "Warlock Trainer"},
+        [72173] = {subName = "Blade Merchant"},
         [72175] = {subName = "Rogue Trainer"},
         [72193] = {subName = "The Gushing Maw"},
         [72254] = {maxLevel = 90, minLevel = 90},

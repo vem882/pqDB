@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.991
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,026 NPCs, 12 objects
+- npc 52549 - Sergeant Thunderhorn - updated
+  - coordinates: 2 spawn points added in Orgrimmar
+- npc 69529 - Jade Forest Flame Guardian - updated
+  - NPC level added (85)
+- npc 72173 - Kareth - updated
+  - NPC title added (Blade Merchant)
+
 0.2.990
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,023 NPCs, 12 objects
 - npc 71225 - Shadow Step-o-matic 5000 - updated
@@ -72,14 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 5 spawn points added in Dread Wastes
 - npc 50901 - Teromak - updated
   - coordinates: 3 spawn points added in Dustwallow Marsh
-
-0.2.980
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,004 NPCs, 12 objects
-- npc 37211 - Sunwell Defender - updated
-  - coordinates: 1 spawn point added in Isle of Quel'Danas
-- npc 51897 - Scryer Arcane Guardian - updated
-  - coordinates: 1 spawn point added in Shattrath City
-- npc 68733 - Silver Covenant Subduer - updated
-  - NPC level added (90)
-- npc 71028 - Mercenary Bombardier - updated
-  - NPC level added (90)
