@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.996
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,030 NPCs, 12 objects
+- npc 69354 - Lightning Elemental - updated
+  - NPC level added (91)
+
 0.2.995
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,029 NPCs, 12 objects
 - npc 39826 - Irradiated Trogg - updated
@@ -68,10 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,012 NPCs, 12 objects
 - npc 68990 - Brawl Enthusiast - updated
   - NPC level added (90)
-
-0.2.985
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,011 NPCs, 12 objects
-- npc 72001 - Greater Corruption - updated
-  - NPC level added (92)
-- npc 73649 - Mama Stormstout - updated
-  - NPC title added (Food & Drink)
