@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.975
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,991 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 172 NPCs, 8 objects
+- npc 40511 - Balloon Throwing Station - updated
+  - coordinates: 2 spawn points added in Tanaris
+
 0.2.974
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 171 NPCs, 8 objects
 
@@ -67,8 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 105 NPCs, 11 objects
 - npc 68154 - Argent Peacekeeper - updated
   - NPC level added (80)
-
-0.2.964
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,976 NPCs, 12 objects
-- npc 38822 - Rageroar Siege Operator - updated
-  - coordinates: 1 spawn point added in Southern Barrens
