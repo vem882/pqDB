@@ -2,6 +2,20 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.988
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,020 NPCs, 12 objects
+- npc 32359 - Argex Irongut - updated
+  - coordinates: 2 spawn points added in Tanaris
+- npc 68078 - Iron Qon - updated
+  - NPC title added (Master of Quilen)
+- npc 70403 - Darkeye Raven - updated
+  - NPC level added (90)
+- npc 70713 - Haxxil Drinkmeister - updated
+  - NPC title added (Rare and Luxury Drink Vendor)
+  - NPC level added (90)
+- npc 73900 - Darkspear Marksman - updated
+  - NPC level added (90)
+
 0.2.987
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,015 NPCs, 12 objects
 - npc 35603 - Magister Dalhyr - updated
@@ -79,12 +93,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 70379 - Lion's Landing Peasant - updated
   - NPC level added (90)
-
-0.2.977
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,993 NPCs, 12 objects
-- npc 34718 - Crewman Deadbolt - updated
-  - coordinates: 16 spawn points added in The Barrens
-  - coordinates: 12 spawn points added in Mulgore
-  - coordinates: 8 spawn points added in Durotar
-  - coordinates: 5 spawn points added in Southern Barrens
-  - coordinates: also changed in 2 more zones
