@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.970
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,982 NPCs, 12 objects
+- npc 72392 - Vol'jin - updated
+  - NPC level added (93)
+
 0.2.969
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,981 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 169 NPCs, 8 objects
@@ -71,10 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,972 NPCs, 12 objects
 - npc 50859 - Glimmer - updated
   - coordinates: 17 spawn points added in The Jade Forest
-
-0.2.959
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,971 NPCs, 12 objects
-- npc 34066 - Raging Ancient - updated
-  - coordinates: 1 spawn point added in Ashenvale
-- npc 50829 - Bonk the Nuzzler - updated
-  - coordinates: 3 spawn points added in Krasarang Wilds
