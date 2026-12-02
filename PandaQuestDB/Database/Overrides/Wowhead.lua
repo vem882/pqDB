@@ -82867,6 +82867,15 @@ ns.Overrides.wowhead = {
             zoneID = 130,
         },
         [50335] = {spawns = {[267] = {{46.4, 66.6}, {46.8, 65.2}, {46.8, 66.2}, {46.8, 66.6}}}, zoneID = 267},
+        [50337] = {
+            spawns = {
+                [45] = {
+                    {21.2, 87.8}, {21.4, 86.4}, {21.4, 87.4}, {21.8, 88.8}, {22, 86.4}, {22, 86.8},
+                    {22.2, 88}, {22.6, 86.4}, {22.6, 86.8}, {23, 87.8}, {23.6, 87},
+                },
+            },
+            zoneID = 45,
+        },
         [50338] = {
             spawns = {
                 [5785] = {
@@ -84151,6 +84160,7 @@ ns.Overrides.wowhead = {
         [70249] = {maxLevel = 92, minLevel = 92},
         [70252] = {subName = "Head of Megaera"},
         [70270] = {subName = "Master Demonologist"},
+        [70271] = {subName = "Leader of the Black Harvest"},
         [70274] = {maxLevel = 90, minLevel = 90},
         [70276] = {maxLevel = 92, minLevel = 92, subName = "Lord of Tempest"},
         [70313] = {maxLevel = 90, minLevel = 90},
@@ -84162,6 +84172,7 @@ ns.Overrides.wowhead = {
         [70349] = {maxLevel = 90, minLevel = 90},
         [70354] = {maxLevel = 90, minLevel = 90},
         [70360] = {subName = "Ranger General of the Silver Covenant"},
+        [70362] = {subName = "Regent Lord of Quel'Thalas"},
         [70372] = {maxLevel = 9999, minLevel = 9999, subName = "Ranger General of the Silver Covenant"},
         [70379] = {maxLevel = 90, minLevel = 90},
         [70389] = {maxLevel = 90, minLevel = 90},
