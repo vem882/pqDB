@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1033
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 118 NPCs, 11 objects
+
 0.2.1032
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 117 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 193 NPCs, 8 objects
@@ -57,10 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (The Earthen Ring)
 - npc 73816 - Master Miantiao - updated
   - NPC title added (Golden Dragon Noodles)
-
-0.2.1022
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,066 NPCs, 12 objects
-- npc 71518 - Kor'kron Assassin - updated
-  - NPC level added (92)
-- npc 73147 - Ethan Natice - updated
-  - NPC title added (Glorious Conquest Quartermaster)
