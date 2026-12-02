@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1013
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,051 NPCs, 12 objects
+- npc 69625 - Sunreaver Ranger - updated
+  - NPC level added (90)
+- npc 71083 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+
 0.2.1012
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,049 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 187 NPCs, 8 objects
@@ -62,15 +69,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 5 spawn points added in Kun-Lai Summit
 - npc 68581 - Daggin Windbeard - updated
   - NPC level added (90)
-
-0.2.1002
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,037 NPCs, 12 objects
-- npc 68250 - Unguloxx - updated
-  - NPC title added (The Murderaffe)
-- npc 70372 - Vereesa Windrunner - updated
-  - NPC title added (Ranger General of the Silver...)
-  - NPC level added (9,999)
-- npc 71620 - Armsmaster Holinka - updated
-  - NPC title added (Conquest Quartermaster)
-  - NPC level added (93)
-  - coordinates: 1 spawn point added in Valley of the Four Winds
