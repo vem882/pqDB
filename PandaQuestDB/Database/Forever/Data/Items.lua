@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.17.0+v1.1.8 (Forever database + corrections from QuestieDB 1.1.8). DO NOT EDIT.
--- Built: 2026-12-01T22:11:33Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.17.1+v1.1.9 (Forever database + corrections from QuestieDB 1.1.9). DO NOT EDIT.
+-- Built: 2026-12-02T10:08:09Z. Schema version 1.
 -- Format: ns.Data.items is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- itemKeys schema (16 fields). Load with loadstring(ns.Data.items)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -22508,7 +22508,7 @@ ns.Data.items = [=[return {
 [278567] = {"Stromgarde Hood",nil,nil,nil,nil,{92867},nil,nil,39,32,nil,4,1},
 [278569] = {"Yesterday's Leftovers",nil,nil,nil,nil,nil,nil,nil,5,1,nil,0,5},
 [278570] = {"Mardenholde Armbands",{1838},nil,nil,nil,nil,nil,nil,63,58,nil,4,1},
-[278744] = {"Mirage Mirror",{269756},nil,nil,nil,nil,nil,nil,40,35,nil,12,0},
+[278744] = {"Mirage Mirror",{269756},nil,nil,97821,nil,nil,nil,40,35,nil,12,0},
 [278796] = {"Condensed Elemental Fragment",nil,nil,nil,nil,nil,nil,nil,1,nil,nil,15,0},
 [278797] = {"Crystallized Elemental Shard",nil,nil,nil,nil,nil,nil,nil,1,nil,nil,15,0},
 [278836] = {"Head of Rend Blackhand",nil,nil,nil,nil,nil,nil,nil,1,nil,nil,12,0},
