@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1036
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,078 NPCs, 12 objects
+- npc 32393 - Felguard Marauder - updated
+  - coordinates: 7 spawn points added in Tirisfal Glades
+  - coordinates: 6 spawn points added in Undercity
+
 0.2.1035
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 195 NPCs, 8 objects
 
@@ -44,10 +50,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1026
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 114 NPCs, 11 objects
-
-0.2.1025
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,072 NPCs, 12 objects
-- npc 68389 - Ranger Orestes - updated
-  - NPC title added (Farstrider)
-- npc 69242 - Fetid Bloodworm - updated
-  - NPC level added (90)
