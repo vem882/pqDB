@@ -82833,6 +82833,7 @@ ns.Overrides.wowhead = {
         [49463] = {spawns = {[5034] = {{23.4, 60.2}, {23.6, 60.2}}}, zoneID = 5034},
         [49467] = {spawns = {[5034] = {{23.4, 60.4}, {23.6, 61}}}, zoneID = 5034},
         [49472] = {spawns = {[5034] = {{44.8, 67.4}}}, zoneID = 5034},
+        [50245] = {spawns = {[357] = {{69.4, 73.2}, {69.6, 73.4}, {69.8, 73.8}, {70.6, 78.2}}}, zoneID = 357},
         [50249] = {
             spawns = {[357] = {{69.2, 73}, {69.2, 73.8}, {69.8, 74.6}, {70.2, 72.6}, {70.8, 73.2}}},
             zoneID = 357,
@@ -84062,6 +84063,7 @@ ns.Overrides.wowhead = {
         [70030] = {subName = "Jurassic Expedition"},
         [70034] = {subName = "Jurassic Expedition"},
         [70045] = {maxLevel = 90, minLevel = 90},
+        [70047] = {maxLevel = 92, minLevel = 92},
         [70048] = {maxLevel = 91, minLevel = 91},
         [70059] = {maxLevel = 90, minLevel = 90},
         [70068] = {maxLevel = 93, minLevel = 93, subName = "The Unsullied"},
@@ -84094,6 +84096,7 @@ ns.Overrides.wowhead = {
         [70349] = {maxLevel = 90, minLevel = 90},
         [70354] = {maxLevel = 90, minLevel = 90},
         [70360] = {subName = "Ranger General of the Silver Covenant"},
+        [70379] = {maxLevel = 90, minLevel = 90},
         [70389] = {maxLevel = 90, minLevel = 90},
         [70398] = {subName = "Fishing Trainer"},
         [70404] = {maxLevel = 90, minLevel = 90},

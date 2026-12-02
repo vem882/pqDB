@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.978
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,996 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 174 NPCs, 8 objects
+- npc 50245 - Dormus the Camel-Hoarder - updated
+  - coordinates: 4 spawn points added in Feralas
+- npc 70047 - Glacial Freeze Totem - updated
+  - NPC level added (92)
+- npc 70379 - Lion's Landing Peasant - updated
+  - NPC level added (90)
+
 0.2.977
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,993 NPCs, 12 objects
 - npc 34718 - Crewman Deadbolt - updated
@@ -71,8 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,980 NPCs, 12 objects
 - npc 211332 - Korralin Hoperender - updated
   - NPC title added (Defiler's Scourgestone Exchange)
-
-0.2.967
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,979 NPCs, 12 objects
-- npc 69411 - Zandalari Skyscreamer - updated
-  - NPC level added (90)
