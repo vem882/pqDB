@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1018
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,060 NPCs, 12 objects
+- npc 15106 - Frostwolf Envoy - updated
+  - coordinates: 22 spawn points added in Shattrath City
+  - coordinates: 17 spawn points added in Orgrimmar
+  - coordinates: 15 spawn points added in Dalaran -
+  - coordinates: 13 spawn points added in Undercity
+  - coordinates: also changed in 2 more zones
+- npc 49034 - Grundy MacGraff - updated
+  - coordinates: 1 spawn point added in Twilight Highlands
+- npc 50842 - Magmagan - updated
+  - coordinates: 5 spawn points added in Burning Steppes
+
 0.2.1017
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 111 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 188 NPCs, 8 objects
@@ -60,8 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1008
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 183 NPCs, 8 objects
-
-0.2.1007
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,045 NPCs, 12 objects
-- npc 50903 - Orlix the Swamplord - updated
-  - coordinates: 13 spawn points added in Swamp of Sorrows
