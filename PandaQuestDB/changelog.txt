@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1010
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,048 NPCs, 12 objects
+- npc 32355 - Big Zokk Torquewrench - updated
+  - coordinates: 1 spawn point added in Netherstorm
+- npc 70383 - Student of Chi-Ji - updated
+  - NPC level added (90)
+
 0.2.1009
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,046 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 186 NPCs, 8 objects
@@ -70,9 +77,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,033 NPCs, 12 objects
 - npc 70437 - Lei Shen - updated
   - NPC title added (The Thunder King)
-
-0.2.999
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,032 NPCs, 12 objects
-- npc 70516 - Image of Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
