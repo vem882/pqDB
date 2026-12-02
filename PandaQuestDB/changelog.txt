@@ -2,6 +2,10 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1017
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 111 NPCs, 11 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 188 NPCs, 8 objects
+
 0.2.1016
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,057 NPCs, 12 objects
 - npc 69968 - Ethan Natice - updated
@@ -61,12 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,045 NPCs, 12 objects
 - npc 50903 - Orlix the Swamplord - updated
   - coordinates: 13 spawn points added in Swamp of Sorrows
-
-0.2.1006
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,044 NPCs, 12 objects
-- npc 50337 - Cackle - updated
-  - coordinates: 11 spawn points added in Arathi Highlands
-- npc 70271 - Kanrethad Ebonlocke - updated
-  - NPC title added (Leader of the Black Harvest)
-- npc 70362 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
