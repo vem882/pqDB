@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.990
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,023 NPCs, 12 objects
+- npc 71225 - Shadow Step-o-matic 5000 - updated
+  - NPC title added (SI:7 Spygear)
+
 0.2.989
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,022 NPCs, 12 objects
 - npc 23230 - Shartuul - updated
@@ -78,15 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 71028 - Mercenary Bombardier - updated
   - NPC level added (90)
-
-0.2.979
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,000 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 175 NPCs, 8 objects
-- npc 40481 - Troll Celebrant - updated
-  - coordinates: 6 spawn points added in Durotar
-- npc 69430 - Darkeye Raven - updated
-  - NPC level added (1)
-- npc 69957 - Corrupted Anima - updated
-  - NPC level added (92)
-- npc 73604 - Trade Prince Gallywix - updated
-  - NPC title added (Leader of the Bilgewater Cartel)
