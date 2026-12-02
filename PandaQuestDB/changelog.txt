@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1014
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,054 NPCs, 12 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 110 NPCs, 11 objects
+- npc 68062 - Dwarf Laborer - updated
+  - NPC level added (85)
+- npc 68607 - Zoe Mae - updated
+  - NPC title added (Twix Gearspark's Companion)
+- npc 68981 - Voidbinder Shadzor - updated
+  - NPC title added (Item Upgrade)
+
 0.2.1013
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,051 NPCs, 12 objects
 - npc 69625 - Sunreaver Ranger - updated
@@ -58,14 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Item Upgrade)
 - npc 69664 - Mumta - updated
   - NPC title added (Thief of Souls)
-
-0.2.1003
-- database - rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
-- database - Classic Era rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
-- database - TBC Anniversary rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
-- database - WoW Forever rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,039 NPCs, 12 objects
-- npc 50733 - Arness - updated
-  - coordinates: 5 spawn points added in Kun-Lai Summit
-- npc 68581 - Daggin Windbeard - updated
-  - NPC level added (90)
