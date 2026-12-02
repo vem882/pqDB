@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.972
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,989 NPCs, 12 objects
+- npc 25305 - Dancing Flames - updated
+  - coordinates: 40 spawn points added in Ironforge
+  - coordinates: 40 spawn points added in Dalaran -
+  - coordinates: 37 spawn points added in Stormwind City
+  - coordinates: 25 spawn points added in Terokkar Forest
+  - coordinates: also changed in 8 more zones
+- npc 71066 - Kor'kron Overseer - updated
+  - NPC level added (90)
+- npc 71932 - Wise Mari - updated
+  - NPC title added (Waterspeaker)
+
 0.2.971
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,986 NPCs, 12 objects
 - npc 50388 - The Skitterer - updated
@@ -66,20 +79,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Borean Tundra
 - npc 50940 - Swee - updated
   - coordinates: 3 spawn points added in Arathi Highlands
-
-0.2.961
-- database - rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
-- database - Classic Era rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
-- database - TBC Anniversary rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
-- database - WoW Forever rebuilt from Questie 12.17.0+v1.1.8 (was 12.16.0+v1.1.7)
-- database - Classic Era: data from the PandaQuest portal: 3,713 quests, 104 NPCs, 11 objects
-- quest 5381 - Hand of Iruxos - updated
-  - data rewritten, nothing a player sees changed
-- quest 5386 - Catch of the Day - updated
-  - items it needs: +1
-- quest 5581 - Portals of the Legion - updated
-  - data rewritten, nothing a player sees changed
-- npc 6868 - Jarkal Mossmeld - updated
-  - patrol path removed
-- item 13545 - Shellfish - updated
-  - dropped by NPCs: -2
