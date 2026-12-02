@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1004
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,041 NPCs, 12 objects
+- npc 68979 - Voidbinder Zorlan - updated
+  - NPC title added (Item Upgrade)
+- npc 69664 - Mumta - updated
+  - NPC title added (Thief of Souls)
+
 0.2.1003
 - database - rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
 - database - Classic Era rebuilt from Questie 12.17.1+v1.1.9 (was 12.17.0+v1.1.8)
@@ -63,8 +70,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.994
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 107 NPCs, 11 objects
-
-0.2.993
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,028 NPCs, 12 objects
-- npc 71358 - Crafty the Ambitious - updated
-  - NPC title added (Big Blossom Mechanic)
