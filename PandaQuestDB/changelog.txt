@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1012
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,049 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 187 NPCs, 8 objects
+- npc 68700 - Fallen Shieldwall Soldier - updated
+  - NPC level added (90)
+
 0.2.1011
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 110 NPCs, 11 objects
 
@@ -68,10 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Conquest Quartermaster)
   - NPC level added (93)
   - coordinates: 1 spawn point added in Valley of the Four Winds
-
-0.2.1001
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,034 NPCs, 12 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 108 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 181 NPCs, 8 objects
-- npc 73499 - Warden Drom'kor - updated
-  - NPC title added (The Timewalkers)
