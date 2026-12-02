@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.968
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,980 NPCs, 12 objects
+- npc 211332 - Korralin Hoperender - updated
+  - NPC title added (Defiler's Scourgestone Exchange)
+
 0.2.967
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,979 NPCs, 12 objects
 - npc 69411 - Zandalari Skyscreamer - updated
@@ -76,13 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Mulgore
   - coordinates: 4 spawn points added in Orgrimmar
   - coordinates: also changed in 1 more zone
-
-0.2.957
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,968 NPCs, 12 objects
-- npc 34837 - Tiny Raptor - updated
-  - coordinates: 1 spawn point added in The Barrens
-- npc 50945 - Scruff - updated
-  - coordinates: 5 spawn points added in Dustwallow Marsh
-  - coordinates: 2 spawn points added in Southern Barrens
-- npc 50951 - Carapin - updated
-  - coordinates: 3 spawn points added in Vale of Eternal Blossoms
