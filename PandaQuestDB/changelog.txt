@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.976
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,992 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 173 NPCs, 8 objects
+- npc 70235 - Frozen Head - updated
+  - NPC title added (Head of Megaera)
+
 0.2.975
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,991 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 172 NPCs, 8 objects
@@ -67,9 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 168 NPCs, 8 objects
 - npc 40694 - Stormwind Soldier - updated
   - coordinates: 1 spawn point added in Kelp'thar Forest
-
-0.2.965
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,977 NPCs, 12 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 105 NPCs, 11 objects
-- npc 68154 - Argent Peacekeeper - updated
-  - NPC level added (80)
