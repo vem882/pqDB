@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1020
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 113 NPCs, 11 objects
+
 0.2.1019
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,062 NPCs, 12 objects
 - npc 68475 - Bort Fizzwaggle - updated
@@ -71,9 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Netherstorm
 - npc 70383 - Student of Chi-Ji - updated
   - NPC level added (90)
-
-0.2.1009
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,046 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 186 NPCs, 8 objects
-- npc 50363 - Kraxis - updated
-  - coordinates: 3 spawn points added in The Jade Forest
