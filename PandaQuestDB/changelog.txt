@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.981
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,007 NPCs, 12 objects
+- npc 39179 - Twinbraid's Flying Machine - updated
+  - coordinates: 4 spawn points added in Southern Barrens
+- npc 50836 - Cournith - updated
+  - coordinates: 5 spawn points added in Dread Wastes
+- npc 50901 - Teromak - updated
+  - coordinates: 3 spawn points added in Dustwallow Marsh
+
 0.2.980
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,004 NPCs, 12 objects
 - npc 37211 - Sunwell Defender - updated
@@ -88,8 +97,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Darkshore
 - npc 64400 - Mistfeather Gull - updated
   - coordinates: 1 spawn point added in Dread Wastes
-
-0.2.970
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 2,982 NPCs, 12 objects
-- npc 72392 - Vol'jin - updated
-  - NPC level added (93)
