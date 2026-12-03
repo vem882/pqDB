@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1063
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,109 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 210 NPCs, 8 objects
+- npc 70877 - Volatile Earth - updated
+  - NPC title added (Servant of Y'Shaarj)
+- npc 71839 - Small Illusionary Ambusher - updated
+  - NPC level added (92)
+
 0.2.1062
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,107 NPCs, 12 objects
 - npc 68741 - Fennie Hornswaggle - updated
@@ -65,9 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 204 NPCs, 8 objects
 - npc 35602 - Magister Savarin - updated
   - coordinates: 7 spawn points added in Orgrimmar
-
-0.2.1052
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,093 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 203 NPCs, 8 objects
-- npc 71753 - Inkgill Captive - updated
-  - NPC level added (9,999)
