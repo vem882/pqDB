@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1088
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,138 NPCs, 12 objects
+- npc 48463 - Neferset Infantry - updated
+  - coordinates: 1 spawn point added in Uldum
+
 0.2.1087
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,137 NPCs, 12 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 122 NPCs, 11 objects
@@ -47,12 +52,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 218 NPCs, 8 objects
 - npc 50948 - Crystalback - updated
   - coordinates: 13 spawn points added in Searing Gorge
-
-0.2.1077
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,131 NPCs, 12 objects
-- npc 32307 - Warsong Guard - updated
-  - coordinates: 10 spawn points added in Wintergrasp
-- npc 50886 - Seawing - updated
-  - coordinates: 27 spawn points added in Swamp of Sorrows
-- npc 72051 - Titanic Corruption - updated
-  - NPC level added (93)
