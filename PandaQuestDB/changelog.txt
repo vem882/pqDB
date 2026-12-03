@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1042
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,082 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 198 NPCs, 8 objects
+- npc 50361 - Ornat - updated
+  - coordinates: 6 spawn points added in Burning Steppes
+
 0.2.1041
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,081 NPCs, 12 objects
 - npc 43540 - Highvale Vindicator - updated
@@ -58,6 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1032
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 117 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 193 NPCs, 8 objects
-
-0.2.1031
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 116 NPCs, 11 objects
