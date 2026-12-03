@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1077
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,131 NPCs, 12 objects
+- npc 32307 - Warsong Guard - updated
+  - coordinates: 10 spawn points added in Wintergrasp
+- npc 50886 - Seawing - updated
+  - coordinates: 27 spawn points added in Swamp of Sorrows
+- npc 72051 - Titanic Corruption - updated
+  - NPC level added (93)
+
 0.2.1076
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 217 NPCs, 8 objects
 
@@ -68,10 +77,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 8 spawn points added in Orgrimmar
 - npc 73340 - Riko - updated
   - NPC level added (85)
-
-0.2.1066
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,115 NPCs, 12 objects
-- npc 64201 - Shao-Tien Subjugator - updated
-  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
-- npc 68019 - Kanrethad Ebonlocke - updated
-  - NPC title added (Leader of the Black Harvest)
