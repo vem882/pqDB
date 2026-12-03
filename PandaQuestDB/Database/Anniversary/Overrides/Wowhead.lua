@@ -40694,6 +40694,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 139,
         },
+        [12385] = {spawns = {[1] = {{40.8, 66.8}}}, zoneID = 1},
         [12397] = {
             spawns = {
                 [4] = {
