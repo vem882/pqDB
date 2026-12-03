@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1102
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,153 NPCs, 18 objects
+- npc 69958 - Corrupted Vita - updated
+  - NPC level added (92)
+
 0.2.1101
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,152 NPCs, 18 objects
 - npc 54205 - Ren Quickhand - updated
@@ -68,6 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 71407 - Amber - updated
   - NPC level added (93)
-
-0.2.1091
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 123 NPCs, 11 objects
