@@ -84543,6 +84543,7 @@ ns.Overrides.wowhead = {
         [71407] = {maxLevel = 93, minLevel = 93},
         [71424] = {subName = "The Black Prince"},
         [71426] = {subName = "The Black Prince"},
+        [71440] = {subName = "Heals nearby party members."},
         [71444] = {maxLevel = 1, minLevel = 1, spawns = {[6757] = {{34.8, 51.4}}}, zoneID = 6757},
         [71462] = {maxLevel = 1, minLevel = 1},
         [71467] = {maxLevel = 90, minLevel = 90},

@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1096
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,147 NPCs, 18 objects
+- npc 71440 - Shimmerweed Basket - updated
+  - NPC title added (Heals nearby party members.)
+
 0.2.1095
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,146 NPCs, 18 objects
 - npc 50790 - Ionis - updated
@@ -68,7 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,136 NPCs, 12 objects
 - npc 70378 - Domination Grunt - updated
   - NPC level added (90)
-
-0.2.1085
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 121 NPCs, 11 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 224 NPCs, 8 objects
