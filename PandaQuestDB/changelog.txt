@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1086
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,136 NPCs, 12 objects
+- npc 70378 - Domination Grunt - updated
+  - NPC level added (90)
+
 0.2.1085
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 121 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 224 NPCs, 8 objects
@@ -48,12 +53,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1076
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 217 NPCs, 8 objects
-
-0.2.1075
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,128 NPCs, 12 objects
-- npc 34723 - Watcher Tolwe - updated
-  - coordinates: 40 spawn points added in The Barrens
-  - coordinates: 40 spawn points added in Mulgore
-  - coordinates: 26 spawn points added in Durotar
-  - coordinates: 18 spawn points added in Orgrimmar
-  - coordinates: also changed in 2 more zones
