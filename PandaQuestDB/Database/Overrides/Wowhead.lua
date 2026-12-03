@@ -84430,6 +84430,7 @@ ns.Overrides.wowhead = {
         [69615] = {subName = "Alliance Assault Leader"},
         [69618] = {maxLevel = 90, minLevel = 90},
         [69619] = {maxLevel = 90, minLevel = 90},
+        [69621] = {maxLevel = 90, minLevel = 90},
         [69622] = {maxLevel = 90, minLevel = 90},
         [69625] = {maxLevel = 90, minLevel = 90},
         [69628] = {maxLevel = 92, minLevel = 92},
