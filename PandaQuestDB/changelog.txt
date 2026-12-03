@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1064
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,111 NPCs, 12 objects
+- npc 68118 - Kor'kron Pilot - updated
+  - NPC level added (90)
+- npc 69457 - Taoshi - updated
+  - NPC level added (90)
+
 0.2.1063
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,109 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 210 NPCs, 8 objects
@@ -67,9 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Mount Hyjal
 - npc 69274 - Lu-Shero - updated
   - NPC title added (The Hoard Keeper)
-
-0.2.1053
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,094 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 204 NPCs, 8 objects
-- npc 35602 - Magister Savarin - updated
-  - coordinates: 7 spawn points added in Orgrimmar
