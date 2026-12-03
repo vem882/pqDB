@@ -84205,6 +84205,7 @@ ns.Overrides.wowhead = {
         [68492] = {subName = "Tallstrider Handler"},
         [68504] = {maxLevel = 90, minLevel = 90},
         [68514] = {maxLevel = 9999, minLevel = 9999, subName = "King of Stormwind"},
+        [68550] = {maxLevel = 90, minLevel = 90},
         [68554] = {subName = "The Entourage"},
         [68560] = {subName = "Calf of Darkhide"},
         [68565] = {subName = "The Midnight Plunderer"},
