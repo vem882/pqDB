@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1075
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,128 NPCs, 12 objects
+- npc 34723 - Watcher Tolwe - updated
+  - coordinates: 40 spawn points added in The Barrens
+  - coordinates: 40 spawn points added in Mulgore
+  - coordinates: 26 spawn points added in Durotar
+  - coordinates: 18 spawn points added in Orgrimmar
+  - coordinates: also changed in 2 more zones
+
 0.2.1074
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,127 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 216 NPCs, 8 objects
@@ -71,10 +80,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 73476 - Saltbite Crocolisk - updated
   - NPC level added (90)
   - coordinates: 30 spawn points added in Townlong Steppes
-
-0.2.1064
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,111 NPCs, 12 objects
-- npc 68118 - Kor'kron Pilot - updated
-  - NPC level added (90)
-- npc 69457 - Taoshi - updated
-  - NPC level added (90)
