@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1090
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,142 NPCs, 12 objects
+- npc 32315 - High Overlord Saurfang - updated
+  - coordinates: 7 spawn points added in Undercity
+- npc 69996 - Ku'lai the Skyclaw - updated
+  - NPC title added (Ward of Beasts)
+- npc 72641 - Darkspear Headhunter - updated
+  - NPC level added (90)
+
 0.2.1089
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,139 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 226 NPCs, 8 objects
@@ -47,8 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1080
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 219 NPCs, 8 objects
-
-0.2.1079
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,133 NPCs, 12 objects
-- npc 72992 - Tenwu of the Red Smoke - updated
-  - NPC level added (90)

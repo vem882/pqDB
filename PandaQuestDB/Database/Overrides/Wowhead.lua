@@ -80943,6 +80943,15 @@ ns.Overrides.wowhead = {
         [32309] = {spawns = {[210] = {{42.4, 78.8}, {42.8, 78.8}, {43, 78.4}, {43.8, 78}}}, zoneID = 210},
         [32310] = {spawns = {[210] = {{43, 78.4}, {43, 78.6}}}, zoneID = 210},
         [32311] = {spawns = {[210] = {{43, 78.4}, {43, 78.6}}}, zoneID = 210},
+        [32315] = {
+            spawns = {
+                [1497] = {
+                    {54.2, 89.4}, {54.2, 89.8}, {54.4, 88.4}, {54.4, 91}, {54.6, 89.8}, {54.6, 90.8},
+                    {54.8, 89.2},
+                },
+            },
+            zoneID = 1497,
+        },
         [32344] = {
             spawns = {
                 [210] = {
@@ -84377,6 +84386,7 @@ ns.Overrides.wowhead = {
         [69968] = {maxLevel = 91, minLevel = 91, subName = "Glorious Conquest Quartermaster"},
         [69972] = {subName = "Glorious Conquest Quartermaster"},
         [69978] = {subName = "Conquest Quartermaster"},
+        [69996] = {subName = "Ward of Beasts"},
         [69997] = {subName = "The Firstborn"},
         [70022] = {subName = "The Bone Collector"},
         [70030] = {subName = "Jurassic Expedition"},
@@ -84613,6 +84623,7 @@ ns.Overrides.wowhead = {
         [72554] = {subName = "Banker"},
         [72561] = {subName = "Banshee Queen"},
         [72570] = {maxLevel = 90, minLevel = 90},
+        [72641] = {maxLevel = 90, minLevel = 90},
         [72695] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [72723] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [72724] = {subName = "The Black Prince"},
