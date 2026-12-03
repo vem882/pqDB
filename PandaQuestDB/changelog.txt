@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1106
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,162 NPCs, 18 objects
+- npc 50820 - Ghostpaw - updated
+  - coordinates: 7 spawn points added in Townlong Steppes
+- npc 68402 - Kae Ti - updated
+  - NPC title added (Ride Tickets)
+
 0.2.1105
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,160 NPCs, 18 objects
 - npc 69169 - Amani'shi Protector - updated
@@ -67,20 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,147 NPCs, 18 objects
 - npc 71440 - Shimmerweed Basket - updated
   - NPC title added (Heals nearby party members.)
-
-0.2.1095
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,146 NPCs, 18 objects
-- npc 50790 - Ionis - updated
-  - coordinates: 11 spawn points added in Swamp of Sorrows
-- object 190552 - Ancient Drakkari Chest - updated
-  - coordinates: 22 spawn points added in Zul'Drak
-- object 190612 - Treasure of Chulo the Mad - updated
-  - coordinates: 4 spawn points added in Zul'Drak
-- object 190614 - Treasure of Kutube'sa - updated
-  - coordinates: 4 spawn points added in Zul'Drak
-- object 190623 - Papaya - updated
-  - coordinates: 29 spawn points added in Sholazar Basin
-- object 190624 - Orange - updated
-  - coordinates: 34 spawn points added in Sholazar Basin
-- object 190625 - Banana Bunch - updated
-  - coordinates: 40 spawn points added in Sholazar Basin
