@@ -81814,6 +81814,15 @@ ns.Overrides.wowhead = {
             zoneID = 17,
         },
         [34837] = {spawns = {[17] = {{62.4, 63.8}}}, zoneID = 17},
+        [35008] = {
+            spawns = {
+                [1637] = {
+                    {73, 35}, {78.4, 30}, {78.4, 30.8}, {78.6, 29.4}, {79, 30.6}, {79.2, 30.4}, {79.6, 29.6},
+                    {79.6, 30.8},
+                },
+            },
+            zoneID = 1637,
+        },
         [35370] = {
             spawns = {
                 [4755] = {
@@ -84561,6 +84570,7 @@ ns.Overrides.wowhead = {
         [73212] = {subName = "Regent Lord of Quel'Thalas"},
         [73305] = {subName = "Timeless Artifacts"},
         [73306] = {subName = "Lost Treasures of Shaohao"},
+        [73340] = {maxLevel = 85, minLevel = 85},
         [73348] = {subName = "The Timewalkers"},
         [73353] = {subName = "The Timewalkers"},
         [73386] = {maxLevel = 90, minLevel = 90},
