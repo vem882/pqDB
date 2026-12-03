@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1083
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 223 NPCs, 8 objects
+
 0.2.1082
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 222 NPCs, 8 objects
 
@@ -58,12 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,125 NPCs, 12 objects
 - npc 68872 - Capacitor Totem - updated
   - NPC level added (92)
-
-0.2.1072
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,124 NPCs, 12 objects
-- npc 69029 - 7th Legion Paratrooper - updated
-  - NPC level added (90)
-- npc 73559 - Water Familiar - updated
-  - NPC level added (1)
-  - coordinates: 3 spawn points added in Vale of Eternal Blossoms
-  - coordinates: 1 spawn point added in Orgrimmar
