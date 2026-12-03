@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1089
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,139 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 226 NPCs, 8 objects
+- npc 67804 - Dominance Mage - updated
+  - data rewritten, nothing a player sees changed
+
 0.2.1088
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,138 NPCs, 12 objects
 - npc 48463 - Neferset Infantry - updated
@@ -46,9 +52,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,133 NPCs, 12 objects
 - npc 72992 - Tenwu of the Red Smoke - updated
   - NPC level added (90)
-
-0.2.1078
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,132 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 218 NPCs, 8 objects
-- npc 50948 - Crystalback - updated
-  - coordinates: 13 spawn points added in Searing Gorge
