@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1056
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,099 NPCs, 12 objects
+- npc 72981 - Aggron - updated
+  - NPC title added (Blackfuse Company)
+
 0.2.1055
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,098 NPCs, 12 objects
 - npc 69745 - Scout Captain Elsia - updated
@@ -57,9 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70431 - Shelby - updated
   - NPC title added (Sullivan's Companion)
   - NPC level added (5)
-
-0.2.1045
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,087 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 199 NPCs, 8 objects
-- npc 246032 - Huo-Shuang - updated
-  - NPC level added (91)
