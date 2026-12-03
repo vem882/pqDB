@@ -84240,6 +84240,7 @@ ns.Overrides.wowhead = {
         [69717] = {maxLevel = 90, minLevel = 90, subName = "Lord of the Shado-Pan"},
         [69740] = {maxLevel = 92, minLevel = 92},
         [69743] = {maxLevel = 93, minLevel = 93},
+        [69745] = {maxLevel = 90, minLevel = 90},
         [69746] = {maxLevel = 92, minLevel = 92},
         [69751] = {subName = "Kirin Tor"},
         [69752] = {subName = "Kirin Tor"},

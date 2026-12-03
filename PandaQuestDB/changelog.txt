@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1055
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,098 NPCs, 12 objects
+- npc 69745 - Scout Captain Elsia - updated
+  - NPC level added (90)
+
 0.2.1054
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,097 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 206 NPCs, 8 objects
@@ -58,8 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 199 NPCs, 8 objects
 - npc 246032 - Huo-Shuang - updated
   - NPC level added (91)
-
-0.2.1044
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,086 NPCs, 12 objects
-- npc 69600 - Vereesa Windrunner - updated
-  - NPC title added (Ranger General of the Silver...)
