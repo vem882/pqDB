@@ -84477,6 +84477,7 @@ ns.Overrides.wowhead = {
         [72264] = {maxLevel = 92, minLevel = 92},
         [72289] = {subName = "The Vale Rumbler"},
         [72302] = {subName = "Leader of the Kirin Tor"},
+        [72313] = {maxLevel = 89, minLevel = 89, subName = "The King's Royal Guard"},
         [72315] = {subName = "Turalyon's Might"},
         [72317] = {maxLevel = 90, minLevel = 90},
         [72349] = {subName = "Warchief"},
@@ -84500,6 +84501,17 @@ ns.Overrides.wowhead = {
                 [65] = {{87.4, 50.8}},
                 [5805] = {{53.6, 51}, {72.4, 60.6}},
                 [6757] = {{54.2, 20.4}, {54.2, 21.4}, {54.4, 21.8}, {54.6, 21.2}},
+            },
+            zoneID = 6757,
+        },
+        [72794] = {
+            maxLevel = 90,
+            minLevel = 90,
+            spawns = {
+                [6757] = {
+                    {25.2, 71.2}, {30.8, 45.6}, {37.6, 73.8}, {47.8, 73}, {54.4, 20}, {54.4, 21.2},
+                    {54.4, 21.6}, {54.6, 20.4}, {54.6, 21.2}, {65.2, 50},
+                },
             },
             zoneID = 6757,
         },
