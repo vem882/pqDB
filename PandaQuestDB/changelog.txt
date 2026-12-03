@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1067
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,117 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 211 NPCs, 8 objects
+- npc 35008 - Sawemba - updated
+  - coordinates: 8 spawn points added in Orgrimmar
+- npc 73340 - Riko - updated
+  - NPC level added (85)
+
 0.2.1066
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,115 NPCs, 12 objects
 - npc 64201 - Shao-Tien Subjugator - updated
@@ -69,8 +77,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1057
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 207 NPCs, 8 objects
-
-0.2.1056
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,099 NPCs, 12 objects
-- npc 72981 - Aggron - updated
-  - NPC title added (Blackfuse Company)
