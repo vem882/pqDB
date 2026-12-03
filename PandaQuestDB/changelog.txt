@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1099
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,149 NPCs, 18 objects
+- npc 62822 - Cousin Slowhands - updated
+  - coordinates: 30 spawn points added in Ironforge
+  - coordinates: 27 spawn points added in The Veiled Stair
+  - coordinates: 20 spawn points added in Darkmoon Island
+  - coordinates: 19 spawn points added in Undercity
+  - coordinates: also changed in 8 more zones
+
 0.2.1098
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,148 NPCs, 18 objects
 - npc 69551 - Vale of Eternal Blossoms Flame Keeper - updated
@@ -65,8 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 226 NPCs, 8 objects
 - npc 67804 - Dominance Mage - updated
   - data rewritten, nothing a player sees changed
-
-0.2.1088
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,138 NPCs, 12 objects
-- npc 48463 - Neferset Infantry - updated
-  - coordinates: 1 spawn point added in Uldum
