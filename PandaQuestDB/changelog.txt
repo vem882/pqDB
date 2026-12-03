@@ -2,6 +2,10 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1085
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 121 NPCs, 11 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 224 NPCs, 8 objects
+
 0.2.1084
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,135 NPCs, 12 objects
 - npc 68678 - Summoned Water Elemental - updated
@@ -53,11 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 26 spawn points added in Durotar
   - coordinates: 18 spawn points added in Orgrimmar
   - coordinates: also changed in 2 more zones
-
-0.2.1074
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,127 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 216 NPCs, 8 objects
-- npc 70617 - Remains of Ajassa - updated
-  - NPC level added (93)
-- npc 71854 - Eternal Priest Boss - updated
-  - NPC title added (Blades of Eternity)
