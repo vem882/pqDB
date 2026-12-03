@@ -83055,6 +83055,7 @@ ns.Overrides.wowhead = {
         [50746] = {spawns = {[1377] = {{62.4, 89.6}, {63.2, 88.8}}}, zoneID = 1377},
         [50750] = {spawns = {[5785] = {{33.4, 50.8}, {33.6, 50.8}, {33.6, 51.6}}}, zoneID = 5785},
         [50764] = {spawns = {[15] = {{38, 74.4}, {38.4, 74.6}, {38.6, 74.8}, {38.8, 74.4}}}, zoneID = 15},
+        [50765] = {spawns = {[267] = {{37, 68}}}, zoneID = 267},
         [50769] = {
             spawns = {
                 [5841] = {
@@ -83353,6 +83354,15 @@ ns.Overrides.wowhead = {
         [51510] = {spawns = {[148] = {{45.2, 74.8}}}, zoneID = 148},
         [51513] = {spawns = {[361] = {{56.4, 8.4}}}, zoneID = 361},
         [51545] = {spawns = {[495] = {{73.2, 65}}}, zoneID = 495},
+        [51777] = {
+            spawns = {
+                [616] = {
+                    {40.2, 42.4}, {40.4, 44.2}, {41.4, 43.8}, {42, 44.8}, {43, 45.4}, {43.8, 45.6},
+                    {44.2, 47},
+                },
+            },
+            zoneID = 616,
+        },
         [51794] = {
             spawns = {[65] = {{11.6, 48}, {12.8, 45.2}, {12.8, 47.6}}, [3537] = {{77.6, 37.2}}},
             zoneID = 65,
@@ -84177,6 +84187,7 @@ ns.Overrides.wowhead = {
         [69252] = {maxLevel = 90, minLevel = 90},
         [69257] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [69272] = {maxLevel = 90, minLevel = 90, subName = "Captain"},
+        [69274] = {subName = "The Hoard Keeper"},
         [69285] = {subName = "Harbinger of the Loa"},
         [69293] = {maxLevel = 90, minLevel = 90},
         [69309] = {maxLevel = 90, minLevel = 90},
