@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1111
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,167 NPCs, 18 objects
+- npc 69621 - Taoshi - updated
+  - NPC level added (90)
+
 0.2.1110
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 125 NPCs, 11 objects
 
@@ -67,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Stormwind City
 - npc 69870 - Essence of Vita - updated
   - NPC level added (92)
-
-0.2.1100
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,150 NPCs, 18 objects
-- npc 50362 - Blackbog the Fang - updated
-  - coordinates: 2 spawn points added in Felwood
