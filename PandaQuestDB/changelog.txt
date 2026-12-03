@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1076
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 217 NPCs, 8 objects
+
 0.2.1075
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,128 NPCs, 12 objects
 - npc 34723 - Watcher Tolwe - updated
@@ -72,11 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Vale of Eternal Blossoms
 - npc 68019 - Kanrethad Ebonlocke - updated
   - NPC title added (Leader of the Black Harvest)
-
-0.2.1065
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,113 NPCs, 12 objects
-- npc 50944 - Bristlespine - updated
-  - coordinates: 2 spawn points added in Kun-Lai Summit
-- npc 73476 - Saltbite Crocolisk - updated
-  - NPC level added (90)
-  - coordinates: 30 spawn points added in Townlong Steppes
