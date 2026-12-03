@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1046
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,090 NPCs, 12 objects
+- npc 36419 - Jankie's Mount - updated
+  - coordinates: 1 spawn point added in Desolace
+- npc 70106 - Shado-Pan Warrior - updated
+  - NPC level added (91)
+- npc 70431 - Shelby - updated
+  - NPC title added (Sullivan's Companion)
+  - NPC level added (5)
+
 0.2.1045
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,087 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 199 NPCs, 8 objects
@@ -72,6 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 32393 - Felguard Marauder - updated
   - coordinates: 7 spawn points added in Tirisfal Glades
   - coordinates: 6 spawn points added in Undercity
-
-0.2.1035
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 195 NPCs, 8 objects
