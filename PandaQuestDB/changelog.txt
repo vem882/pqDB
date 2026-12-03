@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1108
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,164 NPCs, 18 objects
+- npc 73819 - Ku-Mo - updated
+  - NPC title added (Hand-Made Kites)
+
 0.2.1107
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,163 NPCs, 18 objects
 - npc 59767 - Hollow Bloom - updated
@@ -71,6 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,148 NPCs, 18 objects
 - npc 69551 - Vale of Eternal Blossoms Flame Keeper - updated
   - NPC level added (90)
-
-0.2.1097
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 230 NPCs, 8 objects
