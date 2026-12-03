@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1110
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 125 NPCs, 11 objects
+
 0.2.1109
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,166 NPCs, 18 objects
 - npc 50875 - Nychus - updated
@@ -69,12 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,150 NPCs, 18 objects
 - npc 50362 - Blackbog the Fang - updated
   - coordinates: 2 spawn points added in Felwood
-
-0.2.1099
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,149 NPCs, 18 objects
-- npc 62822 - Cousin Slowhands - updated
-  - coordinates: 30 spawn points added in Ironforge
-  - coordinates: 27 spawn points added in The Veiled Stair
-  - coordinates: 20 spawn points added in Darkmoon Island
-  - coordinates: 19 spawn points added in Undercity
-  - coordinates: also changed in 8 more zones
