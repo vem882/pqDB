@@ -84422,6 +84422,7 @@ ns.Overrides.wowhead = {
         [71696] = {maxLevel = 91, minLevel = 91},
         [71742] = {maxLevel = 9999, minLevel = 9999},
         [71744] = {maxLevel = 9999, minLevel = 9999},
+        [71753] = {maxLevel = 9999, minLevel = 9999},
         [71825] = {maxLevel = 90, minLevel = 90},
         [71836] = {maxLevel = 92, minLevel = 92},
         [71862] = {subName = "Blades of Eternity"},
