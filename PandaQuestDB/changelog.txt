@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1087
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,137 NPCs, 12 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 122 NPCs, 11 objects
+- npc 70215 - Hatchling Skyscreamer - updated
+  - NPC level added (90)
+
 0.2.1086
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,136 NPCs, 12 objects
 - npc 70378 - Domination Grunt - updated
@@ -50,6 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 27 spawn points added in Swamp of Sorrows
 - npc 72051 - Titanic Corruption - updated
   - NPC level added (93)
-
-0.2.1076
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 217 NPCs, 8 objects
