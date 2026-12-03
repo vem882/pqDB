@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.17.1+v1.1.9 (MoP database + corrections from QuestieDB 1.1.9). DO NOT EDIT.
--- Built: 2026-12-02T10:08:09Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.18.0+v1.1.10 (MoP database + corrections from QuestieDB 1.1.10). DO NOT EDIT.
+-- Built: 2026-12-03T00:06:44Z. Schema version 1.
 -- Zone tables merged like Questie's ZoneDB.Initialize() (base table + MoP override table).
 -- ns.Data.dungeons[areaId] = { name, alternativeAreaIds|nil, parentAreaId, { {areaId, x, y}, ... } entrances (Alliance),
 --   [5] = Horde entrances when they differ (Alterac Valley, Warsong Gulch) }.
@@ -3597,6 +3597,7 @@ ns.Data.zoneIds = {
   ["BLACKFATHOM_DEEPS_MOONSHRINE_SANCTUM"] = 10020,
   ["BLACKFATHOM_DEEPS_THE_FORGOTTEN_POOL"] = 10021,
   ["BLACKMAW_HOLD"] = 16554,
+  ["BLACKMAW_HOLD_AZSHARA"] = 1216,
   ["BLACKROCK_CAVERNS"] = 4926,
   ["BLACKROCK_DEPTHS"] = 1584,
   ["BLACKROCK_DEPTHS_FOREVER"] = 17803,
