@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1101
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,152 NPCs, 18 objects
+- npc 54205 - Ren Quickhand - updated
+  - coordinates: 1 spawn point added in Stormwind City
+- npc 69870 - Essence of Vita - updated
+  - NPC level added (92)
+
 0.2.1100
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,150 NPCs, 18 objects
 - npc 50362 - Blackbog the Fang - updated
@@ -64,12 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1091
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 123 NPCs, 11 objects
-
-0.2.1090
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,142 NPCs, 12 objects
-- npc 32315 - High Overlord Saurfang - updated
-  - coordinates: 7 spawn points added in Undercity
-- npc 69996 - Ku'lai the Skyclaw - updated
-  - NPC title added (Ward of Beasts)
-- npc 72641 - Darkspear Headhunter - updated
-  - NPC level added (90)
