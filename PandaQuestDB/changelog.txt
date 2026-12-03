@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1070
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,121 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 214 NPCs, 8 objects
+- npc 43595 - Portable Ol' Blasty - updated
+  - coordinates: 4 spawn points added in The Cape of Stranglethorn
+
 0.2.1069
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,120 NPCs, 12 objects
 - npc 69012 - Lesser Diffused Lightning - updated
@@ -66,13 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68013 - Gezzrah - updated
   - NPC title added (Hareem Helheim's Minion)
   - NPC level added (90)
-
-0.2.1059
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,105 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 208 NPCs, 8 objects
-- npc 72313 - Highguard Tyrius - updated
-  - NPC title added (The King's Royal Guard)
-  - NPC level added (89)
-- npc 72794 - 5.4 Tradeskills - Cooking Noodle Cart - Tier 2 - 10p - Vendor - updated
-  - NPC level added (90)
-  - coordinates: 10 spawn points added in Timeless Isle
