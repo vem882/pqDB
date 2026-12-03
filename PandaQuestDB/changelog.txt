@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1044
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,086 NPCs, 12 objects
+- npc 69600 - Vereesa Windrunner - updated
+  - NPC title added (Ranger General of the Silver...)
+
 0.2.1043
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,085 NPCs, 12 objects
 - npc 50743 - Manax - updated
@@ -67,6 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1034
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 119 NPCs, 11 objects
-
-0.2.1033
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 118 NPCs, 11 objects

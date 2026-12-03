@@ -84199,6 +84199,7 @@ ns.Overrides.wowhead = {
         [69544] = {maxLevel = 90, minLevel = 90},
         [69566] = {maxLevel = 69, minLevel = 42},
         [69572] = {maxLevel = 90, minLevel = 90},
+        [69600] = {subName = "Ranger General of the Silver Covenant"},
         [69613] = {maxLevel = 90, minLevel = 90},
         [69615] = {subName = "Alliance Assault Leader"},
         [69618] = {maxLevel = 90, minLevel = 90},
