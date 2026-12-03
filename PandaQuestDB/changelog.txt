@@ -2,6 +2,20 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1105
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,160 NPCs, 18 objects
+- npc 69169 - Amani'shi Protector - updated
+  - NPC level added (91)
+- npc 70380 - Hawkmaster Anna - updated
+  - NPC title added (People of the Sky)
+  - NPC level added (90)
+- npc 71618 - Roo Desvin - updated
+  - NPC title added (Conquest Quartermaster)
+  - NPC level added (91)
+  - coordinates: 1 spawn point added in Kun-Lai Summit
+- npc 72098 - Au - updated
+  - NPC level added (25)
+
 0.2.1104
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,156 NPCs, 18 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 124 NPCs, 11 objects
@@ -70,6 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 34 spawn points added in Sholazar Basin
 - object 190625 - Banana Bunch - updated
   - coordinates: 40 spawn points added in Sholazar Basin
-
-0.2.1094
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 228 NPCs, 8 objects
