@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1109
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,166 NPCs, 18 objects
+- npc 50875 - Nychus - updated
+  - coordinates: 4 spawn points added in Dustwallow Marsh
+- npc 70441 - Lost Soul - updated
+  - NPC level added (91)
+
 0.2.1108
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,164 NPCs, 18 objects
 - npc 73819 - Ku-Mo - updated
@@ -71,8 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 20 spawn points added in Darkmoon Island
   - coordinates: 19 spawn points added in Undercity
   - coordinates: also changed in 8 more zones
-
-0.2.1098
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,148 NPCs, 18 objects
-- npc 69551 - Vale of Eternal Blossoms Flame Keeper - updated
-  - NPC level added (90)

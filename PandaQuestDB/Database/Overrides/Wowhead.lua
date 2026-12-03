@@ -83284,6 +83284,7 @@ ns.Overrides.wowhead = {
             zoneID = 5785,
         },
         [50874] = {spawns = {[406] = {{44.4, 49.4}, {44.4, 49.6}}}, zoneID = 406},
+        [50875] = {spawns = {[15] = {{34, 70.2}, {34, 70.6}, {34.6, 71.2}, {34.8, 70}}}, zoneID = 15},
         [50886] = {
             spawns = {
                 [8] = {
@@ -84533,6 +84534,7 @@ ns.Overrides.wowhead = {
         [70437] = {subName = "The Thunder King"},
         [70438] = {subName = "The Black Prince"},
         [70440] = {subName = "The Last Queen"},
+        [70441] = {maxLevel = 91, minLevel = 91},
         [70443] = {subName = "Gentlecow Of Test Realm Leisure"},
         [70450] = {maxLevel = 90, minLevel = 90},
         [70475] = {subName = "The Biting Wind"},
