@@ -83219,6 +83219,15 @@ ns.Overrides.wowhead = {
             zoneID = 5841,
         },
         [50818] = {spawns = {[267] = {{33, 54.8}}}, zoneID = 267},
+        [50820] = {
+            spawns = {
+                [5842] = {
+                    {32, 61.8}, {32.2, 61}, {32.4, 60.4}, {32.4, 62.6}, {32.6, 60.4}, {32.6, 60.6},
+                    {32.6, 62.6},
+                },
+            },
+            zoneID = 5842,
+        },
         [50821] = {spawns = {[6138] = {{34.4, 23.2}, {34.8, 23.2}, {35, 22.4}, {35.2, 23.8}}}, zoneID = 6138},
         [50822] = {
             spawns = {
@@ -84251,6 +84260,7 @@ ns.Overrides.wowhead = {
         [68389] = {subName = "Farstrider"},
         [68392] = {subName = "King of Stormwind"},
         [68401] = {maxLevel = 90, minLevel = 90},
+        [68402] = {subName = "Ride Tickets"},
         [68405] = {maxLevel = 90, minLevel = 90},
         [68410] = {maxLevel = 90, minLevel = 90},
         [68417] = {maxLevel = 88, minLevel = 88},
