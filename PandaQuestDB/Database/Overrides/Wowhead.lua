@@ -84818,6 +84818,7 @@ ns.Overrides.wowhead = {
         [73814] = {subName = "Jungle Style Noodles"},
         [73816] = {subName = "Golden Dragon Noodles"},
         [73818] = {maxLevel = 90, minLevel = 90},
+        [73819] = {subName = "Hand-Made Kites"},
         [73900] = {maxLevel = 90, minLevel = 90},
         [73908] = {maxLevel = 90, minLevel = 90},
         [73913] = {maxLevel = 85, minLevel = 85, subName = "Pandaran Brews"},
