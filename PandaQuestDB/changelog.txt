@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1069
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,120 NPCs, 12 objects
+- npc 69012 - Lesser Diffused Lightning - updated
+  - NPC level added (92)
+- npc 69447 - Harlan Whitedawn - updated
+  - NPC title added (The Reliquary)
+  - NPC level added (90)
+
 0.2.1068
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,118 NPCs, 12 objects
 - npc 68060 - Dwarf Laborer - updated
@@ -68,14 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 72794 - 5.4 Tradeskills - Cooking Noodle Cart - Tier 2 - 10p - Vendor - updated
   - NPC level added (90)
   - coordinates: 10 spawn points added in Timeless Isle
-
-0.2.1058
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,103 NPCs, 12 objects
-- npc 43728 - Colonel Troteman - updated
-  - coordinates: 2 spawn points added in Redridge Mountains
-- npc 70478 - Arcane Amplifier - updated
-  - NPC level added (90)
-- npc 73614 - Tinkmaster Overspark - updated
-  - NPC title added (Alliance Supplies)
-- npc 73908 - Darkspear Warrior - updated
-  - NPC level added (90)
