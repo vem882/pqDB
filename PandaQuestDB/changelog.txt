@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1039
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,079 NPCs, 12 objects
+- npc 70509 - Zandalari Beastcaller - updated
+  - NPC level added (90)
+- npc 73386 - Sentry Jienfo - updated
+  - NPC level added (90)
+
 0.2.1038
 - database - rebuilt from Questie 12.18.0+v1.1.10 (was 12.17.1+v1.1.9)
 - database - Classic Era rebuilt from Questie 12.18.0+v1.1.10 (was 12.17.1+v1.1.9)
@@ -60,8 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70101 - Armsmaster Holinka - updated
   - NPC title added (Conquest Quartermaster)
   - NPC level added (93)
-
-0.2.1028
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,073 NPCs, 12 objects
-- npc 39910 - Hinkles Fastblast - updated
-  - coordinates: 14 spawn points added in Dun Morogh
