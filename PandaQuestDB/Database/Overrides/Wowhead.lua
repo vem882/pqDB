@@ -82359,6 +82359,7 @@ ns.Overrides.wowhead = {
             zoneID = 47,
         },
         [43608] = {spawns = {[44] = {{77.4, 65.6}, {77.6, 65.6}, {77.8, 65.4}}}, zoneID = 44},
+        [43728] = {spawns = {[44] = {{77.2, 65.8}, {77.4, 65.4}}}, zoneID = 44},
         [43744] = {
             spawns = {
                 [44] = {
@@ -84329,6 +84330,7 @@ ns.Overrides.wowhead = {
         [70450] = {maxLevel = 90, minLevel = 90},
         [70475] = {subName = "The Biting Wind"},
         [70476] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
+        [70478] = {maxLevel = 90, minLevel = 90},
         [70480] = {maxLevel = 90, minLevel = 90},
         [70509] = {maxLevel = 90, minLevel = 90},
         [70516] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
@@ -84542,6 +84544,7 @@ ns.Overrides.wowhead = {
         [73604] = {subName = "Leader of the Bilgewater Cartel"},
         [73606] = {subName = "Banshee Queen"},
         [73607] = {subName = "Prince of Stormwind"},
+        [73614] = {subName = "Alliance Supplies"},
         [73622] = {subName = "Innkeeper"},
         [73632] = {subName = "Stable Master"},
         [73633] = {maxLevel = 90, minLevel = 90, subName = "Cowardly Zue's Companion"},
@@ -84557,6 +84560,7 @@ ns.Overrides.wowhead = {
         [73816] = {subName = "Golden Dragon Noodles"},
         [73818] = {maxLevel = 90, minLevel = 90},
         [73900] = {maxLevel = 90, minLevel = 90},
+        [73908] = {maxLevel = 90, minLevel = 90},
         [73913] = {maxLevel = 85, minLevel = 85, subName = "Pandaran Brews"},
         [73919] = {subName = "Removes a Racing Ram's fatigue."},
         [73927] = {subName = "King of Gnomes"},
