@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.17.1+v1.1.9 (Forever database + corrections from QuestieDB 1.1.9). DO NOT EDIT.
--- Built: 2026-12-02T10:08:09Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.18.0+v1.1.10 (Forever database + corrections from QuestieDB 1.1.10). DO NOT EDIT.
+-- Built: 2026-12-03T00:06:44Z. Schema version 1.
 -- Format: ns.Data.objects is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- objectKeys schema (7 fields). Load with loadstring(ns.Data.objects)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -6769,7 +6769,7 @@ ns.Data.objects = [=[return {
 [415614] = {"Mysterious Formulae",nil,nil,nil,719},
 [417072] = {"Nailed Plank",{79192},{79008},{[17]={{46.39,73.82}}},17},
 [417353] = {"Extinguished Campfire",{79229},nil,{[405]={{47.53,54.6}}},405},
-[418855] = {"Illari's Loot Cache",nil,{79242},{[45]={{94.15,69.28}}},45},
+[418855] = {"Illari's Loot Cache",nil,{79242},{[45]={{94.07,69.44}}},45},
 [420054] = {"Rowboat",nil,nil,{[45]={{53.7,91.9}}},45},
 [421526] = {"Research Notes",{79535},nil,{[33]={{41.52,50.84}}},33},
 [421568] = {"Weathered Cache",nil,nil,{[400]={{46.8,53.4},{46.8,53.5}}},400},
@@ -7064,6 +7064,8 @@ ns.Data.objects = [=[return {
 [617675] = {"Raani Windgazer",nil,nil,{[16593]={{41.13,64.07}}},16593},
 [617704] = {"Bloody Note",nil,nil,{[16593]={{42.37,62.07}}},16593},
 [617839] = {"Hippogryph Down",nil,nil,{[16593]={{36.63,59.11},{33.19,54.37},{33.99,55.29},{35.11,54.07},{35.79,55.33},{36.02,54.29},{36.75,54.67},{36.84,53.31},{36.82,52.45},{36.03,52},{36.5,50.88},{37.19,51.2},{37.84,51.04}}},16593},
+[617854] = {"Forge",nil,nil,{[16651]={{41.89,78.95}}},16651},
+[617856] = {"Blacksmith's Anvil",nil,nil,{[16651]={{42,78.93}}},16651},
 [618329] = {"Construct Parts",nil,nil,{[16593]={{42.39,25.47},{55.16,69.71}}},16593},
 [618822] = {"Ancient Sword",nil,nil,{[16593]={{47.62,71.91},{48.94,72.67},{50.48,44.35},{59.87,82.16},{66.23,43.22}}},16593},
 [618987] = {"Stranglekelp"},
@@ -7087,7 +7089,7 @@ ns.Data.objects = [=[return {
 [626752] = {"Dented Chest",nil,nil,{[16593]={{35.07,54.13},{37.41,53.67},{41.87,66.91},{42.79,57.08},{43.55,74.87},{43.81,75.47},{45.01,64.51},{49.04,53.51},{49.52,56.18},{49.58,64.46},{49.88,57.17},{50.02,35.07},{50.2,36},{50.37,33.1},{50.53,44.18},{50.68,34.49},{51.84,72.84},{55.15,77.58},{56,58.72},{66.01,65.31}}},16593},
 [628863] = {"Lavaforgotten Crucible",nil,nil,{[51]={{43.8,43}}},51},
 [628948] = {"WANTED!",{95120,95254},nil,{[16591]={{78.49,53.94}}},16591},
-[629065] = {"Enchanted Silver Ingot"},
+[629065] = {"Enchanted Silver Ingot",nil,nil,{[209]={{-1,-1}}}},
 [629425] = {"Cannon Ammunition",nil,nil,{[16591]={{88.27,25.77}}},16591},
 [629426] = {"Cannon Ammunition",nil,nil,{[16591]={{90.63,29.45}}},16591},
 [629427] = {"Cannon Ammunition",nil,nil,{[16591]={{90.87,39.35}}},16591},

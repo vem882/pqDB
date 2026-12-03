@@ -2,6 +2,24 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1038
+- database - rebuilt from Questie 12.18.0+v1.1.10 (was 12.17.1+v1.1.9)
+- database - Classic Era rebuilt from Questie 12.18.0+v1.1.10 (was 12.17.1+v1.1.9)
+- database - TBC Anniversary rebuilt from Questie 12.18.0+v1.1.10 (was 12.17.1+v1.1.9)
+- database - WoW Forever rebuilt from Questie 12.18.0+v1.1.10 (was 12.17.1+v1.1.9)
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,077 NPCs, 12 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 120 NPCs, 11 objects
+- npc 4388 - Young Murk Thresher - updated
+  - coordinates in Dustwallow Marsh: 72 spawn points added, 66 removed
+- npc 4389 - Murk Thresher - updated
+  - coordinates in Dustwallow Marsh: 134 spawn points added, 2 refined, 1 removed
+- npc 4390 - Elder Murk Thresher - updated
+  - coordinates in Dustwallow Marsh: 282 spawn points added, 2 removed
+- npc 5600 - Khan Dez'hepah - updated
+  - coordinates in Desolace: 3 spawn points refined, 4 removed
+- npc 5622 - Ongeku - updated
+  - coordinates in Swamp of Sorrows: 1 spawn point refined, 39 removed
+
 0.2.1037
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 196 NPCs, 8 objects
 
@@ -47,6 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,073 NPCs, 12 objects
 - npc 39910 - Hinkles Fastblast - updated
   - coordinates: 14 spawn points added in Dun Morogh
-
-0.2.1027
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 192 NPCs, 8 objects
