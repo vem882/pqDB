@@ -84037,6 +84037,7 @@ ns.Overrides.wowhead = {
         [68049] = {maxLevel = 90, minLevel = 90},
         [68050] = {maxLevel = 90, minLevel = 90},
         [68058] = {maxLevel = 85, minLevel = 85},
+        [68060] = {maxLevel = 85, minLevel = 85},
         [68062] = {maxLevel = 85, minLevel = 85},
         [68064] = {maxLevel = 85, minLevel = 85},
         [68065] = {subName = "Terror of the Depths"},
