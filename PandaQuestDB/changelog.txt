@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1081
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,134 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 220 NPCs, 8 objects
+- npc 56054 - Arlon Surehoof - updated
+  - coordinates: 2 spawn points added in Darkmoon Island
+
 0.2.1080
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 219 NPCs, 8 objects
 
@@ -64,9 +70,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 71166 - Wrathion - updated
   - NPC title added (The Black Prince)
   - NPC level added (90)
-
-0.2.1070
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,121 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 214 NPCs, 8 objects
-- npc 43595 - Portable Ol' Blasty - updated
-  - coordinates: 4 spawn points added in The Cape of Stranglethorn
