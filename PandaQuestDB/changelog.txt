@@ -2,6 +2,23 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1095
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,146 NPCs, 18 objects
+- npc 50790 - Ionis - updated
+  - coordinates: 11 spawn points added in Swamp of Sorrows
+- object 190552 - Ancient Drakkari Chest - updated
+  - coordinates: 22 spawn points added in Zul'Drak
+- object 190612 - Treasure of Chulo the Mad - updated
+  - coordinates: 4 spawn points added in Zul'Drak
+- object 190614 - Treasure of Kutube'sa - updated
+  - coordinates: 4 spawn points added in Zul'Drak
+- object 190623 - Papaya - updated
+  - coordinates: 29 spawn points added in Sholazar Basin
+- object 190624 - Orange - updated
+  - coordinates: 34 spawn points added in Sholazar Basin
+- object 190625 - Banana Bunch - updated
+  - coordinates: 40 spawn points added in Sholazar Basin
+
 0.2.1094
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 228 NPCs, 8 objects
 
@@ -55,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1085
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 121 NPCs, 11 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 224 NPCs, 8 objects
-
-0.2.1084
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,135 NPCs, 12 objects
-- npc 68678 - Summoned Water Elemental - updated
-  - NPC title added (Jaina's Minion)
