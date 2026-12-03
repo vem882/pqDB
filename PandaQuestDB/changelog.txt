@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1100
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,150 NPCs, 18 objects
+- npc 50362 - Blackbog the Fang - updated
+  - coordinates: 2 spawn points added in Felwood
+
 0.2.1099
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,149 NPCs, 18 objects
 - npc 62822 - Cousin Slowhands - updated
@@ -68,9 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Ward of Beasts)
 - npc 72641 - Darkspear Headhunter - updated
   - NPC level added (90)
-
-0.2.1089
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,139 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 226 NPCs, 8 objects
-- npc 67804 - Dominance Mage - updated
-  - data rewritten, nothing a player sees changed
