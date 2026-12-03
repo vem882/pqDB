@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1059
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,105 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 208 NPCs, 8 objects
+- npc 72313 - Highguard Tyrius - updated
+  - NPC title added (The King's Royal Guard)
+  - NPC level added (89)
+- npc 72794 - 5.4 Tradeskills - Cooking Noodle Cart - Tier 2 - 10p - Vendor - updated
+  - NPC level added (90)
+  - coordinates: 10 spawn points added in Timeless Isle
+
 0.2.1058
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,103 NPCs, 12 objects
 - npc 43728 - Colonel Troteman - updated
@@ -58,6 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,092 NPCs, 12 objects
 - npc 69556 - Shadowed Loa Spirit - updated
   - NPC level added (92)
-
-0.2.1048
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 201 NPCs, 8 objects
