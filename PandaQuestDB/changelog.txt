@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1058
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,103 NPCs, 12 objects
+- npc 43728 - Colonel Troteman - updated
+  - coordinates: 2 spawn points added in Redridge Mountains
+- npc 70478 - Arcane Amplifier - updated
+  - NPC level added (90)
+- npc 73614 - Tinkmaster Overspark - updated
+  - NPC title added (Alliance Supplies)
+- npc 73908 - Darkspear Warrior - updated
+  - NPC level added (90)
+
 0.2.1057
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 207 NPCs, 8 objects
 
@@ -50,8 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1048
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 201 NPCs, 8 objects
-
-0.2.1047
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,091 NPCs, 12 objects
-- npc 68803 - Willow Cloudstep - updated
-  - NPC level added (90)
