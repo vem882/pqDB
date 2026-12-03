@@ -81850,6 +81850,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1638,
         },
+        [36419] = {spawns = {[405] = {{54.2, 9.2}}}, zoneID = 405},
         [36472] = {subName = "Secret Laboratory Archives"},
         [36601] = {
             spawns = {[16] = {{48.8, 26}, {49, 28.2}, {49.2, 30}, {49.4, 28.6}, {49.6, 28.4}, {49.6, 28.6}}},
@@ -84254,6 +84255,7 @@ ns.Overrides.wowhead = {
         [70086] = {maxLevel = 90, minLevel = 90, subName = "Holographic Projection"},
         [70100] = {maxLevel = 90, minLevel = 90},
         [70101] = {maxLevel = 93, minLevel = 93, subName = "Conquest Quartermaster"},
+        [70106] = {maxLevel = 91, minLevel = 91},
         [70125] = {subName = "Test Realm Inhabitant"},
         [70126] = {maxLevel = 90, minLevel = 90},
         [70138] = {maxLevel = 90, minLevel = 90},
@@ -84296,6 +84298,7 @@ ns.Overrides.wowhead = {
         [70427] = {maxLevel = 90, minLevel = 90},
         [70429] = {maxLevel = 92, minLevel = 92, subName = "Primordial Saurok Horror"},
         [70430] = {maxLevel = 92, minLevel = 92},
+        [70431] = {maxLevel = 5, minLevel = 5, subName = "Sullivan's Companion"},
         [70437] = {subName = "The Thunder King"},
         [70438] = {subName = "The Black Prince"},
         [70440] = {subName = "The Last Queen"},
