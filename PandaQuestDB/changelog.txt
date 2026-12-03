@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1107
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,163 NPCs, 18 objects
+- npc 59767 - Hollow Bloom - updated
+  - coordinates: 2 spawn points added in The Jade Forest
+
 0.2.1106
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,162 NPCs, 18 objects
 - npc 50820 - Ghostpaw - updated
@@ -69,8 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1097
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 230 NPCs, 8 objects
-
-0.2.1096
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,147 NPCs, 18 objects
-- npc 71440 - Shimmerweed Basket - updated
-  - NPC title added (Heals nearby party members.)
