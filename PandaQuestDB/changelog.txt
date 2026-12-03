@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1065
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,113 NPCs, 12 objects
+- npc 50944 - Bristlespine - updated
+  - coordinates: 2 spawn points added in Kun-Lai Summit
+- npc 73476 - Saltbite Crocolisk - updated
+  - NPC level added (90)
+  - coordinates: 30 spawn points added in Townlong Steppes
+
 0.2.1064
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,111 NPCs, 12 objects
 - npc 68118 - Kor'kron Pilot - updated
@@ -64,13 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,098 NPCs, 12 objects
 - npc 69745 - Scout Captain Elsia - updated
   - NPC level added (90)
-
-0.2.1054
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,097 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 206 NPCs, 8 objects
-- npc 50765 - Miasmiss - updated
-  - coordinates: 1 spawn point added in Hillsbrad Foothills
-- npc 51777 - Druid of the Talon - updated
-  - coordinates: 7 spawn points added in Mount Hyjal
-- npc 69274 - Lu-Shero - updated
-  - NPC title added (The Hoard Keeper)
