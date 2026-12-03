@@ -84123,6 +84123,7 @@ ns.Overrides.wowhead = {
         [68717] = {subName = "Legacy Justice Quartermaster"},
         [68728] = {maxLevel = 90, minLevel = 90},
         [68733] = {maxLevel = 90, minLevel = 90},
+        [68741] = {subName = "Explorer's League"},
         [68751] = {maxLevel = 90, minLevel = 90, subName = "Legacy Justice Quartermaster"},
         [68752] = {maxLevel = 90, minLevel = 90},
         [68753] = {maxLevel = 90, minLevel = 90},
