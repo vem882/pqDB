@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1060
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,106 NPCs, 12 objects
+- npc 68013 - Gezzrah - updated
+  - NPC title added (Hareem Helheim's Minion)
+  - NPC level added (90)
+
 0.2.1059
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,105 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 208 NPCs, 8 objects
@@ -63,8 +69,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1050
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 201 NPCs, 8 objects
-
-0.2.1049
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,092 NPCs, 12 objects
-- npc 69556 - Shadowed Loa Spirit - updated
-  - NPC level added (92)
