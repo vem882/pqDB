@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1053
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,094 NPCs, 12 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 204 NPCs, 8 objects
+- npc 35602 - Magister Savarin - updated
+  - coordinates: 7 spawn points added in Orgrimmar
+
 0.2.1052
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,093 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 203 NPCs, 8 objects
@@ -57,9 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 70728 - Bitta Boom - updated
   - NPC level added (92)
-
-0.2.1042
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,082 NPCs, 12 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 198 NPCs, 8 objects
-- npc 50361 - Ornat - updated
-  - coordinates: 6 spawn points added in Burning Steppes
