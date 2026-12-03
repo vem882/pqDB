@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1073
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,125 NPCs, 12 objects
+- npc 68872 - Capacitor Totem - updated
+  - NPC level added (92)
+
 0.2.1072
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,124 NPCs, 12 objects
 - npc 69029 - 7th Legion Paratrooper - updated
@@ -73,8 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Servant of Y'Shaarj)
 - npc 71839 - Small Illusionary Ambusher - updated
   - NPC level added (92)
-
-0.2.1062
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,107 NPCs, 12 objects
-- npc 68741 - Fennie Hornswaggle - updated
-  - NPC title added (Explorer's League)
