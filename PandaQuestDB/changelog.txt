@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1071
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,122 NPCs, 12 objects
+- npc 71166 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+
 0.2.1070
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,121 NPCs, 12 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 214 NPCs, 8 objects
@@ -66,9 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1061
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 209 NPCs, 8 objects
-
-0.2.1060
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,106 NPCs, 12 objects
-- npc 68013 - Gezzrah - updated
-  - NPC title added (Hareem Helheim's Minion)
-  - NPC level added (90)
