@@ -84946,6 +84946,7 @@ ns.Overrides.wowhead = {
         [71825] = {maxLevel = 90, minLevel = 90},
         [71836] = {maxLevel = 92, minLevel = 92},
         [71839] = {maxLevel = 92, minLevel = 92},
+        [71843] = {subName = "The Timewalkers"},
         [71854] = {subName = "Blades of Eternity"},
         [71862] = {subName = "Blades of Eternity"},
         [71865] = {subName = "Warchief"},
