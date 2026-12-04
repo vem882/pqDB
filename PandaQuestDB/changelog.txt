@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1145
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,218 NPCs, 18 objects
+- npc 50340 - Cucu - updated
+  - coordinates: 18 spawn points added in Krasarang Wilds
+- npc 70428 - Hozen Beercatcher - updated
+  - NPC level added (90)
+- npc 71330 - Lieutenant Fizzboil - updated
+  - NPC title added (Demolitionist)
+  - NPC level added (92)
+
 0.2.1144
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,215 NPCs, 18 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 240 NPCs, 9 objects
@@ -62,10 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,205 NPCs, 18 objects
 - npc 69318 - Kylo Kelwin - updated
   - NPC title added (Legacy Arena Armor)
-
-0.2.1134
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,204 NPCs, 18 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 126 NPCs, 11 objects
-- database - WoW Forever: data from the PandaQuest portal: 600 quests
-- npc 69069 - Living Fluid - updated
-  - NPC level added (90)

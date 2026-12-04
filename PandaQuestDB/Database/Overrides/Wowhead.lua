@@ -83134,6 +83134,16 @@ ns.Overrides.wowhead = {
             zoneID = 5785,
         },
         [50339] = {spawns = {[5805] = {{36.4, 25}, {36.4, 25.8}, {36.8, 25.4}, {37, 25.6}}}, zoneID = 5805},
+        [50340] = {
+            spawns = {
+                [6134] = {
+                    {53.2, 37.6}, {53.4, 38.6}, {53.6, 38.4}, {53.6, 38.8}, {54, 32.2}, {54, 33}, {54.6, 32},
+                    {54.6, 38.4}, {56, 35.6}, {56, 38.6}, {56.2, 35.2}, {56.2, 38.2}, {56.4, 34},
+                    {56.4, 37.2}, {56.6, 34.2}, {56.6, 34.6}, {56.8, 37.8}, {57.6, 40.4},
+                },
+            },
+            zoneID = 6134,
+        },
         [50345] = {
             spawns = {[28] = {{31, 72}, {31.6, 72.4}, {32.2, 71.2}, {32.2, 73.4}, {32.6, 72}}},
             zoneID = 28,
@@ -84685,6 +84695,7 @@ ns.Overrides.wowhead = {
         [70408] = {maxLevel = 90, minLevel = 90},
         [70415] = {maxLevel = 90, minLevel = 90},
         [70427] = {maxLevel = 90, minLevel = 90},
+        [70428] = {maxLevel = 90, minLevel = 90},
         [70429] = {maxLevel = 92, minLevel = 92, subName = "Primordial Saurok Horror"},
         [70430] = {maxLevel = 92, minLevel = 92},
         [70431] = {maxLevel = 5, minLevel = 5, subName = "Sullivan's Companion"},
@@ -84771,6 +84782,7 @@ ns.Overrides.wowhead = {
         [71318] = {maxLevel = 90, minLevel = 90},
         [71321] = {maxLevel = 92, minLevel = 92, subName = "Aspect of Death"},
         [71323] = {maxLevel = 92, minLevel = 92},
+        [71330] = {maxLevel = 92, minLevel = 92, subName = "Demolitionist"},
         [71340] = {maxLevel = 90, minLevel = 90},
         [71351] = {subName = "The Black Prince"},
         [71358] = {subName = "Big Blossom Mechanic"},
