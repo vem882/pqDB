@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1123
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,194 NPCs, 18 objects
+- npc 50469 - Stormcaller Mylra - updated
+  - coordinates: 2 spawn points added in Twilight Highlands
+- npc 70202 - Manchu - updated
+  - NPC title added (Disciple of Iron Qon)
+
 0.2.1122
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,192 NPCs, 18 objects
 - npc 43609 - Jorgensen - updated
@@ -82,8 +89,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Son of Hellscream)
 - npc 73929 - Gnomeregan Operative - updated
   - NPC level added (89)
-
-0.2.1112
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,168 NPCs, 18 objects
-- npc 70947 - Craftsman Haneke - updated
-  - NPC level added (87)
