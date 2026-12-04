@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1125
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,196 NPCs, 18 objects
+- npc 27848 - Plagued Resident - updated
+  - coordinates: 9 spawn points added in Elwynn Forest
+  - coordinates: 8 spawn points added in Tirisfal Glades
+  - coordinates: 8 spawn points added in Teldrassil
+  - coordinates: 5 spawn points added in Durotar
+  - coordinates: also changed in 7 more zones
+
 0.2.1124
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,195 NPCs, 18 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 234 NPCs, 8 objects
@@ -79,10 +88,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 73280 - Tyrande Whisperwind - updated
   - NPC title added (High Priestess of Elune)
-
-0.2.1114
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,173 NPCs, 18 objects
-- npc 40182 - Bwonsamdi - updated
-  - coordinates: 8 spawn points added in Durotar
-- npc 68599 - Ferra Pearl - updated
-  - NPC level added (85)
