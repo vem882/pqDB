@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1170
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 242 NPCs, 9 objects
+
 0.2.1169
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,253 NPCs, 18 objects
 - npc 70314 - Whitefeather - updated
@@ -59,11 +62,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1160
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,241 NPCs, 18 objects
 - npc 68406 - Brawl Enthusiast - updated
-  - NPC level added (90)
-
-0.2.1159
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,240 NPCs, 18 objects
-- npc 32312 - Highlord Darion Mograine - updated
-  - coordinates: 2 spawn points added in Icecrown
-- npc 68991 - Brawl Enthusiast - updated
   - NPC level added (90)
