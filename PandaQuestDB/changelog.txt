@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1153
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,231 NPCs, 18 objects
+- npc 57755 - Fahrad - updated
+  - coordinates: 2 spawn points added in Hillsbrad Foothills
+- npc 71136 - Xuen - updated
+  - NPC level added (90)
+
 0.2.1152
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,229 NPCs, 18 objects
 - npc 73130 - Niuzao - updated
@@ -69,8 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,214 NPCs, 18 objects
 - npc 73483 - Thrall - updated
   - NPC title added (The Earthen Ring)
-
-0.2.1142
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,213 NPCs, 18 objects
-- npc 71751 - Deactivated Laser Turret - updated
-  - NPC level added (91)
