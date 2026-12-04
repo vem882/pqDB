@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1138
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,209 NPCs, 18 objects
+- npc 68001 - Savinia Loresong - updated
+  - NPC title added (The Silver Covenant)
+
 0.2.1137
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,208 NPCs, 18 objects
 - npc 39926 - Twilight Inciter - updated
@@ -52,11 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,200 NPCs, 18 objects
 - npc 70309 - Kirin Tor Guardian - updated
   - NPC level added (89)
-
-0.2.1127
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,199 NPCs, 18 objects
-- npc 69749 - Qi'nor - updated
-  - NPC title added (Mogu Slave Master)
-  - NPC level added (90)
-- npc 74095 - Kor'kron Shredder - updated
-  - NPC level added (92)
