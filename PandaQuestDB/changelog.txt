@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1152
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,229 NPCs, 18 objects
+- npc 73130 - Niuzao - updated
+  - NPC title added (The Black Ox)
+
 0.2.1151
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,228 NPCs, 18 objects
 - npc 25107 - Watcher Umjin - updated
@@ -69,8 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,213 NPCs, 18 objects
 - npc 71751 - Deactivated Laser Turret - updated
   - NPC level added (91)
-
-0.2.1141
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,212 NPCs, 18 objects
-- npc 69161 - Oondasta - updated
-  - coordinates: 1 spawn point added in Isle of Giants

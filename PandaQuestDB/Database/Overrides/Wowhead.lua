@@ -84989,6 +84989,7 @@ ns.Overrides.wowhead = {
         [73082] = {subName = "Celestial Tournament Host"},
         [73091] = {subName = "Blackfuse Company"},
         [73103] = {subName = "Warchief"},
+        [73130] = {subName = "The Black Ox"},
         [73138] = {subName = "The Black Prince"},
         [73142] = {subName = "Conquest Quartermaster"},
         [73143] = {subName = "Honor Quartermaster"},
