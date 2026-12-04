@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1117
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,181 NPCs, 18 objects
+- npc 68519 - Hilda Hornswaggle - updated
+  - NPC title added (Explorer's League)
+- npc 72031 - Quest Boss - updated
+  - NPC title added (TEST)
+
 0.2.1116
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,179 NPCs, 18 objects
 - npc 53676 - Thrall - updated
@@ -65,10 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,163 NPCs, 18 objects
 - npc 59767 - Hollow Bloom - updated
   - coordinates: 2 spawn points added in The Jade Forest
-
-0.2.1106
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,162 NPCs, 18 objects
-- npc 50820 - Ghostpaw - updated
-  - coordinates: 7 spawn points added in Townlong Steppes
-- npc 68402 - Kae Ti - updated
-  - NPC title added (Ride Tickets)
