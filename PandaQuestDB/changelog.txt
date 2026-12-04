@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1136
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,206 NPCs, 18 objects
+- npc 51017 - Gezan - updated
+  - coordinates: 4 spawn points added in Felwood
+
 0.2.1135
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,205 NPCs, 18 objects
 - npc 69318 - Kylo Kelwin - updated
@@ -53,12 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 235 NPCs, 9 objects
 - npc 72988 - Taoshi - updated
   - NPC level added (90)
-
-0.2.1125
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,196 NPCs, 18 objects
-- npc 27848 - Plagued Resident - updated
-  - coordinates: 9 spawn points added in Elwynn Forest
-  - coordinates: 8 spawn points added in Tirisfal Glades
-  - coordinates: 8 spawn points added in Teldrassil
-  - coordinates: 5 spawn points added in Durotar
-  - coordinates: also changed in 7 more zones
