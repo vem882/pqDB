@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1128
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,200 NPCs, 18 objects
+- npc 70309 - Kirin Tor Guardian - updated
+  - NPC level added (89)
+
 0.2.1127
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,199 NPCs, 18 objects
 - npc 69749 - Qi'nor - updated
@@ -77,10 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 70293 - Veteran Marksman - updated
   - NPC level added (90)
-
-0.2.1117
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,181 NPCs, 18 objects
-- npc 68519 - Hilda Hornswaggle - updated
-  - NPC title added (Explorer's League)
-- npc 72031 - Quest Boss - updated
-  - NPC title added (TEST)
