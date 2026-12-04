@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1161
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,242 NPCs, 18 objects
+- npc 72994 - Protector Yi - updated
+  - NPC level added (90)
+
 0.2.1160
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,241 NPCs, 18 objects
 - npc 68406 - Brawl Enthusiast - updated
@@ -61,10 +66,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 25107 - Watcher Umjin - updated
   - coordinates: 40 spawn points added in Northern Stranglethorn
   - coordinates: 37 spawn points added in Tirisfal Glades
-
-0.2.1150
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,227 NPCs, 18 objects
-- npc 69473 - Ra-den - updated
-  - NPC title added (Fallen Keeper of Storms)
-- npc 72997 - Fei Li - updated
-  - NPC title added ("The Firecracker")
