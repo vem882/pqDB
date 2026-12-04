@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1167
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,251 NPCs, 18 objects
+- npc 51785 - Nesingwary Game Warden - updated
+  - coordinates: 3 spawn points added in Sholazar Basin
+
 0.2.1166
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,250 NPCs, 18 objects
 - npc 69452 - Pale Fog - updated
@@ -63,8 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in Felwood
 - npc 68976 - Ishi - updated
   - NPC title added (TEMP DRESSING)
-
-0.2.1156
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,235 NPCs, 18 objects
-- npc 185334 - Isaac Pearson - updated
-  - data rewritten, nothing a player sees changed
