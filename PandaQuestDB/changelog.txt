@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1114
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,173 NPCs, 18 objects
+- npc 40182 - Bwonsamdi - updated
+  - coordinates: 8 spawn points added in Durotar
+- npc 68599 - Ferra Pearl - updated
+  - NPC level added (85)
+
 0.2.1113
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,171 NPCs, 18 objects
 - npc 40195 - Mindless Troll - updated
@@ -69,8 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Regent Lord of Quel'Thalas)
 - npc 70970 - Papers - updated
   - NPC level added (92)
-
-0.2.1103
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,154 NPCs, 18 objects
-- npc 68151 - Essence of Order - updated
-  - NPC level added (9,999)

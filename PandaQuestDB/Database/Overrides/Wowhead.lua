@@ -82085,6 +82085,15 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1,
         },
+        [40182] = {
+            spawns = {
+                [14] = {
+                    {60.2, 89.4}, {60.2, 89.6}, {68.2, 71.8}, {68.2, 83.6}, {68.4, 71}, {68.4, 83.4},
+                    {68.6, 71.4}, {68.6, 71.6},
+                },
+            },
+            zoneID = 14,
+        },
         [40195] = {
             spawns = {
                 [14] = {
@@ -84300,6 +84309,7 @@ ns.Overrides.wowhead = {
         [68591] = {maxLevel = 85, minLevel = 85},
         [68596] = {maxLevel = 85, minLevel = 85},
         [68597] = {maxLevel = 85, minLevel = 85},
+        [68599] = {maxLevel = 85, minLevel = 85},
         [68607] = {subName = "Twix Gearspark's Companion"},
         [68617] = {maxLevel = 90, minLevel = 90},
         [68632] = {maxLevel = 90, minLevel = 90},
