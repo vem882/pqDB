@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1137
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,208 NPCs, 18 objects
+- npc 39926 - Twilight Inciter - updated
+  - coordinates: 40 spawn points added in Mount Hyjal
+- npc 68973 - Fennie Hornswaggle - updated
+  - NPC title added (Explorer's League)
+  - NPC level added (90)
+
 0.2.1136
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,206 NPCs, 18 objects
 - npc 51017 - Gezan - updated
@@ -52,9 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 74095 - Kor'kron Shredder - updated
   - NPC level added (92)
-
-0.2.1126
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,197 NPCs, 18 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 235 NPCs, 9 objects
-- npc 72988 - Taoshi - updated
-  - NPC level added (90)
