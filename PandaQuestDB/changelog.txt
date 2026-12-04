@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1119
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,186 NPCs, 18 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 232 NPCs, 8 objects
+- npc 69064 - Wanda Chanter - updated
+  - NPC title added (Wands)
+- npc 70436 - Blacktalon Quartermaster - updated
+  - NPC title added (Supplier to the Black Prince)
+
 0.2.1118
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,184 NPCs, 18 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 231 NPCs, 8 objects
@@ -72,8 +80,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Dustwallow Marsh
 - npc 70441 - Lost Soul - updated
   - NPC level added (91)
-
-0.2.1108
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,164 NPCs, 18 objects
-- npc 73819 - Ku-Mo - updated
-  - NPC title added (Hand-Made Kites)
