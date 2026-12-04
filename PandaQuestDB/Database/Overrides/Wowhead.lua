@@ -84769,6 +84769,7 @@ ns.Overrides.wowhead = {
         [70293] = {maxLevel = 90, minLevel = 90},
         [70309] = {maxLevel = 89, minLevel = 89},
         [70313] = {maxLevel = 90, minLevel = 90},
+        [70314] = {maxLevel = 90, minLevel = 90, subName = "Hawkmaster Nurong's Pet"},
         [70321] = {maxLevel = 90, minLevel = 90},
         [70333] = {maxLevel = 90, minLevel = 90},
         [70336] = {subName = "Master of Tushui"},
