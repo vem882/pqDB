@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1141
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,212 NPCs, 18 objects
+- npc 69161 - Oondasta - updated
+  - coordinates: 1 spawn point added in Isle of Giants
+
 0.2.1140
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,211 NPCs, 18 objects
 - npc 70169 - Master Nguyen - updated
@@ -59,6 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1131
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 237 NPCs, 9 objects
-
-0.2.1130
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 236 NPCs, 9 objects
