@@ -84830,6 +84830,7 @@ ns.Overrides.wowhead = {
         },
         [72939] = {maxLevel = 90, minLevel = 90, subName = "Shaman Trainer"},
         [72981] = {subName = "Blackfuse Company"},
+        [72988] = {maxLevel = 90, minLevel = 90},
         [72992] = {maxLevel = 90, minLevel = 90},
         [73003] = {subName = "Brews"},
         [73004] = {subName = "Brews"},
