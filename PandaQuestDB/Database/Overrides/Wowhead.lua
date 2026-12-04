@@ -85089,6 +85089,7 @@ ns.Overrides.wowhead = {
         [73606] = {subName = "Banshee Queen"},
         [73607] = {subName = "Prince of Stormwind"},
         [73614] = {subName = "Alliance Supplies"},
+        [73616] = {subName = "The Timewalkers"},
         [73620] = {subName = "Warchief"},
         [73622] = {subName = "Innkeeper"},
         [73632] = {subName = "Stable Master"},
