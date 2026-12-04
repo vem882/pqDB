@@ -84264,6 +84264,7 @@ ns.Overrides.wowhead = {
         [67996] = {maxLevel = 90, minLevel = 90},
         [67997] = {maxLevel = 90, minLevel = 90},
         [67999] = {maxLevel = 90, minLevel = 90},
+        [68001] = {subName = "The Silver Covenant"},
         [68004] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68005] = {maxLevel = 90, minLevel = 90},
         [68006] = {maxLevel = 90, minLevel = 90},
