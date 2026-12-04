@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1174
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,256 NPCs, 18 objects
+- npc 32303 - King Varian Wrynn - updated
+  - coordinates: 22 spawn points added in Undercity
+
 0.2.1173
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,255 NPCs, 18 objects
 - npc 46028 - Lord Godfrey - updated
@@ -57,10 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68842 - Tyrande Whisperwind - updated
   - NPC title added (High Priestess of Elune)
   - NPC level added (9,999)
-
-0.2.1163
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,244 NPCs, 18 objects
-- npc 50344 - Flatbeak the Loon - updated
-  - coordinates: 7 spawn points added in Townlong Steppes
-- npc 70732 - Explosive Chicken - updated
-  - NPC level added (93)
