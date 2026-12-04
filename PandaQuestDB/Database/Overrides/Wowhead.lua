@@ -84475,6 +84475,7 @@ ns.Overrides.wowhead = {
         [69293] = {maxLevel = 90, minLevel = 90},
         [69309] = {maxLevel = 90, minLevel = 90},
         [69314] = {maxLevel = 92, minLevel = 92},
+        [69318] = {subName = "Legacy Arena Armor"},
         [69322] = {subName = "Legacy Arena Armor"},
         [69334] = {subName = "Tushui Quartermaster"},
         [69339] = {maxLevel = 92, minLevel = 92},

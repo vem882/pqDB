@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1135
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,205 NPCs, 18 objects
+- npc 69318 - Kylo Kelwin - updated
+  - NPC title added (Legacy Arena Armor)
+
 0.2.1134
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,204 NPCs, 18 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 126 NPCs, 11 objects
@@ -57,9 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 8 spawn points added in Teldrassil
   - coordinates: 5 spawn points added in Durotar
   - coordinates: also changed in 7 more zones
-
-0.2.1124
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,195 NPCs, 18 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 234 NPCs, 8 objects
-- npc 71245 - Kor'kron Dark Shaman - updated
-  - NPC level added (90)
