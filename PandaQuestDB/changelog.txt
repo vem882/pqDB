@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1160
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,241 NPCs, 18 objects
+- npc 68406 - Brawl Enthusiast - updated
+  - NPC level added (90)
+
 0.2.1159
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,240 NPCs, 18 objects
 - npc 32312 - Highlord Darion Mograine - updated
@@ -63,12 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Fallen Keeper of Storms)
 - npc 72997 - Fei Li - updated
   - NPC title added ("The Firecracker")
-
-0.2.1149
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,225 NPCs, 18 objects
-- npc 68697 - Overcharge Conduit - updated
-  - NPC level added (92)
-- npc 72488 - Innkeeper Gryshka - updated
-  - NPC title added (Innkeeper)
-- npc 73620 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
