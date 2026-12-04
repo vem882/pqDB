@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1126
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,197 NPCs, 18 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 235 NPCs, 9 objects
+- npc 72988 - Taoshi - updated
+  - NPC level added (90)
+
 0.2.1125
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,196 NPCs, 18 objects
 - npc 27848 - Plagued Resident - updated
@@ -79,12 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Champion of Arms)
 - npc 69001 - Shokia - updated
   - NPC level added (90)
-
-0.2.1115
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,176 NPCs, 18 objects
-- npc 70822 - Earthborn Hatred - updated
-  - NPC title added (Servant of Y'Shaarj)
-- npc 71977 - Manifestation of Corruption - updated
-  - NPC level added (92)
-- npc 73280 - Tyrande Whisperwind - updated
-  - NPC title added (High Priestess of Elune)
