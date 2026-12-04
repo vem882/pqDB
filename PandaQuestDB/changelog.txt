@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1158
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,238 NPCs, 18 objects
+- npc 52544 - Doris Chiltonius - updated
+  - coordinates: 1 spawn point added in Orgrimmar
+
 0.2.1157
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,237 NPCs, 18 objects
 - npc 50724 - Spinecrawl - updated
@@ -66,12 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70087 - Voidbinder Shadzor - updated
   - NPC title added (Holographic Projection)
   - NPC level added (35-90)
-
-0.2.1147
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,221 NPCs, 18 objects
-- npc 25082 - Engineer Torquespindle - updated
-  - coordinates: 12 spawn points added in Northern Stranglethorn
-  - coordinates: 11 spawn points added in The Cape of Stranglethorn
-  - coordinates: 8 spawn points added in The Barrens
-- npc 40692 - Stormwind Soldier - updated
-  - coordinates: 1 spawn point added in Kelp'thar Forest
