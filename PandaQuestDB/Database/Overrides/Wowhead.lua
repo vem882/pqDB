@@ -83202,6 +83202,15 @@ ns.Overrides.wowhead = {
             },
             zoneID = 6134,
         },
+        [50344] = {
+            spawns = {
+                [5842] = {
+                    {53.4, 63.4}, {53.4, 64.4}, {53.4, 65}, {54, 63.4}, {54, 63.6}, {54.4, 64.8},
+                    {54.8, 65.4},
+                },
+            },
+            zoneID = 5842,
+        },
         [50345] = {
             spawns = {[28] = {{31, 72}, {31.6, 72.4}, {32.2, 71.2}, {32.2, 73.4}, {32.6, 72}}},
             zoneID = 28,
@@ -84800,6 +84809,7 @@ ns.Overrides.wowhead = {
         [70727] = {maxLevel = 92, minLevel = 92},
         [70728] = {maxLevel = 92, minLevel = 92},
         [70729] = {maxLevel = 92, minLevel = 92},
+        [70732] = {maxLevel = 93, minLevel = 93},
         [70733] = {maxLevel = 93, minLevel = 93, subName = "Purveyor of Ill-Tempered Fowl"},
         [70736] = {maxLevel = 93, minLevel = 93},
         [70740] = {maxLevel = 93, minLevel = 93, subName = "Last Year's Model"},
