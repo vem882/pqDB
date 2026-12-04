@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1157
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,237 NPCs, 18 objects
+- npc 50724 - Spinecrawl - updated
+  - coordinates: 3 spawn points added in Felwood
+- npc 68976 - Ishi - updated
+  - NPC title added (TEMP DRESSING)
+
 0.2.1156
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,235 NPCs, 18 objects
 - npc 185334 - Isaac Pearson - updated
@@ -68,8 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 8 spawn points added in The Barrens
 - npc 40692 - Stormwind Soldier - updated
   - coordinates: 1 spawn point added in Kelp'thar Forest
-
-0.2.1146
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,219 NPCs, 18 objects
-- npc 19685 - Khadgar's Servant - updated
-  - coordinates: 40 spawn points added in Shattrath City
