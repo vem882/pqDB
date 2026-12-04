@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1165
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,248 NPCs, 18 objects
+- npc 50749 - Blightweb - updated
+  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
+- npc 68830 - Mishka - updated
+  - NPC title added (SI:7)
+
 0.2.1164
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,246 NPCs, 18 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 241 NPCs, 9 objects
@@ -62,8 +69,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70733 - Tyson Sanders - updated
   - NPC title added (Purveyor of Ill-Tempered Fowl)
   - NPC level added (93)
-
-0.2.1154
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,232 NPCs, 18 objects
-- npc 50792 - Chiaa - updated
-  - coordinates: 4 spawn points added in Burning Steppes
