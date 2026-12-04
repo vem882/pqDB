@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1116
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,179 NPCs, 18 objects
+- npc 53676 - Thrall - updated
+  - coordinates: 1 spawn point added in Abyssal Depths
+- npc 68321 - Kar Warmaker - updated
+  - NPC title added (Champion of Arms)
+- npc 69001 - Shokia - updated
+  - NPC level added (90)
+
 0.2.1115
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,176 NPCs, 18 objects
 - npc 70822 - Earthborn Hatred - updated
@@ -63,17 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Townlong Steppes
 - npc 68402 - Kae Ti - updated
   - NPC title added (Ride Tickets)
-
-0.2.1105
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,160 NPCs, 18 objects
-- npc 69169 - Amani'shi Protector - updated
-  - NPC level added (91)
-- npc 70380 - Hawkmaster Anna - updated
-  - NPC title added (People of the Sky)
-  - NPC level added (90)
-- npc 71618 - Roo Desvin - updated
-  - NPC title added (Conquest Quartermaster)
-  - NPC level added (91)
-  - coordinates: 1 spawn point added in Kun-Lai Summit
-- npc 72098 - Au - updated
-  - NPC level added (25)

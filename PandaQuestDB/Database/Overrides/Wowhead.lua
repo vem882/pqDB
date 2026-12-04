@@ -83648,6 +83648,7 @@ ns.Overrides.wowhead = {
             zoneID = 5145,
         },
         [53604] = {spawns = {[400] = {{39.2, 25.8}}}, zoneID = 400},
+        [53676] = {spawns = {[5145] = {{69.8, 34}}}, zoneID = 5145},
         [53870] = {spawns = {[5145] = {{69.4, 34.2}, {69.6, 34.4}}}, zoneID = 5145},
         [53912] = {spawns = {[5733] = {{64, 59.2}, {64.8, 58.8}}}, zoneID = 5733},
         [53913] = {
@@ -84264,6 +84265,7 @@ ns.Overrides.wowhead = {
         [68284] = {maxLevel = 90, minLevel = 90},
         [68287] = {subName = "High Chieftain"},
         [68312] = {subName = "Explorer's League"},
+        [68321] = {subName = "Champion of Arms"},
         [68322] = {subName = "Champion of the Light"},
         [68326] = {maxLevel = 90, minLevel = 90},
         [68337] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
@@ -84378,6 +84380,7 @@ ns.Overrides.wowhead = {
         [68986] = {maxLevel = 5, minLevel = 5, subName = "Stable Master"},
         [68987] = {subName = "Prince of Stormwind"},
         [68990] = {maxLevel = 90, minLevel = 90},
+        [69001] = {maxLevel = 90, minLevel = 90},
         [69002] = {maxLevel = 90, minLevel = 90},
         [69004] = {maxLevel = 90, minLevel = 90},
         [69007] = {maxLevel = 90, minLevel = 90},
