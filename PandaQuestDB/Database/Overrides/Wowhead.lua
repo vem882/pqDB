@@ -81069,6 +81069,7 @@ ns.Overrides.wowhead = {
         [32309] = {spawns = {[210] = {{42.4, 78.8}, {42.8, 78.8}, {43, 78.4}, {43.8, 78}}}, zoneID = 210},
         [32310] = {spawns = {[210] = {{43, 78.4}, {43, 78.6}}}, zoneID = 210},
         [32311] = {spawns = {[210] = {{43, 78.4}, {43, 78.6}}}, zoneID = 210},
+        [32312] = {spawns = {[210] = {{42.8, 78.4}, {42.8, 78.8}}}, zoneID = 210},
         [32315] = {
             spawns = {
                 [1497] = {
@@ -84573,6 +84574,7 @@ ns.Overrides.wowhead = {
         [68986] = {maxLevel = 5, minLevel = 5, subName = "Stable Master"},
         [68987] = {subName = "Prince of Stormwind"},
         [68990] = {maxLevel = 90, minLevel = 90},
+        [68991] = {maxLevel = 90, minLevel = 90},
         [68992] = {maxLevel = 90, minLevel = 90},
         [69001] = {maxLevel = 90, minLevel = 90},
         [69002] = {maxLevel = 90, minLevel = 90},

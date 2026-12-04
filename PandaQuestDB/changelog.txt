@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1159
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,240 NPCs, 18 objects
+- npc 32312 - Highlord Darion Mograine - updated
+  - coordinates: 2 spawn points added in Icecrown
+- npc 68991 - Brawl Enthusiast - updated
+  - NPC level added (90)
+
 0.2.1158
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,238 NPCs, 18 objects
 - npc 52544 - Doris Chiltonius - updated
@@ -65,9 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Innkeeper)
 - npc 73620 - Garrosh Hellscream - updated
   - NPC title added (Warchief)
-
-0.2.1148
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,222 NPCs, 18 objects
-- npc 70087 - Voidbinder Shadzor - updated
-  - NPC title added (Holographic Projection)
-  - NPC level added (35-90)
