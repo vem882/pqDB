@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1115
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,176 NPCs, 18 objects
+- npc 70822 - Earthborn Hatred - updated
+  - NPC title added (Servant of Y'Shaarj)
+- npc 71977 - Manifestation of Corruption - updated
+  - NPC level added (92)
+- npc 73280 - Tyrande Whisperwind - updated
+  - NPC title added (High Priestess of Elune)
+
 0.2.1114
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,173 NPCs, 18 objects
 - npc 40182 - Bwonsamdi - updated
@@ -68,11 +77,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Kun-Lai Summit
 - npc 72098 - Au - updated
   - NPC level added (25)
-
-0.2.1104
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,156 NPCs, 18 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 124 NPCs, 11 objects
-- npc 69481 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
-- npc 70970 - Papers - updated
-  - NPC level added (92)
