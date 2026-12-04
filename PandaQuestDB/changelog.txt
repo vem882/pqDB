@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1166
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,250 NPCs, 18 objects
+- npc 69452 - Pale Fog - updated
+  - NPC level added (92)
+- npc 70340 - Salty El - updated
+  - NPC level added (90)
+
 0.2.1165
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,248 NPCs, 18 objects
 - npc 50749 - Blightweb - updated
@@ -61,11 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,235 NPCs, 18 objects
 - npc 185334 - Isaac Pearson - updated
   - data rewritten, nothing a player sees changed
-
-0.2.1155
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,234 NPCs, 18 objects
-- npc 32367 - Kor'kron Elite - updated
-  - coordinates: 5 spawn points added in Orgrimmar
-- npc 70733 - Tyson Sanders - updated
-  - NPC title added (Purveyor of Ill-Tempered Fowl)
-  - NPC level added (93)
