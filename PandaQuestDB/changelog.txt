@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1127
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,199 NPCs, 18 objects
+- npc 69749 - Qi'nor - updated
+  - NPC title added (Mogu Slave Master)
+  - NPC level added (90)
+- npc 74095 - Kor'kron Shredder - updated
+  - NPC level added (92)
+
 0.2.1126
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,197 NPCs, 18 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 235 NPCs, 9 objects
@@ -76,12 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Explorer's League)
 - npc 72031 - Quest Boss - updated
   - NPC title added (TEST)
-
-0.2.1116
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,179 NPCs, 18 objects
-- npc 53676 - Thrall - updated
-  - coordinates: 1 spawn point added in Abyssal Depths
-- npc 68321 - Kar Warmaker - updated
-  - NPC title added (Champion of Arms)
-- npc 69001 - Shokia - updated
-  - NPC level added (90)
