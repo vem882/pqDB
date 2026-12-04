@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1133
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 238 NPCs, 9 objects
+
 0.2.1132
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,203 NPCs, 18 objects
 - npc 69281 - Zandalari Arcanital - updated
@@ -60,15 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Twilight Highlands
 - npc 70202 - Manchu - updated
   - NPC title added (Disciple of Iron Qon)
-
-0.2.1122
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,192 NPCs, 18 objects
-- npc 43609 - Jorgensen - updated
-  - coordinates: 5 spawn points added in Redridge Mountains
-- npc 53960 - Thrall - updated
-  - coordinates: 5 spawn points added in Molten Front
-- npc 68341 - Eye Sentry - updated
-  - NPC level added (92)
-- npc 68920 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
-  - NPC level added (93)
