@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1154
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,232 NPCs, 18 objects
+- npc 50792 - Chiaa - updated
+  - coordinates: 4 spawn points added in Burning Steppes
+
 0.2.1153
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,231 NPCs, 18 objects
 - npc 57755 - Fahrad - updated
@@ -71,8 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 240 NPCs, 9 objects
 - npc 73887 - Stone Guard Rasconi - updated
   - NPC title added (Darkspear Veteran)
-
-0.2.1143
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,214 NPCs, 18 objects
-- npc 73483 - Thrall - updated
-  - NPC title added (The Earthen Ring)
