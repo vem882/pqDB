@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1149
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,225 NPCs, 18 objects
+- npc 68697 - Overcharge Conduit - updated
+  - NPC level added (92)
+- npc 72488 - Innkeeper Gryshka - updated
+  - NPC title added (Innkeeper)
+- npc 73620 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+
 0.2.1148
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,222 NPCs, 18 objects
 - npc 70087 - Voidbinder Shadzor - updated
@@ -69,8 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Darnassus
   - coordinates: 40 spawn points added in The Exodar
   - coordinates: also changed in 1 more zone
-
-0.2.1138
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,209 NPCs, 18 objects
-- npc 68001 - Savinia Loresong - updated
-  - NPC title added (The Silver Covenant)
