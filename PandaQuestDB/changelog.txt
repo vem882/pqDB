@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1134
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,204 NPCs, 18 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 126 NPCs, 11 objects
+- database - WoW Forever: data from the PandaQuest portal: 600 quests
+- npc 69069 - Living Fluid - updated
+  - NPC level added (90)
+
 0.2.1133
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 238 NPCs, 9 objects
 
@@ -56,10 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 234 NPCs, 8 objects
 - npc 71245 - Kor'kron Dark Shaman - updated
   - NPC level added (90)
-
-0.2.1123
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,194 NPCs, 18 objects
-- npc 50469 - Stormcaller Mylra - updated
-  - coordinates: 2 spawn points added in Twilight Highlands
-- npc 70202 - Manchu - updated
-  - NPC title added (Disciple of Iron Qon)
