@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1124
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,195 NPCs, 18 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 234 NPCs, 8 objects
+- npc 71245 - Kor'kron Dark Shaman - updated
+  - NPC level added (90)
+
 0.2.1123
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,194 NPCs, 18 objects
 - npc 50469 - Stormcaller Mylra - updated
@@ -80,12 +86,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 8 spawn points added in Durotar
 - npc 68599 - Ferra Pearl - updated
   - NPC level added (85)
-
-0.2.1113
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,171 NPCs, 18 objects
-- npc 40195 - Mindless Troll - updated
-  - coordinates: 13 spawn points added in Durotar
-- npc 69045 - Garrosh - updated
-  - NPC title added (Son of Hellscream)
-- npc 73929 - Gnomeregan Operative - updated
-  - NPC level added (89)
