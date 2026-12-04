@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1148
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,222 NPCs, 18 objects
+- npc 70087 - Voidbinder Shadzor - updated
+  - NPC title added (Holographic Projection)
+  - NPC level added (35-90)
+
 0.2.1147
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,221 NPCs, 18 objects
 - npc 25082 - Engineer Torquespindle - updated
@@ -68,11 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,209 NPCs, 18 objects
 - npc 68001 - Savinia Loresong - updated
   - NPC title added (The Silver Covenant)
-
-0.2.1137
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,208 NPCs, 18 objects
-- npc 39926 - Twilight Inciter - updated
-  - coordinates: 40 spawn points added in Mount Hyjal
-- npc 68973 - Fennie Hornswaggle - updated
-  - NPC title added (Explorer's League)
-  - NPC level added (90)
