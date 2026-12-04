@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1147
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,221 NPCs, 18 objects
+- npc 25082 - Engineer Torquespindle - updated
+  - coordinates: 12 spawn points added in Northern Stranglethorn
+  - coordinates: 11 spawn points added in The Cape of Stranglethorn
+  - coordinates: 8 spawn points added in The Barrens
+- npc 40692 - Stormwind Soldier - updated
+  - coordinates: 1 spawn point added in Kelp'thar Forest
+
 0.2.1146
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,219 NPCs, 18 objects
 - npc 19685 - Khadgar's Servant - updated
@@ -67,8 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68973 - Fennie Hornswaggle - updated
   - NPC title added (Explorer's League)
   - NPC level added (90)
-
-0.2.1136
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,206 NPCs, 18 objects
-- npc 51017 - Gezan - updated
-  - coordinates: 4 spawn points added in Felwood
