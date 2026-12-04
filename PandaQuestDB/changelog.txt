@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1173
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,255 NPCs, 18 objects
+- npc 46028 - Lord Godfrey - updated
+  - coordinates: 2 spawn points added in Silverpine Forest
+
 0.2.1172
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 244 NPCs, 9 objects
 
@@ -59,6 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Townlong Steppes
 - npc 70732 - Explosive Chicken - updated
   - NPC level added (93)
-
-0.2.1162
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 128 NPCs, 11 objects
