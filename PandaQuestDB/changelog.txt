@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1146
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,219 NPCs, 18 objects
+- npc 19685 - Khadgar's Servant - updated
+  - coordinates: 40 spawn points added in Shattrath City
+
 0.2.1145
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,218 NPCs, 18 objects
 - npc 50340 - Cucu - updated
@@ -67,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,206 NPCs, 18 objects
 - npc 51017 - Gezan - updated
   - coordinates: 4 spawn points added in Felwood
-
-0.2.1135
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,205 NPCs, 18 objects
-- npc 69318 - Kylo Kelwin - updated
-  - NPC title added (Legacy Arena Armor)
