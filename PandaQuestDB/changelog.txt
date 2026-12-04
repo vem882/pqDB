@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1162
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 128 NPCs, 11 objects
+
 0.2.1161
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,242 NPCs, 18 objects
 - npc 72994 - Protector Yi - updated
@@ -60,9 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,229 NPCs, 18 objects
 - npc 73130 - Niuzao - updated
   - NPC title added (The Black Ox)
-
-0.2.1151
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,228 NPCs, 18 objects
-- npc 25107 - Watcher Umjin - updated
-  - coordinates: 40 spawn points added in Northern Stranglethorn
-  - coordinates: 37 spawn points added in Tirisfal Glades
