@@ -85084,6 +85084,7 @@ ns.Overrides.wowhead = {
         [76357] = {maxLevel = 83, minLevel = 81},
         [178420] = {rank = 0},
         [185333] = {rank = 0},
+        [185334] = {rank = 0},
         [185335] = {
             rank = 0,
             spawns = {

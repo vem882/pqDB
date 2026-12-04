@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1156
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,235 NPCs, 18 objects
+- npc 185334 - Isaac Pearson - updated
+  - data rewritten, nothing a player sees changed
+
 0.2.1155
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,234 NPCs, 18 objects
 - npc 32367 - Kor'kron Elite - updated
@@ -68,13 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,219 NPCs, 18 objects
 - npc 19685 - Khadgar's Servant - updated
   - coordinates: 40 spawn points added in Shattrath City
-
-0.2.1145
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,218 NPCs, 18 objects
-- npc 50340 - Cucu - updated
-  - coordinates: 18 spawn points added in Krasarang Wilds
-- npc 70428 - Hozen Beercatcher - updated
-  - NPC level added (90)
-- npc 71330 - Lieutenant Fizzboil - updated
-  - NPC title added (Demolitionist)
-  - NPC level added (92)
