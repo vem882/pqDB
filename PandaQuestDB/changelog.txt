@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1131
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 237 NPCs, 9 objects
+
 0.2.1130
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 236 NPCs, 9 objects
 
@@ -69,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,188 NPCs, 18 objects
 - npc 59956 - Kun-Lai Refugee - updated
   - coordinates: 29 spawn points added in Vale of Eternal Blossoms
-
-0.2.1120
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,187 NPCs, 18 objects
-- npc 69008 - A.C.E. Beamgunner - updated
-  - NPC level added (90)
