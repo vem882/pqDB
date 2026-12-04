@@ -82085,6 +82085,16 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1,
         },
+        [40195] = {
+            spawns = {
+                [14] = {
+                    {66.2, 81.8}, {66.4, 81.4}, {66.4, 83.2}, {66.6, 81.4}, {66.6, 82.2}, {67.4, 83.4},
+                    {68, 83.4}, {68.2, 81.6}, {68.2, 83.6}, {68.4, 80.4}, {68.4, 80.8}, {68.6, 80.4},
+                    {68.6, 80.8},
+                },
+            },
+            zoneID = 14,
+        },
         [40213] = {spawns = {[440] = {{51.4, 28}, {51.6, 28}}}, zoneID = 440},
         [40214] = {spawns = {[440] = {{51.4, 28}}}, zoneID = 440},
         [40215] = {spawns = {[440] = {{51.4, 28}}}, zoneID = 440},
@@ -84365,6 +84375,7 @@ ns.Overrides.wowhead = {
         [69012] = {maxLevel = 92, minLevel = 92},
         [69026] = {subName = "King of Stormwind"},
         [69029] = {maxLevel = 90, minLevel = 90},
+        [69045] = {subName = "Son of Hellscream"},
         [69050] = {maxLevel = 93, minLevel = 93},
         [69051] = {maxLevel = 93, minLevel = 93},
         [69052] = {maxLevel = 93, minLevel = 93},
@@ -84828,6 +84839,7 @@ ns.Overrides.wowhead = {
         [73913] = {maxLevel = 85, minLevel = 85, subName = "Pandaran Brews"},
         [73919] = {subName = "Removes a Racing Ram's fatigue."},
         [73927] = {subName = "King of Gnomes"},
+        [73929] = {maxLevel = 89, minLevel = 89},
         [73941] = {subName = "High Chieftain"},
         [73951] = {subName = "Expert of the Sri'thik"},
         [74019] = {subName = "Heroic Vendor"},
