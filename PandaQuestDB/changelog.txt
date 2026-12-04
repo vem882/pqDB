@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1164
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,246 NPCs, 18 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 241 NPCs, 9 objects
+- npc 43962 - Zaela - updated
+  - coordinates: 4 spawn points added in Twilight Highlands
+- npc 68842 - Tyrande Whisperwind - updated
+  - NPC title added (High Priestess of Elune)
+  - NPC level added (9,999)
+
 0.2.1163
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,244 NPCs, 18 objects
 - npc 50344 - Flatbeak the Loon - updated
@@ -58,10 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,232 NPCs, 18 objects
 - npc 50792 - Chiaa - updated
   - coordinates: 4 spawn points added in Burning Steppes
-
-0.2.1153
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,231 NPCs, 18 objects
-- npc 57755 - Fahrad - updated
-  - coordinates: 2 spawn points added in Hillsbrad Foothills
-- npc 71136 - Xuen - updated
-  - NPC level added (90)

@@ -82738,6 +82738,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5145,
         },
+        [43962] = {spawns = {[4922] = {{74.8, 53.2}, {75, 54.2}, {75.4, 55.4}, {75.4, 55.6}}}, zoneID = 4922},
         [43963] = {
             spawns = {[4922] = {{74.4, 53}, {74.8, 53.2}, {74.8, 53.8}, {75.2, 55.4}, {75.2, 55.6}}},
             zoneID = 4922,
@@ -84556,6 +84557,7 @@ ns.Overrides.wowhead = {
         [68821] = {maxLevel = 90, minLevel = 90},
         [68828] = {maxLevel = 90, minLevel = 90},
         [68837] = {maxLevel = 90, minLevel = 90},
+        [68842] = {maxLevel = 9999, minLevel = 9999, subName = "High Priestess of Elune"},
         [68857] = {maxLevel = 90, minLevel = 90},
         [68863] = {maxLevel = 90, minLevel = 90},
         [68871] = {maxLevel = 90, minLevel = 90},
