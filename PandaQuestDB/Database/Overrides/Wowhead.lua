@@ -83870,6 +83870,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 267,
         },
+        [57755] = {spawns = {[267] = {{71.4, 45.2}, {71.6, 45.6}}}, zoneID = 267},
         [57805] = {
             spawns = {
                 [4706] = {
@@ -84822,6 +84823,7 @@ ns.Overrides.wowhead = {
         [71108] = {subName = "The Black Prince"},
         [71111] = {subName = "Servant of Y'Shaarj"},
         [71131] = {subName = "Horde Logistics Officer"},
+        [71136] = {maxLevel = 90, minLevel = 90},
         [71139] = {subName = "The Black Prince"},
         [71140] = {maxLevel = 90, minLevel = 90},
         [71151] = {subName = "High Chieftain"},
