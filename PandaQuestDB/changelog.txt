@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1132
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,203 NPCs, 18 objects
+- npc 69281 - Zandalari Arcanital - updated
+  - NPC title added (Harbinger of the Loa)
+
 0.2.1131
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 237 NPCs, 9 objects
 
@@ -67,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68920 - Garrosh Hellscream - updated
   - NPC title added (Warchief)
   - NPC level added (93)
-
-0.2.1121
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,188 NPCs, 18 objects
-- npc 59956 - Kun-Lai Refugee - updated
-  - coordinates: 29 spawn points added in Vale of Eternal Blossoms
