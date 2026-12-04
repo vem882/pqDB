@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1143
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,214 NPCs, 18 objects
+- npc 73483 - Thrall - updated
+  - NPC title added (The Earthen Ring)
+
 0.2.1142
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,213 NPCs, 18 objects
 - npc 71751 - Deactivated Laser Turret - updated
@@ -61,8 +66,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1133
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 238 NPCs, 9 objects
-
-0.2.1132
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,203 NPCs, 18 objects
-- npc 69281 - Zandalari Arcanital - updated
-  - NPC title added (Harbinger of the Loa)
