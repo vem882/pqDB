@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1129
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,202 NPCs, 18 objects
+- npc 50809 - Heress - updated
+  - coordinates: 5 spawn points added in Western Plaguelands
+- npc 68992 - Brawl Enthusiast - updated
+  - NPC level added (90)
+
 0.2.1128
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,200 NPCs, 18 objects
 - npc 70309 - Kirin Tor Guardian - updated
@@ -72,13 +79,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Wands)
 - npc 70436 - Blacktalon Quartermaster - updated
   - NPC title added (Supplier to the Black Prince)
-
-0.2.1118
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,184 NPCs, 18 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 231 NPCs, 8 objects
-- npc 68418 - Kor'kron Guard - updated
-  - NPC level added (90)
-- npc 68807 - Volda Gan'dra - updated
-  - NPC level added (90)
-- npc 70293 - Veteran Marksman - updated
-  - NPC level added (90)
