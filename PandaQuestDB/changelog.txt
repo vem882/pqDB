@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1155
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,234 NPCs, 18 objects
+- npc 32367 - Kor'kron Elite - updated
+  - coordinates: 5 spawn points added in Orgrimmar
+- npc 70733 - Tyson Sanders - updated
+  - NPC title added (Purveyor of Ill-Tempered Fowl)
+  - NPC level added (93)
+
 0.2.1154
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,232 NPCs, 18 objects
 - npc 50792 - Chiaa - updated
@@ -70,9 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 71330 - Lieutenant Fizzboil - updated
   - NPC title added (Demolitionist)
   - NPC level added (92)
-
-0.2.1144
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,215 NPCs, 18 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 240 NPCs, 9 objects
-- npc 73887 - Stone Guard Rasconi - updated
-  - NPC title added (Darkspear Veteran)
