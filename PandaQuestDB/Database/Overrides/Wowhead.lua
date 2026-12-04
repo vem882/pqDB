@@ -81110,6 +81110,10 @@ ns.Overrides.wowhead = {
         [32356] = {spawns = {[3523] = {{33, 64.2}}}, zoneID = 3523},
         [32359] = {spawns = {[440] = {{51.2, 28}, {51.4, 27}}}, zoneID = 440},
         [32363] = {spawns = {[1637] = {{32, 37.8}, {32.4, 37.4}, {32.6, 37.4}, {32.6, 37.6}}}, zoneID = 1637},
+        [32367] = {
+            spawns = {[1637] = {{32.4, 38}, {32.8, 37.4}, {33.4, 37.6}, {33.8, 37.6}, {34.2, 37.4}}},
+            zoneID = 1637,
+        },
         [32376] = {spawns = {[85] = {{50, 68.4}, {50, 68.6}}}, zoneID = 85},
         [32379] = {spawns = {[1519] = {{75, 67}}}, zoneID = 1519},
         [32380] = {spawns = {[1519] = {{74.8, 67}}}, zoneID = 1519},
@@ -84790,6 +84794,7 @@ ns.Overrides.wowhead = {
         [70727] = {maxLevel = 92, minLevel = 92},
         [70728] = {maxLevel = 92, minLevel = 92},
         [70729] = {maxLevel = 92, minLevel = 92},
+        [70733] = {maxLevel = 93, minLevel = 93, subName = "Purveyor of Ill-Tempered Fowl"},
         [70736] = {maxLevel = 93, minLevel = 93},
         [70740] = {maxLevel = 93, minLevel = 93, subName = "Last Year's Model"},
         [70741] = {subName = "Grizzle's Bodyguard"},
