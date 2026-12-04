@@ -82449,6 +82449,10 @@ ns.Overrides.wowhead = {
         },
         [43595] = {spawns = {[5287] = {{45.8, 89.4}, {56.4, 68.8}, {56.8, 68.8}, {61.2, 62}}}, zoneID = 5287},
         [43608] = {spawns = {[44] = {{77.4, 65.6}, {77.6, 65.6}, {77.8, 65.4}}}, zoneID = 44},
+        [43609] = {
+            spawns = {[44] = {{60.6, 36.2}, {77.2, 66}, {77.4, 65.4}, {77.6, 65.2}, {77.6, 65.6}}},
+            zoneID = 44,
+        },
         [43728] = {spawns = {[44] = {{77.2, 65.8}, {77.4, 65.4}}}, zoneID = 44},
         [43744] = {
             spawns = {
@@ -83659,6 +83663,10 @@ ns.Overrides.wowhead = {
             spawns = {[5733] = {{51.2, 25.8}, {51.4, 25.4}, {51.6, 25.4}, {51.6, 25.8}}},
             zoneID = 5733,
         },
+        [53960] = {
+            spawns = {[5733] = {{51.2, 26.8}, {51.4, 25.2}, {51.4, 26}, {51.6, 25.4}, {51.6, 25.8}}},
+            zoneID = 5733,
+        },
         [54032] = {spawns = {[1519] = {{53, 44.2}, {53.4, 43.2}, {53.6, 43.2}}}, zoneID = 1519},
         [54072] = {
             spawns = {[85] = {{65.8, 74.4}, {65.8, 74.8}}, [1519] = {{55.2, 43.4}, {55.4, 43.6}}},
@@ -84281,6 +84289,7 @@ ns.Overrides.wowhead = {
         [68322] = {subName = "Champion of the Light"},
         [68326] = {maxLevel = 90, minLevel = 90},
         [68337] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
+        [68341] = {maxLevel = 92, minLevel = 92},
         [68342] = {maxLevel = 90, minLevel = 90},
         [68345] = {maxLevel = 90, minLevel = 90},
         [68347] = {maxLevel = 90, minLevel = 90},
@@ -84377,6 +84386,7 @@ ns.Overrides.wowhead = {
         [68881] = {subName = "Prince of Stormwind"},
         [68885] = {maxLevel = 1, minLevel = 1},
         [68908] = {subName = "SI:7"},
+        [68920] = {maxLevel = 93, minLevel = 93, subName = "Warchief"},
         [68922] = {subName = "Leader of the Kirin Tor"},
         [68923] = {subName = "Prince of Stormwind"},
         [68936] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},

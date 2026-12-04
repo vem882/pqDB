@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1122
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,192 NPCs, 18 objects
+- npc 43609 - Jorgensen - updated
+  - coordinates: 5 spawn points added in Redridge Mountains
+- npc 53960 - Thrall - updated
+  - coordinates: 5 spawn points added in Molten Front
+- npc 68341 - Eye Sentry - updated
+  - NPC level added (92)
+- npc 68920 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+  - NPC level added (93)
+
 0.2.1121
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,188 NPCs, 18 objects
 - npc 59956 - Kun-Lai Refugee - updated
@@ -75,8 +87,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,168 NPCs, 18 objects
 - npc 70947 - Craftsman Haneke - updated
   - NPC level added (87)
-
-0.2.1111
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,167 NPCs, 18 objects
-- npc 69621 - Taoshi - updated
-  - NPC level added (90)
