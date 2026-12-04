@@ -84387,6 +84387,7 @@ ns.Overrides.wowhead = {
         [69002] = {maxLevel = 90, minLevel = 90},
         [69004] = {maxLevel = 90, minLevel = 90},
         [69007] = {maxLevel = 90, minLevel = 90},
+        [69008] = {maxLevel = 90, minLevel = 90},
         [69009] = {maxLevel = 90, minLevel = 90},
         [69012] = {maxLevel = 92, minLevel = 92},
         [69026] = {subName = "King of Stormwind"},

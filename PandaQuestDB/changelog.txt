@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1120
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,187 NPCs, 18 objects
+- npc 69008 - A.C.E. Beamgunner - updated
+  - NPC level added (90)
+
 0.2.1119
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,186 NPCs, 18 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 232 NPCs, 8 objects
@@ -73,10 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1110
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 125 NPCs, 11 objects
-
-0.2.1109
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,166 NPCs, 18 objects
-- npc 50875 - Nychus - updated
-  - coordinates: 4 spawn points added in Dustwallow Marsh
-- npc 70441 - Lost Soul - updated
-  - NPC level added (91)
