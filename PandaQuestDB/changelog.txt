@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1169
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,253 NPCs, 18 objects
+- npc 70314 - Whitefeather - updated
+  - NPC title added (Hawkmaster Nurong's Pet)
+  - NPC level added (90)
+
 0.2.1168
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,252 NPCs, 18 objects
 - npc 73616 - Historian Ju'pa - updated
@@ -61,8 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Icecrown
 - npc 68991 - Brawl Enthusiast - updated
   - NPC level added (90)
-
-0.2.1158
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,238 NPCs, 18 objects
-- npc 52544 - Doris Chiltonius - updated
-  - coordinates: 1 spawn point added in Orgrimmar
