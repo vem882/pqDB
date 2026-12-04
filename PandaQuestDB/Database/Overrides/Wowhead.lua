@@ -84956,6 +84956,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5842,
         },
+        [73483] = {subName = "The Earthen Ring"},
         [73499] = {subName = "The Timewalkers"},
         [73502] = {subName = "The Timewalkers"},
         [73526] = {maxLevel = 92, minLevel = 92},
