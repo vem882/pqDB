@@ -83549,6 +83549,7 @@ ns.Overrides.wowhead = {
             spawns = {[6134] = {{50.8, 89.8}, {51.4, 89.4}, {51.6, 89.6}, {52.2, 88.8}, {52.6, 88.8}}},
             zoneID = 6134,
         },
+        [50833] = {spawns = {[361] = {{39.4, 31.8}, {39.6, 31.8}, {39.8, 31.4}, {40.6, 31.8}}}, zoneID = 361},
         [50836] = {
             spawns = {[6138] = {{54.8, 66}, {55, 64.6}, {55.2, 63.4}, {55.2, 63.8}, {55.6, 63.2}}},
             zoneID = 6138,
@@ -84852,6 +84853,7 @@ ns.Overrides.wowhead = {
         [70022] = {subName = "The Bone Collector"},
         [70030] = {subName = "Jurassic Expedition"},
         [70034] = {subName = "Jurassic Expedition"},
+        [70039] = {maxLevel = 91, minLevel = 91},
         [70045] = {maxLevel = 90, minLevel = 90},
         [70047] = {maxLevel = 92, minLevel = 92},
         [70048] = {maxLevel = 91, minLevel = 91},
@@ -85209,6 +85211,7 @@ ns.Overrides.wowhead = {
         },
         [73483] = {subName = "The Earthen Ring"},
         [73499] = {subName = "The Timewalkers"},
+        [73500] = {subName = "The Timewalkers"},
         [73502] = {subName = "The Timewalkers"},
         [73522] = {maxLevel = 92, minLevel = 92},
         [73526] = {maxLevel = 92, minLevel = 92},
