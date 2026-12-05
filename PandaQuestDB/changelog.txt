@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1213
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,321 NPCs, 19 objects
+- npc 19616 - Terokkar Wolf Spirit - updated
+  - coordinates: 1 spawn point added in Terokkar Forest
+- npc 50748 - Nyaj - updated
+  - coordinates: 4 spawn points added in Thousand Needles
+- npc 50787 - Torith-ethis - updated
+  - coordinates: 9 spawn points added in Krasarang Wilds
+
 0.2.1212
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,318 NPCs, 19 objects
 - npc 49637 - Portal to Andorhal - updated
@@ -79,8 +88,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1203
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 261 NPCs, 9 objects
-
-0.2.1202
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,295 NPCs, 19 objects
-- npc 45141 - Harrison's Mule - updated
-  - coordinates: 1 spawn point added in Uldum
