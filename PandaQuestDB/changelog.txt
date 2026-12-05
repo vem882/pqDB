@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1199
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,290 NPCs, 19 objects
+- npc 69979 - Ecton Brasstumbler - updated
+  - NPC title added (Honor Quartermaster)
+  - NPC level added (70)
+- npc 70531 - Bound Water Elemental - updated
+  - NPC title added (Lady Jaina Proudmoore's Guardian)
+  - NPC level added (90)
+
 0.2.1198
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,288 NPCs, 19 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 260 NPCs, 9 objects
@@ -55,6 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,279 NPCs, 19 objects
 - npc 70250 - Frozen Head - updated
   - NPC title added (Head of Megaera)
-
-0.2.1188
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 251 NPCs, 9 objects
