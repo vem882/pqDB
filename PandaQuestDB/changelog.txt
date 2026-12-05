@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1239
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 269 NPCs, 9 objects
+
 0.2.1238
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,381 NPCs, 19 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 268 NPCs, 9 objects
@@ -64,12 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Borean Tundra
 - npc 27798 - Reincarnated Skytalon - updated
   - coordinates: 29 spawn points added in Dragonblight
-
-0.2.1228
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,367 NPCs, 19 objects
-- npc 25095 - Crewman Springwidget - updated
-  - coordinates: 6 spawn points added in The Barrens
-  - coordinates: 5 spawn points added in The Cape of Stranglethorn
-  - coordinates: 4 spawn points added in Northern Stranglethorn
-- npc 28768 - Dark Rider of Acherus - updated
-  - coordinates: 40 spawn points added in Plaguelands: The Scarlet Enclave
