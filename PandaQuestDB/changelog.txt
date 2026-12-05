@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1232
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,375 NPCs, 19 objects
+- npc 26125 - Risen Ghoul - updated
+  - coordinates: 4 spawn points added in Redridge Mountains
+- npc 28987 - Watcher Blomberg - updated
+  - coordinates: 2 spawn points added in Duskwood
+
 0.2.1231
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,373 NPCs, 19 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 266 NPCs, 9 objects
@@ -111,8 +118,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,342 NPCs, 19 objects
 - npc 72419 - Horde Demolisher - updated
   - NPC level added (90)
-
-0.2.1221
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,341 NPCs, 19 objects
-- npc 36513 - Trade Prince Gallywix - updated
-  - coordinates: 1 spawn point added in The Lost Isles
