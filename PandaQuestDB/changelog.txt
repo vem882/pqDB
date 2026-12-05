@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1227
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,365 NPCs, 19 objects
+- npc 21005 - Azurebeak - updated
+  - coordinates: 8 spawn points added in Netherstorm
+- npc 24923 - Shattered Sun Channeler - updated
+  - coordinates: 1 spawn point added in Shattrath City
+- npc 26250 - Scourged Burrower - updated
+  - coordinates: 8 spawn points added in Borean Tundra
+- npc 57806 - Blackhowl Packmaster - updated
+  - coordinates: 19 spawn points added in Ruins of Gilneas
+
 0.2.1226
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,361 NPCs, 19 objects
 - npc 14523 - Ulathek - updated
@@ -107,8 +118,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 19 spawn points added in Dun Morogh
 - npc 43447 - Jorgensen - updated
   - coordinates: 1 spawn point added in Redridge Mountains
-
-0.2.1216
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,329 NPCs, 19 objects
-- npc 32603 - Hootie - updated
-  - coordinates: 16 spawn points added in Dalaran -
