@@ -84986,6 +84986,7 @@ ns.Overrides.wowhead = {
         [71954] = {subName = "The Black Ox"},
         [71955] = {subName = "The Jade Serpent"},
         [71960] = {maxLevel = 90, minLevel = 90},
+        [71968] = {subName = "Blades of Eternity"},
         [71977] = {maxLevel = 92, minLevel = 92},
         [71995] = {maxLevel = 90, minLevel = 90},
         [72001] = {maxLevel = 92, minLevel = 92},
