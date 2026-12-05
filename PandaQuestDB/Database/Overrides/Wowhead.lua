@@ -85044,6 +85044,7 @@ ns.Overrides.wowhead = {
         [71929] = {subName = "SI:7"},
         [71931] = {subName = "Lord of the Shado-Pan"},
         [71932] = {subName = "Waterspeaker"},
+        [71934] = {subName = "Jurassic Expedition"},
         [71939] = {subName = "Flightmaster"},
         [71940] = {subName = "Flightmaster"},
         [71946] = {maxLevel = 91, minLevel = 91},
