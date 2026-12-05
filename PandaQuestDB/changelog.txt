@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1198
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,288 NPCs, 19 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 260 NPCs, 9 objects
+- npc 50341 - Nighthawk - updated
+  - coordinates: 9 spawn points added in Kun-Lai Summit
+- npc 50876 - Avis - updated
+  - coordinates: 6 spawn points added in Searing Gorge
+- npc 68975 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+
 0.2.1197
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 259 NPCs, 9 objects
 
@@ -48,15 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1188
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 251 NPCs, 9 objects
-
-0.2.1187
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,278 NPCs, 19 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 250 NPCs, 9 objects
-- npc 54470 - Figment of Longing - updated
-  - coordinates: 40 spawn points added in Abyssal Depths
-- npc 58044 - Ravenholdt Attacker - updated
-  - coordinates: 1 spawn point added in Hillsbrad Foothills
-- npc 69971 - Xazi Smolderpipe - updated
-  - NPC title added (Conquest Quartermaster)
-- npc 70264 - Jimmy Truong - updated
-  - NPC level added (85)
