@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1197
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 259 NPCs, 9 objects
+
 0.2.1196
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 258 NPCs, 9 objects
 
@@ -56,11 +59,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 69971 - Xazi Smolderpipe - updated
   - NPC title added (Conquest Quartermaster)
 - npc 70264 - Jimmy Truong - updated
-  - NPC level added (85)
-
-0.2.1186
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,274 NPCs, 19 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 249 NPCs, 9 objects
-- npc 73052 - Mung-Mung - updated
-  - NPC title added (Farmhand)
   - NPC level added (85)
