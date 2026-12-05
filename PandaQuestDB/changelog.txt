@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1205
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 264 NPCs, 9 objects
+
 0.2.1204
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 263 NPCs, 9 objects
 
@@ -56,9 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1195
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 258 NPCs, 9 objects
-
-0.2.1194
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,285 NPCs, 19 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 257 NPCs, 9 objects
-- npc 72177 - Gest - updated
-  - NPC title added (Rogue Trainer)

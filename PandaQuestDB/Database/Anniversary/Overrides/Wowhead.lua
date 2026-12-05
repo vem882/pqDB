@@ -40429,6 +40429,7 @@ ns.Overrides.wowhead = {
         },
         [2776] = {spawns = {[45] = {{35, 80.6}, {35.4, 80}, {35.6, 79.6}, {35.8, 79.4}}}, zoneID = 45},
         [2797] = {subName = "Baby Murloc Redemption Merchant"},
+        [2801] = {subName = "Baby Murloc Redemption Merchant"},
         [2887] = {
             spawns = {
                 [45] = {{62.4, 33.4}, {62.4, 34}, {62.4, 34.6}, {62.6, 33.4}, {62.6, 33.8}, {62.6, 34.6}},
