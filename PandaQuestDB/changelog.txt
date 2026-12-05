@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1219
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,338 NPCs, 19 objects
+- npc 34101 - Ashenvale Skirmisher - updated
+  - coordinates: 1 spawn point added in Ashenvale
+- npc 37058 - Baine Bloodhoof - updated
+  - coordinates: 2 spawn points added in Mulgore
+- npc 37994 - Water Elemental - updated
+  - coordinates: 1 spawn point added in Grizzly Hills
+- npc 43449 - John J. Keeshan - updated
+  - coordinates: 1 spawn point added in Redridge Mountains
+
 0.2.1218
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,334 NPCs, 19 objects
 - npc 36481 - Sentinel Stillbough - updated
@@ -98,12 +109,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 18 spawn points added in Krasarang Wilds
 - npc 51871 - Kor'kron Elite - updated
   - coordinates: 1 spawn point added in Dragonblight
-
-0.2.1208
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,302 NPCs, 19 objects
-- npc 48507 - Captain Balinda Stonehearth - updated
-  - coordinates: 2 spawn points added in Hillsbrad Foothills
-- npc 50856 - Snark - updated
-  - coordinates: 4 spawn points added in Eastern Plaguelands
-- npc 52792 - Thrall - updated
-  - coordinates: 1 spawn point added in Mount Hyjal
