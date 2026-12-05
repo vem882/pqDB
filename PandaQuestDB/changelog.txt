@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1241
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 271 NPCs, 9 objects
+
 0.2.1240
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 270 NPCs, 9 objects
 
@@ -56,6 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Shimmering Expanse
 - npc 52183 - Human Orphan - updated
   - coordinates: 20 spawn points added in Westfall
-
-0.2.1230
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 265 NPCs, 9 objects
