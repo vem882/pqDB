@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1235
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,377 NPCs, 19 objects
+- npc 72174 - Rekkul - updated
+  - NPC title added (Poison Supplies)
+
 0.2.1234
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,376 NPCs, 19 objects
 - npc 68256 - Yikkan Izu - updated
@@ -87,24 +92,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in Blasted Lands
 - npc 68552 - Professor Kilt - updated
   - NPC level added (90)
-
-0.2.1224
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,353 NPCs, 19 objects
-- npc 10939 - Marduk the Black - updated
-  - coordinates: 4 spawn points added in Eastern Plaguelands
-- npc 11808 - Grum Redbeard - updated
-  - coordinates: 1 spawn point added in Winterspring
-- npc 14460 - Blazing Invader - updated
-  - coordinates: 40 spawn points added in Un'Goro Crater
-- npc 14486 - Scourge Footsoldier - updated
-  - coordinates: 4 spawn points added in Eastern Plaguelands
-- npc 15102 - Silverwing Emissary - updated
-  - coordinates: 40 spawn points added in Stormwind City
-  - coordinates: 40 spawn points added in Ironforge
-  - coordinates: 40 spawn points added in Darnassus
-  - coordinates: 40 spawn points added in Shattrath City
-  - coordinates: also changed in 2 more zones
-- npc 19285 - Invading Infernal - updated
-  - coordinates: 18 spawn points added in Blasted Lands
-- npc 19385 - Lord Marshal Raynor - updated
-  - coordinates: 5 spawn points added in Blasted Lands
