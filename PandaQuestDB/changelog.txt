@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1211
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,312 NPCs, 19 objects
+- npc 49446 - Ysera - updated
+  - coordinates: 1 spawn point added in Mount Hyjal
+- npc 50814 - Corpsefeeder - updated
+  - coordinates: 5 spawn points added in Silverpine Forest
+- npc 50884 - Dustflight the Cowardly - updated
+  - coordinates: 1 spawn point added in Stonetalon Mountains
+- npc 54114 - Unleashed Void - updated
+  - coordinates: 2 spawn points added in Stormwind City
+  - coordinates: 1 spawn point added in Tirisfal Glades
+
 0.2.1210
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,308 NPCs, 19 objects
 - npc 50726 - Kalixx - updated
@@ -65,11 +77,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68765 - Zippi Gallox - updated
   - NPC title added (Rabble Rouser)
   - NPC level added (90)
-
-0.2.1200
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,292 NPCs, 19 objects
-- npc 31639 - Stormwind Elite - updated
-  - coordinates: 21 spawn points added in Undercity
-- npc 69744 - Vereesa Windrunner - updated
-  - NPC title added (Ranger General of the Silver...)
-  - NPC level added (9,999)
