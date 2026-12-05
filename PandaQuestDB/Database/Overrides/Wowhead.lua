@@ -85095,6 +85095,7 @@ ns.Overrides.wowhead = {
         [73015] = {maxLevel = 90, minLevel = 90},
         [73017] = {maxLevel = 85, minLevel = 85},
         [73023] = {maxLevel = 86, minLevel = 86, subName = "Lyalia's Pet"},
+        [73052] = {maxLevel = 85, minLevel = 85, subName = "Farmhand"},
         [73061] = {subName = "Prince of Stormwind"},
         [73082] = {subName = "Celestial Tournament Host"},
         [73091] = {subName = "Blackfuse Company"},

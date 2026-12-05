@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1186
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,274 NPCs, 19 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 249 NPCs, 9 objects
+- npc 73052 - Mung-Mung - updated
+  - NPC title added (Farmhand)
+  - NPC level added (85)
+
 0.2.1185
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,273 NPCs, 19 objects
 - npc 69478 - Lor'themar Theron - updated
@@ -69,9 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,258 NPCs, 18 objects
 - npc 51776 - Ramkahen Guardian - updated
   - coordinates: 2 spawn points added in Uldum
-
-0.2.1175
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,257 NPCs, 18 objects
-- npc 50331 - Go-Kan - updated
-  - coordinates: 10 spawn points added in Krasarang Wilds
-  - coordinates: 2 spawn points added in Valley of the Four Winds
