@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1228
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,367 NPCs, 19 objects
+- npc 25095 - Crewman Springwidget - updated
+  - coordinates: 6 spawn points added in The Barrens
+  - coordinates: 5 spawn points added in The Cape of Stranglethorn
+  - coordinates: 4 spawn points added in Northern Stranglethorn
+- npc 28768 - Dark Rider of Acherus - updated
+  - coordinates: 40 spawn points added in Plaguelands: The Scarlet Enclave
+
 0.2.1227
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,365 NPCs, 19 objects
 - npc 21005 - Azurebeak - updated
@@ -109,12 +118,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 13 spawn points added in Darnassus
 - npc 41755 - Hellscream's Vanguard - updated
   - coordinates: 3 spawn points added in Kelp'thar Forest
-
-0.2.1217
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,332 NPCs, 19 objects
-- npc 32360 - Ecton Brasstumbler - updated
-  - coordinates: 3 spawn points added in Tanaris
-- npc 39860 - Gnomeregan Mechano-Tank - updated
-  - coordinates: 19 spawn points added in Dun Morogh
-- npc 43447 - Jorgensen - updated
-  - coordinates: 1 spawn point added in Redridge Mountains
