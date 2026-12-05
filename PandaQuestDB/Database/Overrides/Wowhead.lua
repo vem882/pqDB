@@ -84963,6 +84963,7 @@ ns.Overrides.wowhead = {
         [68246] = {maxLevel = 85, minLevel = 85},
         [68250] = {subName = "The Murderaffe"},
         [68253] = {maxLevel = 92, minLevel = 92},
+        [68256] = {maxLevel = 93, minLevel = 93},
         [68259] = {maxLevel = 90, minLevel = 90},
         [68274] = {subName = "Reliquary"},
         [68275] = {maxLevel = 90, minLevel = 90, subName = "Explorer's League"},

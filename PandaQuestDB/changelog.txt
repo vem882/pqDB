@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1234
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,376 NPCs, 19 objects
+- npc 68256 - Yikkan Izu - updated
+  - NPC level added (93)
+
 0.2.1233
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 267 NPCs, 9 objects
 
@@ -103,16 +108,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 18 spawn points added in Blasted Lands
 - npc 19385 - Lord Marshal Raynor - updated
   - coordinates: 5 spawn points added in Blasted Lands
-
-0.2.1223
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,346 NPCs, 19 objects
-- npc 11704 - Kriss Goldenlight - updated
-  - coordinates: 2 spawn points added in Eastern Plaguelands
-  - coordinates: 1 spawn point added in Vale of Eternal Blossoms
-- npc 11813 - Kerr Ironsight - updated
-  - coordinates: 1 spawn point added in The Hinterlands
-- npc 11816 - Una Ji'ro - updated
-  - coordinates: 1 spawn point added in Darkshore
-- npc 68308 - Reliquary Commander - updated
-  - NPC title added (Reliquary)
-  - NPC level added (90)
