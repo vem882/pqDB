@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1181
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,262 NPCs, 18 objects
+- npc 41740 - Scout Utvoch - updated
+  - coordinates: 12 spawn points added in Ashenvale
+  - coordinates: 5 spawn points added in Stonetalon Mountains
+- npc 73433 - Warden Chadrik - updated
+  - NPC level added (90)
+
 0.2.1180
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,260 NPCs, 18 objects
 - npc 71968 - Eternal Scout Boss - updated
@@ -47,6 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 243 NPCs, 9 objects
 - npc 71843 - Timewalker PvP Guard - updated
   - NPC title added (The Timewalkers)
-
-0.2.1170
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 242 NPCs, 9 objects
