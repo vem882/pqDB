@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1221
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,341 NPCs, 19 objects
+- npc 36513 - Trade Prince Gallywix - updated
+  - coordinates: 1 spawn point added in The Lost Isles
+
 0.2.1220
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,340 NPCs, 19 objects
 - npc 32346 - Lady Jaina Proudmoore - updated
@@ -99,8 +104,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 54114 - Unleashed Void - updated
   - coordinates: 2 spawn points added in Stormwind City
   - coordinates: 1 spawn point added in Tirisfal Glades
-
-0.2.1210
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,308 NPCs, 19 objects
-- npc 50726 - Kalixx - updated
-  - coordinates: 4 spawn points added in Badlands
