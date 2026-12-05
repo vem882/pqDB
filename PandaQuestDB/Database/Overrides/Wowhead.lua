@@ -84835,6 +84835,7 @@ ns.Overrides.wowhead = {
         [70238] = {maxLevel = 92, minLevel = 92},
         [70248] = {subName = "Head of Megaera"},
         [70249] = {maxLevel = 92, minLevel = 92},
+        [70250] = {subName = "Head of Megaera"},
         [70252] = {subName = "Head of Megaera"},
         [70264] = {maxLevel = 85, minLevel = 85},
         [70270] = {subName = "Master Demonologist"},
