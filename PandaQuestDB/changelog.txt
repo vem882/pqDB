@@ -2,6 +2,27 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1224
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,353 NPCs, 19 objects
+- npc 10939 - Marduk the Black - updated
+  - coordinates: 4 spawn points added in Eastern Plaguelands
+- npc 11808 - Grum Redbeard - updated
+  - coordinates: 1 spawn point added in Winterspring
+- npc 14460 - Blazing Invader - updated
+  - coordinates: 40 spawn points added in Un'Goro Crater
+- npc 14486 - Scourge Footsoldier - updated
+  - coordinates: 4 spawn points added in Eastern Plaguelands
+- npc 15102 - Silverwing Emissary - updated
+  - coordinates: 40 spawn points added in Stormwind City
+  - coordinates: 40 spawn points added in Ironforge
+  - coordinates: 40 spawn points added in Darnassus
+  - coordinates: 40 spawn points added in Shattrath City
+  - coordinates: also changed in 2 more zones
+- npc 19285 - Invading Infernal - updated
+  - coordinates: 18 spawn points added in Blasted Lands
+- npc 19385 - Lord Marshal Raynor - updated
+  - coordinates: 5 spawn points added in Blasted Lands
+
 0.2.1223
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,346 NPCs, 19 objects
 - npc 11704 - Kriss Goldenlight - updated
@@ -86,12 +107,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 53392 - Kalecgos - updated
   - coordinates: 5 spawn points added in Stormwind City
   - coordinates: 2 spawn points added in Orgrimmar
-
-0.2.1213
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,321 NPCs, 19 objects
-- npc 19616 - Terokkar Wolf Spirit - updated
-  - coordinates: 1 spawn point added in Terokkar Forest
-- npc 50748 - Nyaj - updated
-  - coordinates: 4 spawn points added in Thousand Needles
-- npc 50787 - Torith-ethis - updated
-  - coordinates: 9 spawn points added in Krasarang Wilds
