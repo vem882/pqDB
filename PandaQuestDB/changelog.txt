@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1233
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 267 NPCs, 9 objects
+
 0.2.1232
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,375 NPCs, 19 objects
 - npc 26125 - Risen Ghoul - updated
@@ -112,9 +115,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Darkshore
 - npc 68308 - Reliquary Commander - updated
   - NPC title added (Reliquary)
-  - NPC level added (90)
-
-0.2.1222
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,342 NPCs, 19 objects
-- npc 72419 - Horde Demolisher - updated
   - NPC level added (90)
