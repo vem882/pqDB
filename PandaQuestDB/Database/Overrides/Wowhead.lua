@@ -80770,6 +80770,17 @@ ns.Overrides.wowhead = {
             zoneID = 1497,
         },
         [31638] = {spawns = {[85] = {{50.6, 69.8}, {51.6, 70.2}}}, zoneID = 85},
+        [31639] = {
+            spawns = {
+                [1497] = {
+                    {47.4, 84.2}, {47.4, 86.4}, {51, 89.2}, {53.2, 89.6}, {53.4, 91}, {54.2, 91.6},
+                    {54.4, 89.4}, {54.4, 90}, {54.4, 90.8}, {54.4, 93}, {54.6, 89.2}, {54.6, 90},
+                    {54.6, 90.8}, {54.8, 88.2}, {55.2, 92.4}, {55.6, 90.2}, {55.6, 91.6}, {55.8, 88},
+                    {56.8, 90.6}, {56.8, 91.6}, {61.4, 95},
+                },
+            },
+            zoneID = 1497,
+        },
         [31649] = {spawns = {[85] = {{61.8, 62.4}, {61.8, 62.6}}}, zoneID = 85},
         [31650] = {
             spawns = {
@@ -84800,6 +84811,7 @@ ns.Overrides.wowhead = {
         [69717] = {maxLevel = 90, minLevel = 90, subName = "Lord of the Shado-Pan"},
         [69740] = {maxLevel = 92, minLevel = 92},
         [69743] = {maxLevel = 93, minLevel = 93},
+        [69744] = {maxLevel = 9999, minLevel = 9999, subName = "Ranger General of the Silver Covenant"},
         [69745] = {maxLevel = 90, minLevel = 90},
         [69746] = {maxLevel = 92, minLevel = 92},
         [69749] = {maxLevel = 90, minLevel = 90, subName = "Mogu Slave Master"},
