@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1236
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,379 NPCs, 19 objects
+- npc 10663 - Manaclaw - updated
+  - coordinates: 4 spawn points added in Winterspring
+- npc 10664 - Scryer - updated
+  - coordinates: 7 spawn points added in Winterspring
+
 0.2.1235
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,377 NPCs, 19 objects
 - npc 72174 - Rekkul - updated
@@ -83,12 +90,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Shadowmoon Valley
 - npc 27683 - Remnant of Dahlia Suntouch - updated
   - coordinates: 2 spawn points added in Dragonblight
-
-0.2.1225
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,356 NPCs, 19 objects
-- npc 11702 - Arin'sor - updated
-  - coordinates: 2 spawn points added in Un'Goro Crater
-- npc 19567 - Watcher Theronus - updated
-  - coordinates: 3 spawn points added in Blasted Lands
-- npc 68552 - Professor Kilt - updated
-  - NPC level added (90)
