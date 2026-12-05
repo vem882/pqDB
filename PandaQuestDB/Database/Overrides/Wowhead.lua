@@ -82428,6 +82428,16 @@ ns.Overrides.wowhead = {
             },
             zoneID = 45,
         },
+        [42263] = {
+            spawns = {
+                [5145] = {
+                    {64.2, 50.6}, {64.4, 49}, {64.4, 49.8}, {64.6, 49.2}, {64.8, 46}, {64.8, 47},
+                    {64.8, 47.6}, {65, 45}, {65.8, 43.2}, {65.8, 43.6}, {66.4, 42.4}, {66.6, 41.6},
+                    {66.8, 41.2}, {67.4, 40}, {67.6, 39.6}, {68.2, 38.8}, {68.4, 38.2}, {68.6, 38.2},
+                },
+            },
+            zoneID = 5145,
+        },
         [42269] = {
             spawns = {
                 [5145] = {
@@ -84827,11 +84837,13 @@ ns.Overrides.wowhead = {
         [70354] = {maxLevel = 90, minLevel = 90},
         [70360] = {subName = "Ranger General of the Silver Covenant"},
         [70362] = {subName = "Regent Lord of Quel'Thalas"},
+        [70367] = {maxLevel = 90, minLevel = 90},
         [70372] = {maxLevel = 9999, minLevel = 9999, subName = "Ranger General of the Silver Covenant"},
         [70378] = {maxLevel = 90, minLevel = 90},
         [70379] = {maxLevel = 90, minLevel = 90},
         [70380] = {maxLevel = 90, minLevel = 90, subName = "People of the Sky"},
         [70383] = {maxLevel = 90, minLevel = 90},
+        [70385] = {maxLevel = 90, minLevel = 90},
         [70389] = {maxLevel = 90, minLevel = 90},
         [70398] = {subName = "Fishing Trainer"},
         [70403] = {maxLevel = 90, minLevel = 90},
