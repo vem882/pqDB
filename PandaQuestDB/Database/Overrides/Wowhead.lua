@@ -84182,6 +84182,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5840,
         },
+        [60446] = {spawns = {[6134] = {{46.2, 79}}}, zoneID = 6134},
         [62822] = {
             spawns = {
                 [1497] = {
@@ -84606,6 +84607,7 @@ ns.Overrides.wowhead = {
         [68768] = {maxLevel = 90, minLevel = 90, subName = "Statistics"},
         [68769] = {subName = "The Entourage"},
         [68787] = {maxLevel = 90, minLevel = 90},
+        [68792] = {maxLevel = 90, minLevel = 90, subName = "Purveyor of Underhanded Things"},
         [68794] = {maxLevel = 90, minLevel = 90, subName = "Purveyor of Underhanded Things"},
         [68795] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68798] = {maxLevel = 90, minLevel = 90},
@@ -84715,6 +84717,7 @@ ns.Overrides.wowhead = {
         [69463] = {maxLevel = 90, minLevel = 90},
         [69473] = {subName = "Fallen Keeper of Storms"},
         [69481] = {subName = "Regent Lord of Quel'Thalas"},
+        [69485] = {maxLevel = 90, minLevel = 90},
         [69486] = {maxLevel = 90, minLevel = 90},
         [69493] = {maxLevel = 5, minLevel = 5},
         [69522] = {maxLevel = 89, minLevel = 89},
