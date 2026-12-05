@@ -83933,6 +83933,20 @@ ns.Overrides.wowhead = {
         [54119] = {spawns = {[1519] = {{58.6, 52.8}}}, zoneID = 1519},
         [54205] = {spawns = {[1519] = {{55.2, 43.6}}}, zoneID = 1519},
         [54241] = {spawns = {[616] = {{60.2, 30.4}}}, zoneID = 616},
+        [54470] = {
+            spawns = {
+                [5145] = {
+                    {66.4, 29.8}, {66.6, 26.6}, {66.6, 29}, {66.6, 29.6}, {66.8, 27.8}, {67.2, 25.4},
+                    {67.2, 25.6}, {67.4, 32}, {67.6, 32}, {67.8, 26.2}, {68.2, 32.6}, {68.4, 25.2},
+                    {68.6, 32.2}, {68.6, 33.2}, {68.8, 24.6}, {68.8, 33.8}, {69, 24.2}, {69.8, 34.2},
+                    {70, 24.8}, {70.2, 24.2}, {70.2, 35.2}, {70.4, 35.6}, {70.6, 24.4}, {70.8, 24.8},
+                    {71, 36}, {71.2, 22.4}, {71.2, 34.8}, {72.2, 35.4}, {72.4, 23.6}, {72.6, 34},
+                    {72.6, 34.8}, {72.8, 23.6}, {73.2, 33.4}, {73.4, 31}, {73.4, 32}, {73.6, 33.2},
+                    {73.8, 26.8}, {73.8, 30.6}, {73.8, 34}, {74, 29.8},
+                },
+            },
+            zoneID = 5145,
+        },
         [55790] = {
             spawns = {
                 [5785] = {
@@ -83992,6 +84006,7 @@ ns.Overrides.wowhead = {
             zoneID = 41,
         },
         [58040] = {spawns = {[267] = {{70.6, 45.4}, {71.4, 45.6}, {71.6, 45.2}}}, zoneID = 267},
+        [58044] = {spawns = {[267] = {{70.4, 44.6}}}, zoneID = 267},
         [58051] = {spawns = {[267] = {{70.2, 44.6}}}, zoneID = 267},
         [58118] = {spawns = {[267] = {{70.4, 46.6}, {70.6, 46.6}}}, zoneID = 267},
         [58408] = {spawns = {[5840] = {{56.4, 43.4}, {56.4, 43.6}, {56.6, 43.4}, {56.6, 43.6}}}},
@@ -84783,6 +84798,7 @@ ns.Overrides.wowhead = {
         [69966] = {maxLevel = 91, minLevel = 91, subName = "Glorious Conquest Quartermaster"},
         [69967] = {maxLevel = 91, minLevel = 91, subName = "Conquest Quartermaster"},
         [69968] = {maxLevel = 91, minLevel = 91, subName = "Glorious Conquest Quartermaster"},
+        [69971] = {subName = "Conquest Quartermaster"},
         [69972] = {subName = "Glorious Conquest Quartermaster"},
         [69978] = {subName = "Conquest Quartermaster"},
         [69996] = {subName = "Ward of Beasts"},
@@ -84820,6 +84836,7 @@ ns.Overrides.wowhead = {
         [70248] = {subName = "Head of Megaera"},
         [70249] = {maxLevel = 92, minLevel = 92},
         [70252] = {subName = "Head of Megaera"},
+        [70264] = {maxLevel = 85, minLevel = 85},
         [70270] = {subName = "Master Demonologist"},
         [70271] = {subName = "Leader of the Black Harvest"},
         [70274] = {maxLevel = 90, minLevel = 90},
