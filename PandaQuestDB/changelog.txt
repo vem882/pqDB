@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1206
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,298 NPCs, 19 objects
+- npc 50833 - Duskcoat - updated
+  - coordinates: 4 spawn points added in Felwood
+- npc 70039 - Sha Fiend - updated
+  - NPC level added (91)
+- npc 73500 - Watcher Enabrin - updated
+  - NPC title added (The Timewalkers)
+
 0.2.1205
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 264 NPCs, 9 objects
 
@@ -55,7 +64,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 259 NPCs, 9 objects
 
 0.2.1196
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 258 NPCs, 9 objects
-
-0.2.1195
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 258 NPCs, 9 objects
