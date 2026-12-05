@@ -83255,6 +83255,15 @@ ns.Overrides.wowhead = {
             },
             zoneID = 6134,
         },
+        [50341] = {
+            spawns = {
+                [5841] = {
+                    {54.8, 42.4}, {55.4, 43.4}, {55.4, 44}, {55.6, 43.4}, {55.6, 43.6}, {56.4, 44.6},
+                    {56.6, 43.4}, {56.8, 44}, {56.8, 44.8},
+                },
+            },
+            zoneID = 5841,
+        },
         [50344] = {
             spawns = {
                 [5842] = {
@@ -83555,6 +83564,12 @@ ns.Overrides.wowhead = {
         },
         [50874] = {spawns = {[406] = {{44.4, 49.4}, {44.4, 49.6}}}, zoneID = 406},
         [50875] = {spawns = {[15] = {{34, 70.2}, {34, 70.6}, {34.6, 71.2}, {34.8, 70}}}, zoneID = 15},
+        [50876] = {
+            spawns = {
+                [51] = {{70.4, 18.4}, {70.8, 17.4}, {70.8, 18.8}, {71, 17.8}, {71.6, 19.2}, {71.8, 16.6}},
+            },
+            zoneID = 51,
+        },
         [50886] = {
             spawns = {
                 [8] = {
@@ -84677,6 +84692,7 @@ ns.Overrides.wowhead = {
         [68968] = {maxLevel = 90, minLevel = 90},
         [68971] = {maxLevel = 90, minLevel = 90},
         [68973] = {maxLevel = 90, minLevel = 90, subName = "Explorer's League"},
+        [68975] = {subName = "Warchief"},
         [68976] = {subName = "TEMP DRESSING"},
         [68979] = {subName = "Item Upgrade"},
         [68980] = {subName = "Item Upgrade"},
