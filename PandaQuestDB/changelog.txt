@@ -2,6 +2,21 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1212
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,318 NPCs, 19 objects
+- npc 49637 - Portal to Andorhal - updated
+  - coordinates: 2 spawn points added in The Cape of Stranglethorn
+- npc 50259 - Captain Taylor - updated
+  - coordinates: 2 spawn points added in Abyssal Depths
+- npc 50334 - Screecher - updated
+  - coordinates: 11 spawn points added in Dread Wastes
+- npc 50785 - Skyshadow - updated
+  - coordinates: 3 spawn points added in Thousand Needles
+- npc 51900 - Refuge Pointe Defender - updated
+  - coordinates: 1 spawn point added in Arathi Highlands
+- npc 52665 - Malorne - updated
+  - coordinates: 1 spawn point added in Mount Hyjal
+
 0.2.1211
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,312 NPCs, 19 objects
 - npc 49446 - Ysera - updated
@@ -69,11 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,295 NPCs, 19 objects
 - npc 45141 - Harrison's Mule - updated
   - coordinates: 1 spawn point added in Uldum
-
-0.2.1201
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,294 NPCs, 19 objects
-- npc 50725 - Azelisk - updated
-  - coordinates: 5 spawn points added in Burning Steppes
-- npc 68765 - Zippi Gallox - updated
-  - NPC title added (Rabble Rouser)
-  - NPC level added (90)
