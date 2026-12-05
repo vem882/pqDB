@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1215
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,328 NPCs, 19 objects
+- npc 30501 - Val'kyr Arbiter - updated
+  - coordinates: 1 spawn point added in Icecrown
+- npc 53957 - Thrall - updated
+  - coordinates: 5 spawn points added in Molten Front
+
 0.2.1214
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,326 NPCs, 19 objects
 - npc 50329 - Rrakk - updated
@@ -96,6 +103,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1205
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 264 NPCs, 9 objects
-
-0.2.1204
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 263 NPCs, 9 objects
