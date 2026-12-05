@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1193
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,284 NPCs, 19 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 255 NPCs, 9 objects
+- npc 68409 - Riverblade Scavenger - updated
+  - NPC level added (90)
+
 0.2.1192
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,283 NPCs, 19 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 253 NPCs, 9 objects
@@ -75,13 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 69485 - Scout Captain Elsia - updated
   - NPC level added (90)
-
-0.2.1182
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,264 NPCs, 19 objects
-- npc 34006 - Kadrak - updated
-  - coordinates: 7 spawn points added in Ashenvale
-  - coordinates: 2 spawn points added in The Barrens
-- npc 72546 - Kor'kron Grunt - updated
-  - NPC level added (90)
-- object 223090 - Moss-Covered Chest - updated
-  - coordinates: 2 spawn points added in Timeless Isle
