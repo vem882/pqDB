@@ -2,6 +2,23 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1226
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,361 NPCs, 19 objects
+- npc 14523 - Ulathek - updated
+  - coordinates: 4 spawn points added in Felwood
+- npc 15105 - Warsong Envoy - updated
+  - coordinates: 22 spawn points added in Orgrimmar
+  - coordinates: 19 spawn points added in Shattrath City
+  - coordinates: 16 spawn points added in Silvermoon City
+  - coordinates: 16 spawn points added in Dalaran -
+  - coordinates: also changed in 2 more zones
+- npc 19406 - Thunder Bluff Huntsman - updated
+  - coordinates: 9 spawn points added in Blasted Lands
+- npc 23467 - Illidan Stormrage - updated
+  - coordinates: 1 spawn point added in Shadowmoon Valley
+- npc 27683 - Remnant of Dahlia Suntouch - updated
+  - coordinates: 2 spawn points added in Dragonblight
+
 0.2.1225
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,356 NPCs, 19 objects
 - npc 11702 - Arin'sor - updated
@@ -95,10 +112,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,329 NPCs, 19 objects
 - npc 32603 - Hootie - updated
   - coordinates: 16 spawn points added in Dalaran -
-
-0.2.1215
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,328 NPCs, 19 objects
-- npc 30501 - Val'kyr Arbiter - updated
-  - coordinates: 1 spawn point added in Icecrown
-- npc 53957 - Thrall - updated
-  - coordinates: 5 spawn points added in Molten Front
