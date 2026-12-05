@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1195
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 258 NPCs, 9 objects
+
 0.2.1194
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,285 NPCs, 19 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 257 NPCs, 9 objects
@@ -68,12 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Servant of Y'Shaarj)
 - npc 73522 - Captive Cave Bat - updated
   - NPC level added (92)
-
-0.2.1184
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,270 NPCs, 19 objects
-- npc 42263 - Captain Taylor - updated
-  - coordinates: 18 spawn points added in Abyssal Depths
-- npc 70367 - Sunreaver Bloodhawk - updated
-  - NPC level added (90)
-- npc 70385 - Shado-Pan Trainee - updated
-  - NPC level added (90)
