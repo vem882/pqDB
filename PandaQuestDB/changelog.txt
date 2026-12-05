@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1208
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,302 NPCs, 19 objects
+- npc 48507 - Captain Balinda Stonehearth - updated
+  - coordinates: 2 spawn points added in Hillsbrad Foothills
+- npc 50856 - Snark - updated
+  - coordinates: 4 spawn points added in Eastern Plaguelands
+- npc 52792 - Thrall - updated
+  - coordinates: 1 spawn point added in Mount Hyjal
+
 0.2.1207
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,299 NPCs, 19 objects
 - npc 50336 - Sharpeye - updated
@@ -64,6 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 6 spawn points added in Searing Gorge
 - npc 68975 - Garrosh Hellscream - updated
   - NPC title added (Warchief)
-
-0.2.1197
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 259 NPCs, 9 objects
