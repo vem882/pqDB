@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1231
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,373 NPCs, 19 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 266 NPCs, 9 objects
+- npc 23504 - Brewfest Setup Crew - updated
+  - coordinates: 11 spawn points added in Durotar
+  - coordinates: 7 spawn points added in Dun Morogh
+- npc 27834 - Shadowfiend Guardian - updated
+  - coordinates: 1 spawn point added in Shimmering Expanse
+- npc 52183 - Human Orphan - updated
+  - coordinates: 20 spawn points added in Westfall
+
 0.2.1230
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 265 NPCs, 9 objects
 
@@ -105,12 +116,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,341 NPCs, 19 objects
 - npc 36513 - Trade Prince Gallywix - updated
   - coordinates: 1 spawn point added in The Lost Isles
-
-0.2.1220
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,340 NPCs, 19 objects
-- npc 32346 - Lady Jaina Proudmoore - updated
-  - coordinates: 4 spawn points added in Stormwind City
-- npc 44180 - Viper - updated
-  - coordinates: 14 spawn points added in Wetlands
-  - coordinates: 4 spawn points added in Eastern Plaguelands
-  - coordinates: 1 spawn point added in The Jade Forest
