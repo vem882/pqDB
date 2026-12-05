@@ -2,6 +2,20 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1214
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,326 NPCs, 19 objects
+- npc 50329 - Rrakk - updated
+  - coordinates: 4 spawn points added in Thousand Needles
+- npc 50993 - Gal'dorak - updated
+  - coordinates: 3 spawn points added in Winterspring
+- npc 51010 - Snips - updated
+  - coordinates: 4 spawn points added in Searing Gorge
+- npc 51849 - Stonemaul Ogre - updated
+  - coordinates: 1 spawn point added in Feralas
+- npc 53392 - Kalecgos - updated
+  - coordinates: 5 spawn points added in Stormwind City
+  - coordinates: 2 spawn points added in Orgrimmar
+
 0.2.1213
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,321 NPCs, 19 objects
 - npc 19616 - Terokkar Wolf Spirit - updated
@@ -85,6 +99,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1204
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 263 NPCs, 9 objects
-
-0.2.1203
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 261 NPCs, 9 objects
