@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1229
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,370 NPCs, 19 objects
+- npc 25076 - Navigator Fairweather - updated
+  - coordinates: 18 spawn points added in Orgrimmar
+  - coordinates: 15 spawn points added in Tirisfal Glades
+  - coordinates: 8 spawn points added in Durotar
+- npc 25359 - Force-Commander Steeljaw - updated
+  - coordinates: 4 spawn points added in Borean Tundra
+- npc 27798 - Reincarnated Skytalon - updated
+  - coordinates: 29 spawn points added in Dragonblight
+
 0.2.1228
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,367 NPCs, 19 objects
 - npc 25095 - Crewman Springwidget - updated
@@ -111,10 +122,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Grizzly Hills
 - npc 43449 - John J. Keeshan - updated
   - coordinates: 1 spawn point added in Redridge Mountains
-
-0.2.1218
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,334 NPCs, 19 objects
-- npc 36481 - Sentinel Stillbough - updated
-  - coordinates: 13 spawn points added in Darnassus
-- npc 41755 - Hellscream's Vanguard - updated
-  - coordinates: 3 spawn points added in Kelp'thar Forest
