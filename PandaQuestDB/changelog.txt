@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1182
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,264 NPCs, 19 objects
+- npc 34006 - Kadrak - updated
+  - coordinates: 7 spawn points added in Ashenvale
+  - coordinates: 2 spawn points added in The Barrens
+- npc 72546 - Kor'kron Grunt - updated
+  - NPC level added (90)
+- object 223090 - Moss-Covered Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+
 0.2.1181
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,262 NPCs, 18 objects
 - npc 41740 - Scout Utvoch - updated
@@ -49,9 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1172
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 244 NPCs, 9 objects
-
-0.2.1171
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,254 NPCs, 18 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 243 NPCs, 9 objects
-- npc 71843 - Timewalker PvP Guard - updated
-  - NPC title added (The Timewalkers)
