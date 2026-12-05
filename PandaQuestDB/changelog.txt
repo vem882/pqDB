@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1230
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 265 NPCs, 9 objects
+
 0.2.1229
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,370 NPCs, 19 objects
 - npc 25076 - Navigator Fairweather - updated
@@ -111,14 +114,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 14 spawn points added in Wetlands
   - coordinates: 4 spawn points added in Eastern Plaguelands
   - coordinates: 1 spawn point added in The Jade Forest
-
-0.2.1219
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,338 NPCs, 19 objects
-- npc 34101 - Ashenvale Skirmisher - updated
-  - coordinates: 1 spawn point added in Ashenvale
-- npc 37058 - Baine Bloodhoof - updated
-  - coordinates: 2 spawn points added in Mulgore
-- npc 37994 - Water Elemental - updated
-  - coordinates: 1 spawn point added in Grizzly Hills
-- npc 43449 - John J. Keeshan - updated
-  - coordinates: 1 spawn point added in Redridge Mountains
