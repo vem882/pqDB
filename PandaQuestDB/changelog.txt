@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1189
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,279 NPCs, 19 objects
+- npc 70250 - Frozen Head - updated
+  - NPC title added (Head of Megaera)
+
 0.2.1188
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 251 NPCs, 9 objects
 
@@ -78,8 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1179
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 246 NPCs, 9 objects
-
-0.2.1178
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,259 NPCs, 18 objects
-- npc 68318 - Dalan Nightbreaker - updated
-  - NPC title added (Champion of Arms)
