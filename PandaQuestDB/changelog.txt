@@ -2,6 +2,20 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1209
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,307 NPCs, 19 objects
+- npc 49794 - Sky Mine - updated
+  - coordinates: 2 spawn points added in Ironforge
+  - coordinates: 1 spawn point added in Orgrimmar
+- npc 50343 - Quall - updated
+  - coordinates: 3 spawn points added in Stonetalon Mountains
+- npc 50350 - Brightwing - updated
+  - coordinates: 13 spawn points added in The Jade Forest
+- npc 50854 - Bloodtooth - updated
+  - coordinates: 18 spawn points added in Krasarang Wilds
+- npc 51871 - Kor'kron Elite - updated
+  - coordinates: 1 spawn point added in Dragonblight
+
 0.2.1208
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,302 NPCs, 19 objects
 - npc 48507 - Captain Balinda Stonehearth - updated
@@ -63,13 +77,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70531 - Bound Water Elemental - updated
   - NPC title added (Lady Jaina Proudmoore's Guardian)
   - NPC level added (90)
-
-0.2.1198
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,288 NPCs, 19 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 260 NPCs, 9 objects
-- npc 50341 - Nighthawk - updated
-  - coordinates: 9 spawn points added in Kun-Lai Summit
-- npc 50876 - Avis - updated
-  - coordinates: 6 spawn points added in Searing Gorge
-- npc 68975 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
