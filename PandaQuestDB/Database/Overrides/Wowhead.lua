@@ -83368,6 +83368,10 @@ ns.Overrides.wowhead = {
         [50653] = {spawns = {[4922] = {{45.4, 87.8}, {45.6, 87.8}}}, zoneID = 4922},
         [50664] = {spawns = {[5034] = {{39.2, 21.4}}}, zoneID = 5034},
         [50724] = {spawns = {[361] = {{60.2, 21.8}, {60.6, 22.2}, {60.6, 22.6}}}, zoneID = 361},
+        [50725] = {
+            spawns = {[46] = {{71.6, 22.4}, {71.8, 24}, {72.4, 22.6}, {72.8, 22.8}, {73, 22.4}}},
+            zoneID = 46,
+        },
         [50727] = {spawns = {[400] = {{94.2, 82}, {94.6, 81.4}, {94.6, 81.8}}}, zoneID = 400},
         [50730] = {spawns = {[46] = {{5, 38.4}, {5.2, 38.6}, {5.6, 38.4}, {5.8, 38.6}}}, zoneID = 46},
         [50733] = {
@@ -84665,6 +84669,7 @@ ns.Overrides.wowhead = {
         [68754] = {maxLevel = 90, minLevel = 90, subName = "Forgemistress"},
         [68755] = {maxLevel = 90, minLevel = 90},
         [68762] = {maxLevel = 90, minLevel = 90},
+        [68765] = {maxLevel = 90, minLevel = 90, subName = "Rabble Rouser"},
         [68768] = {maxLevel = 90, minLevel = 90, subName = "Statistics"},
         [68769] = {subName = "The Entourage"},
         [68787] = {maxLevel = 90, minLevel = 90},
