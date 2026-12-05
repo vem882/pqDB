@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1175
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,257 NPCs, 18 objects
+- npc 50331 - Go-Kan - updated
+  - coordinates: 10 spawn points added in Krasarang Wilds
+  - coordinates: 2 spawn points added in Valley of the Four Winds
+
 0.2.1174
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,256 NPCs, 18 objects
 - npc 32303 - King Varian Wrynn - updated
@@ -53,12 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Vale of Eternal Blossoms
 - npc 68830 - Mishka - updated
   - NPC title added (SI:7)
-
-0.2.1164
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,246 NPCs, 18 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 241 NPCs, 9 objects
-- npc 43962 - Zaela - updated
-  - coordinates: 4 spawn points added in Twilight Highlands
-- npc 68842 - Tyrande Whisperwind - updated
-  - NPC title added (High Priestess of Elune)
-  - NPC level added (9,999)
