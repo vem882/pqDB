@@ -84577,6 +84577,7 @@ ns.Overrides.wowhead = {
         [68402] = {subName = "Ride Tickets"},
         [68405] = {maxLevel = 90, minLevel = 90},
         [68406] = {maxLevel = 90, minLevel = 90},
+        [68409] = {maxLevel = 90, minLevel = 90},
         [68410] = {maxLevel = 90, minLevel = 90},
         [68417] = {maxLevel = 88, minLevel = 88},
         [68418] = {maxLevel = 90, minLevel = 90},
