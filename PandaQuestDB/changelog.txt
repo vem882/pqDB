@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1217
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,332 NPCs, 19 objects
+- npc 32360 - Ecton Brasstumbler - updated
+  - coordinates: 3 spawn points added in Tanaris
+- npc 39860 - Gnomeregan Mechano-Tank - updated
+  - coordinates: 19 spawn points added in Dun Morogh
+- npc 43447 - Jorgensen - updated
+  - coordinates: 1 spawn point added in Redridge Mountains
+
 0.2.1216
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,329 NPCs, 19 objects
 - npc 32603 - Hootie - updated
@@ -96,12 +105,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,299 NPCs, 19 objects
 - npc 50336 - Sharpeye - updated
   - coordinates: 12 spawn points added in Vale of Eternal Blossoms
-
-0.2.1206
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,298 NPCs, 19 objects
-- npc 50833 - Duskcoat - updated
-  - coordinates: 4 spawn points added in Felwood
-- npc 70039 - Sha Fiend - updated
-  - NPC level added (91)
-- npc 73500 - Watcher Enabrin - updated
-  - NPC title added (The Timewalkers)
