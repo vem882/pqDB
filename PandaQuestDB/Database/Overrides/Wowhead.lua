@@ -84726,6 +84726,7 @@ ns.Overrides.wowhead = {
         [69461] = {subName = "Master of the Forge"},
         [69463] = {maxLevel = 90, minLevel = 90},
         [69473] = {subName = "Fallen Keeper of Storms"},
+        [69478] = {maxLevel = 9999, minLevel = 9999, subName = "Regent Lord of Quel'Thalas"},
         [69481] = {subName = "Regent Lord of Quel'Thalas"},
         [69485] = {maxLevel = 90, minLevel = 90},
         [69486] = {maxLevel = 90, minLevel = 90},
@@ -84908,6 +84909,7 @@ ns.Overrides.wowhead = {
         [70946] = {maxLevel = 87, minLevel = 87},
         [70947] = {maxLevel = 87, minLevel = 87},
         [70956] = {subName = "Foreman"},
+        [70959] = {subName = "Servant of Y'Shaarj"},
         [70970] = {maxLevel = 92, minLevel = 92},
         [70977] = {maxLevel = 93, minLevel = 93},
         [71027] = {subName = "SI:7"},
@@ -85139,6 +85141,7 @@ ns.Overrides.wowhead = {
         [73483] = {subName = "The Earthen Ring"},
         [73499] = {subName = "The Timewalkers"},
         [73502] = {subName = "The Timewalkers"},
+        [73522] = {maxLevel = 92, minLevel = 92},
         [73526] = {maxLevel = 92, minLevel = 92},
         [73559] = {
             maxLevel = 1,

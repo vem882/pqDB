@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1185
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,273 NPCs, 19 objects
+- npc 69478 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+  - NPC level added (9,999)
+- npc 70959 - Urtharges the Destroyer - updated
+  - NPC title added (Servant of Y'Shaarj)
+- npc 73522 - Captive Cave Bat - updated
+  - NPC level added (92)
+
 0.2.1184
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,270 NPCs, 19 objects
 - npc 42263 - Captain Taylor - updated
@@ -65,8 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 50331 - Go-Kan - updated
   - coordinates: 10 spawn points added in Krasarang Wilds
   - coordinates: 2 spawn points added in Valley of the Four Winds
-
-0.2.1174
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,256 NPCs, 18 objects
-- npc 32303 - King Varian Wrynn - updated
-  - coordinates: 22 spawn points added in Undercity
