@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1180
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,260 NPCs, 18 objects
+- npc 71968 - Eternal Scout Boss - updated
+  - NPC title added (Blades of Eternity)
+
 0.2.1179
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 246 NPCs, 9 objects
 
@@ -45,9 +50,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1170
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 242 NPCs, 9 objects
-
-0.2.1169
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,253 NPCs, 18 objects
-- npc 70314 - Whitefeather - updated
-  - NPC title added (Hawkmaster Nurong's Pet)
-  - NPC level added (90)
