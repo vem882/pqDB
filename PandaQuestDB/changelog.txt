@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1200
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,292 NPCs, 19 objects
+- npc 31639 - Stormwind Elite - updated
+  - coordinates: 21 spawn points added in Undercity
+- npc 69744 - Vereesa Windrunner - updated
+  - NPC title added (Ranger General of the Silver...)
+  - NPC level added (9,999)
+
 0.2.1199
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,290 NPCs, 19 objects
 - npc 69979 - Ecton Brasstumbler - updated
@@ -59,8 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (1)
 - npc 70129 - Soaring Eagle - updated
   - NPC level added (90)
-
-0.2.1189
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,279 NPCs, 19 objects
-- npc 70250 - Frozen Head - updated
-  - NPC title added (Head of Megaera)
