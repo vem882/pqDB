@@ -83407,6 +83407,15 @@ ns.Overrides.wowhead = {
         [50776] = {spawns = {[6138] = {{64.2, 58.4}, {64.2, 58.6}}}, zoneID = 6138},
         [50777] = {spawns = {[361] = {{51, 33.8}}}, zoneID = 361},
         [50779] = {spawns = {[139] = {{39.2, 55.2}, {39.4, 55.8}, {39.6, 55.6}}}, zoneID = 139},
+        [50780] = {
+            spawns = {
+                [5840] = {
+                    {60.8, 57.8}, {61.4, 55.4}, {61.4, 55.8}, {61.4, 56.8}, {61.6, 56.6}, {61.8, 57.6},
+                    {62, 55.4}, {62, 55.6},
+                },
+            },
+            zoneID = 5840,
+        },
         [50784] = {spawns = {[15] = {{32.2, 31}, {32.8, 30.8}, {32.8, 32}}}, zoneID = 15},
         [50786] = {spawns = {[406] = {{58.8, 86.6}, {59, 86.4}}}, zoneID = 406},
         [50788] = {spawns = {[618] = {{66.8, 83.4}, {66.8, 83.6}}}, zoneID = 618},
@@ -84651,6 +84660,7 @@ ns.Overrides.wowhead = {
         [68872] = {maxLevel = 92, minLevel = 92},
         [68881] = {subName = "Prince of Stormwind"},
         [68885] = {maxLevel = 1, minLevel = 1},
+        [68886] = {maxLevel = 1, minLevel = 1},
         [68908] = {subName = "SI:7"},
         [68920] = {maxLevel = 93, minLevel = 93, subName = "Warchief"},
         [68922] = {subName = "Leader of the Kirin Tor"},
@@ -84820,6 +84830,7 @@ ns.Overrides.wowhead = {
         [70106] = {maxLevel = 91, minLevel = 91},
         [70125] = {subName = "Test Realm Inhabitant"},
         [70126] = {maxLevel = 90, minLevel = 90},
+        [70129] = {maxLevel = 90, minLevel = 90},
         [70138] = {maxLevel = 90, minLevel = 90},
         [70149] = {maxLevel = 86, minLevel = 86},
         [70160] = {subName = "Lord of the Shado-Pan"},
