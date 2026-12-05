@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1183
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,267 NPCs, 19 objects
+- npc 60446 - Swirling Mists - updated
+  - coordinates: 1 spawn point added in Krasarang Wilds
+- npc 68792 - Lidiya Peyton - updated
+  - NPC title added (Purveyor of Underhanded Things)
+  - NPC level added (90)
+- npc 69485 - Scout Captain Elsia - updated
+  - NPC level added (90)
+
 0.2.1182
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,264 NPCs, 19 objects
 - npc 34006 - Kadrak - updated
@@ -56,6 +66,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,255 NPCs, 18 objects
 - npc 46028 - Lord Godfrey - updated
   - coordinates: 2 spawn points added in Silverpine Forest
-
-0.2.1172
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 244 NPCs, 9 objects
