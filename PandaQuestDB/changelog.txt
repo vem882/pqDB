@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1188
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 251 NPCs, 9 objects
+
 0.2.1187
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,278 NPCs, 19 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 250 NPCs, 9 objects
@@ -80,6 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,259 NPCs, 18 objects
 - npc 68318 - Dalan Nightbreaker - updated
   - NPC title added (Champion of Arms)
-
-0.2.1177
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 245 NPCs, 9 objects
