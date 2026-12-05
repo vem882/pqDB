@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1238
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,381 NPCs, 19 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 268 NPCs, 9 objects
+- npc 10944 - Davil Lightfire - updated
+  - coordinates: 4 spawn points added in Eastern Plaguelands
+
 0.2.1237
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,380 NPCs, 19 objects
 - npc 70775 - Horde Deckhand - updated
@@ -67,14 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Northern Stranglethorn
 - npc 28768 - Dark Rider of Acherus - updated
   - coordinates: 40 spawn points added in Plaguelands: The Scarlet Enclave
-
-0.2.1227
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,365 NPCs, 19 objects
-- npc 21005 - Azurebeak - updated
-  - coordinates: 8 spawn points added in Netherstorm
-- npc 24923 - Shattered Sun Channeler - updated
-  - coordinates: 1 spawn point added in Shattrath City
-- npc 26250 - Scourged Burrower - updated
-  - coordinates: 8 spawn points added in Borean Tundra
-- npc 57806 - Blackhowl Packmaster - updated
-  - coordinates: 19 spawn points added in Ruins of Gilneas
