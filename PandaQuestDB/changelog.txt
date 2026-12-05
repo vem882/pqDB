@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1222
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,342 NPCs, 19 objects
+- npc 72419 - Horde Demolisher - updated
+  - NPC level added (90)
+
 0.2.1221
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,341 NPCs, 19 objects
 - npc 36513 - Trade Prince Gallywix - updated
@@ -92,15 +97,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Arathi Highlands
 - npc 52665 - Malorne - updated
   - coordinates: 1 spawn point added in Mount Hyjal
-
-0.2.1211
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,312 NPCs, 19 objects
-- npc 49446 - Ysera - updated
-  - coordinates: 1 spawn point added in Mount Hyjal
-- npc 50814 - Corpsefeeder - updated
-  - coordinates: 5 spawn points added in Silverpine Forest
-- npc 50884 - Dustflight the Cowardly - updated
-  - coordinates: 1 spawn point added in Stonetalon Mountains
-- npc 54114 - Unleashed Void - updated
-  - coordinates: 2 spawn points added in Stormwind City
-  - coordinates: 1 spawn point added in Tirisfal Glades

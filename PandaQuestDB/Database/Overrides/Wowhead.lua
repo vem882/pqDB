@@ -85257,6 +85257,7 @@ ns.Overrides.wowhead = {
         [72349] = {subName = "Warchief"},
         [72392] = {maxLevel = 93, minLevel = 93},
         [72407] = {subName = "Engineering Trainer"},
+        [72419] = {maxLevel = 90, minLevel = 90},
         [72426] = {maxLevel = 90, minLevel = 90},
         [72429] = {subName = "Meat Vendor"},
         [72488] = {subName = "Innkeeper"},
