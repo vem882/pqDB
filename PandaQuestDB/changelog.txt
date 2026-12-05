@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1176
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,258 NPCs, 18 objects
+- npc 51776 - Ramkahen Guardian - updated
+  - coordinates: 2 spawn points added in Uldum
+
 0.2.1175
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,257 NPCs, 18 objects
 - npc 50331 - Go-Kan - updated
@@ -52,10 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 70340 - Salty El - updated
   - NPC level added (90)
-
-0.2.1165
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,248 NPCs, 18 objects
-- npc 50749 - Blightweb - updated
-  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
-- npc 68830 - Mishka - updated
-  - NPC title added (SI:7)
