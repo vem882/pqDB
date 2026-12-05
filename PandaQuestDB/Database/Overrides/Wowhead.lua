@@ -74928,6 +74928,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 331,
         },
+        [11702] = {spawns = {[490] = {{32.2, 15.4}, {32.2, 15.6}}}, zoneID = 490},
         [11703] = {spawns = {[51] = {{41.4, 74.4}, {41.4, 74.8}, {41.6, 74.4}, {41.6, 74.8}}}, zoneID = 51},
         [11704] = {spawns = {[139] = {{48.8, 17.4}, {48.8, 17.6}}, [5840] = {{82, 28.4}}}, zoneID = 139},
         [11705] = {spawns = {[16] = {{30, 40.2}}}, zoneID = 16},
@@ -78031,6 +78032,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 4,
         },
+        [19567] = {spawns = {[4] = {{58.4, 55.2}, {58.6, 55.2}, {58.6, 55.6}}}, zoneID = 4},
         [19599] = {
             spawns = {[3483] = {{80.4, 78.4}, {80.4, 78.6}, {80.6, 78.4}, {80.6, 79.6}, {81, 78.8}}},
             zoneID = 3483,
@@ -84854,6 +84856,7 @@ ns.Overrides.wowhead = {
         [68514] = {maxLevel = 9999, minLevel = 9999, subName = "King of Stormwind"},
         [68519] = {subName = "Explorer's League"},
         [68550] = {maxLevel = 90, minLevel = 90},
+        [68552] = {maxLevel = 90, minLevel = 90},
         [68554] = {subName = "The Entourage"},
         [68560] = {subName = "Calf of Darkhide"},
         [68565] = {subName = "The Midnight Plunderer"},

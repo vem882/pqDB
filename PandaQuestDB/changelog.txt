@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1225
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,356 NPCs, 19 objects
+- npc 11702 - Arin'sor - updated
+  - coordinates: 2 spawn points added in Un'Goro Crater
+- npc 19567 - Watcher Theronus - updated
+  - coordinates: 3 spawn points added in Blasted Lands
+- npc 68552 - Professor Kilt - updated
+  - NPC level added (90)
+
 0.2.1224
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,353 NPCs, 19 objects
 - npc 10939 - Marduk the Black - updated
@@ -93,17 +102,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Icecrown
 - npc 53957 - Thrall - updated
   - coordinates: 5 spawn points added in Molten Front
-
-0.2.1214
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,326 NPCs, 19 objects
-- npc 50329 - Rrakk - updated
-  - coordinates: 4 spawn points added in Thousand Needles
-- npc 50993 - Gal'dorak - updated
-  - coordinates: 3 spawn points added in Winterspring
-- npc 51010 - Snips - updated
-  - coordinates: 4 spawn points added in Searing Gorge
-- npc 51849 - Stonemaul Ogre - updated
-  - coordinates: 1 spawn point added in Feralas
-- npc 53392 - Kalecgos - updated
-  - coordinates: 5 spawn points added in Stormwind City
-  - coordinates: 2 spawn points added in Orgrimmar
