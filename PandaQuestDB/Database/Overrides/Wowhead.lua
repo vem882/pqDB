@@ -81853,6 +81853,16 @@ ns.Overrides.wowhead = {
             },
             zoneID = 2817,
         },
+        [34006] = {
+            spawns = {
+                [17] = {{42.4, 15.2}, {42.6, 15}},
+                [331] = {
+                    {68.2, 82.4}, {68.4, 83.2}, {68.4, 84.2}, {72, 72.8}, {72.4, 72.2}, {73.2, 63.8},
+                    {73.2, 64.6},
+                },
+            },
+            zoneID = 331,
+        },
         [34012] = {spawns = {[331] = {{68.2, 75.8}, {71, 74.6}, {73.4, 64.2}, {73.6, 64.2}}}, zoneID = 331},
         [34013] = {spawns = {[331] = {{67.6, 78.6}, {68.4, 84.2}, {70.8, 74.8}}}, zoneID = 331},
         [34052] = {spawns = {[331] = {{73.2, 63.8}}}, zoneID = 331},
@@ -85028,6 +85038,7 @@ ns.Overrides.wowhead = {
         [72493] = {subName = "General Goods"},
         [72515] = {maxLevel = 90, minLevel = 90},
         [72536] = {subName = "Proving Grounds Instructor"},
+        [72546] = {maxLevel = 90, minLevel = 90},
         [72549] = {maxLevel = 89, minLevel = 89},
         [72553] = {maxLevel = 92, minLevel = 92, subName = "Shadowmage Lord"},
         [72554] = {subName = "Banker"},
@@ -85347,6 +85358,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 6757,
         },
+        [223090] = {spawns = {[6757] = {{25.4, 45.9}, {25.7, 46}}}, zoneID = 6757},
         [223095] = {spawns = {[6757] = {{38.8, 71.8}}}, zoneID = 6757},
     },
     items = {},
