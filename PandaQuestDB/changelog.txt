@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1210
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,308 NPCs, 19 objects
+- npc 50726 - Kalixx - updated
+  - coordinates: 4 spawn points added in Badlands
+
 0.2.1209
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,307 NPCs, 19 objects
 - npc 49794 - Sky Mine - updated
@@ -68,12 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 69744 - Vereesa Windrunner - updated
   - NPC title added (Ranger General of the Silver...)
   - NPC level added (9,999)
-
-0.2.1199
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,290 NPCs, 19 objects
-- npc 69979 - Ecton Brasstumbler - updated
-  - NPC title added (Honor Quartermaster)
-  - NPC level added (70)
-- npc 70531 - Bound Water Elemental - updated
-  - NPC title added (Lady Jaina Proudmoore's Guardian)
-  - NPC level added (90)
