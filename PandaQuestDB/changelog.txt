@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1257
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 275 NPCs, 9 objects
+
 0.2.1256
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,393 NPCs, 22 objects
 - npc 69060 - Tuskripper Grukna - updated
@@ -57,12 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,385 NPCs, 19 objects
 - npc 71052 - Kor'kron Motivator - updated
   - NPC level added (90)
-
-0.2.1246
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,384 NPCs, 19 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 129 NPCs, 11 objects
-- npc 50770 - Zorn - updated
-  - coordinates: 5 spawn points added in Arathi Highlands
-  - coordinates: 1 spawn point added in Hillsbrad Foothills
-- npc 73516 - Rowdy - updated
-  - NPC title added (Guard Cat)
