@@ -85390,6 +85390,7 @@ ns.Overrides.wowhead = {
         [71027] = {subName = "SI:7"},
         [71028] = {maxLevel = 90, minLevel = 90},
         [71030] = {maxLevel = 92, minLevel = 92},
+        [71052] = {maxLevel = 90, minLevel = 90},
         [71065] = {maxLevel = 92, minLevel = 92, subName = "Lord of the Shado-Pan"},
         [71066] = {maxLevel = 90, minLevel = 90},
         [71081] = {maxLevel = 93, minLevel = 93},
