@@ -83749,6 +83749,13 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5841,
         },
+        [50770] = {
+            spawns = {
+                [45] = {{21.4, 17}, {21.8, 14.8}, {22.2, 13.4}, {22.2, 14}, {22.8, 15.4}},
+                [267] = {{77, 60}},
+            },
+            zoneID = 45,
+        },
         [50775] = {
             spawns = {
                 [139] = {
@@ -85615,6 +85622,7 @@ ns.Overrides.wowhead = {
         [73499] = {subName = "The Timewalkers"},
         [73500] = {subName = "The Timewalkers"},
         [73502] = {subName = "The Timewalkers"},
+        [73516] = {subName = "Guard Cat"},
         [73522] = {maxLevel = 92, minLevel = 92},
         [73526] = {maxLevel = 92, minLevel = 92},
         [73559] = {

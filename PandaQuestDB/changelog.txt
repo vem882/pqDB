@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1246
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,384 NPCs, 19 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 129 NPCs, 11 objects
+- npc 50770 - Zorn - updated
+  - coordinates: 5 spawn points added in Arathi Highlands
+  - coordinates: 1 spawn point added in Hillsbrad Foothills
+- npc 73516 - Rowdy - updated
+  - NPC title added (Guard Cat)
+
 0.2.1245
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,382 NPCs, 19 objects
 - npc 69549 - Dead Spy - updated
@@ -42,8 +51,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Winterspring
 - npc 10664 - Scryer - updated
   - coordinates: 7 spawn points added in Winterspring
-
-0.2.1235
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,377 NPCs, 19 objects
-- npc 72174 - Rekkul - updated
-  - NPC title added (Poison Supplies)
