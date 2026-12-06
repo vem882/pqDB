@@ -2,6 +2,21 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1264
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,399 NPCs, 25 objects
+- npc 68972 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+- npc 69535 - Kun-Lai Summit Flame Guardian - updated
+  - NPC level added (87)
+- npc 69742 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+  - NPC level added (93)
+- npc 70033 - Nedris Smuggler - updated
+  - NPC title added (Jurassic Expedition)
+  - NPC level added (90)
+- npc 72157 - Hagrus - updated
+  - NPC title added (Reagents)
+
 0.2.1263
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,394 NPCs, 25 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 137 NPCs, 12 objects
@@ -50,11 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,392 NPCs, 19 objects
 - npc 50797 - Yukiko - updated
   - coordinates: 11 spawn points added in Swamp of Sorrows
-
-0.2.1253
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,391 NPCs, 19 objects
-- npc 43610 - Messner - updated
-  - coordinates: 3 spawn points added in Redridge Mountains
-- npc 69616 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-  - NPC level added (9,999)
