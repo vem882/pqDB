@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1249
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,386 NPCs, 19 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 130 NPCs, 12 objects
+- npc 71409 - Commander Zak'tar - updated
+  - NPC title added (Ace of the Set'thik)
+
 0.2.1248
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 129 NPCs, 12 objects
 
@@ -41,9 +47,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1239
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 269 NPCs, 9 objects
-
-0.2.1238
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,381 NPCs, 19 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 268 NPCs, 9 objects
-- npc 10944 - Davil Lightfire - updated
-  - coordinates: 4 spawn points added in Eastern Plaguelands
