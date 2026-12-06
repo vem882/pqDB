@@ -2,6 +2,23 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1267
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,420 NPCs, 25 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 277 NPCs, 9 objects
+- npc 68057 - Duff McStrum - updated
+  - NPC level added (85)
+- npc 68142 - Kor'kron Priest - updated
+  - NPC level added (90)
+- npc 68268 - Izu's Raven - updated
+  - NPC level added (92)
+- npc 71106 - Barrel of Explosives - updated
+  - NPC level added (90)
+- npc 71352 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+- npc 72100 - Lil' B - updated
+  - NPC level added (25)
+
 0.2.1266
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,414 NPCs, 25 objects
 - npc 68226 - Daggin Windbeard - updated
@@ -85,8 +102,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1257
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 275 NPCs, 9 objects
-
-0.2.1256
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,393 NPCs, 22 objects
-- npc 69060 - Tuskripper Grukna - updated
-  - NPC title added (Dominance Offensive Quarterma...)
