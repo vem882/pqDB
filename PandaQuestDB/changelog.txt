@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1245
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,382 NPCs, 19 objects
+- npc 69549 - Dead Spy - updated
+  - NPC level added (90)
+
 0.2.1244
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 274 NPCs, 9 objects
 
@@ -42,8 +47,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,377 NPCs, 19 objects
 - npc 72174 - Rekkul - updated
   - NPC title added (Poison Supplies)
-
-0.2.1234
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,376 NPCs, 19 objects
-- npc 68256 - Yikkan Izu - updated
-  - NPC level added (93)
