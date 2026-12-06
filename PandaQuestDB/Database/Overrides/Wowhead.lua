@@ -85333,6 +85333,7 @@ ns.Overrides.wowhead = {
         [70380] = {maxLevel = 90, minLevel = 90, subName = "People of the Sky"},
         [70383] = {maxLevel = 90, minLevel = 90},
         [70385] = {maxLevel = 90, minLevel = 90},
+        [70387] = {maxLevel = 90, minLevel = 90},
         [70389] = {maxLevel = 90, minLevel = 90},
         [70398] = {subName = "Fishing Trainer"},
         [70403] = {maxLevel = 90, minLevel = 90},
