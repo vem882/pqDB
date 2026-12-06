@@ -85238,6 +85238,7 @@ ns.Overrides.wowhead = {
         [69811] = {maxLevel = 90, minLevel = 90},
         [69824] = {maxLevel = 91, minLevel = 91},
         [69836] = {maxLevel = 92, minLevel = 92},
+        [69837] = {maxLevel = 9999, minLevel = 9999},
         [69838] = {maxLevel = 9999, minLevel = 9999, subName = "Grand Magister Rommath's Guardian"},
         [69843] = {maxLevel = 92, minLevel = 92, subName = "The Emperor's Shield"},
         [69869] = {maxLevel = 92, minLevel = 92},

@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1251
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,388 NPCs, 19 objects
+- npc 69837 - Celestial Defender - updated
+  - NPC level added (9,999)
+
 0.2.1250
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,387 NPCs, 19 objects
 - npc 69562 - Nalak - updated
@@ -46,6 +51,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1241
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 271 NPCs, 9 objects
-
-0.2.1240
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 270 NPCs, 9 objects
