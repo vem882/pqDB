@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1250
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,387 NPCs, 19 objects
+- npc 69562 - Nalak - updated
+  - NPC title added (The Storm Lord)
+
 0.2.1249
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,386 NPCs, 19 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 130 NPCs, 12 objects
@@ -44,6 +49,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1240
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 270 NPCs, 9 objects
-
-0.2.1239
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 269 NPCs, 9 objects
