@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1259
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,393 NPCs, 23 objects
+- object 221547 - Fool's Cap - updated
+  - coordinates: 9 spawn points added in Timeless Isle
+
 0.2.1258
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 275 NPCs, 9 objects
 
@@ -55,6 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 130 NPCs, 12 objects
 - npc 71409 - Commander Zak'tar - updated
   - NPC title added (Ace of the Set'thik)
-
-0.2.1248
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 129 NPCs, 12 objects
