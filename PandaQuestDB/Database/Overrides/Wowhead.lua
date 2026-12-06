@@ -82930,6 +82930,7 @@ ns.Overrides.wowhead = {
             spawns = {[44] = {{60.6, 36.2}, {77.2, 66}, {77.4, 65.4}, {77.6, 65.2}, {77.6, 65.6}}},
             zoneID = 44,
         },
+        [43610] = {spawns = {[44] = {{77.4, 65.8}, {77.6, 65.4}, {77.6, 65.6}}}, zoneID = 44},
         [43728] = {spawns = {[44] = {{77.2, 65.8}, {77.4, 65.4}}}, zoneID = 44},
         [43744] = {
             spawns = {
@@ -85210,6 +85211,7 @@ ns.Overrides.wowhead = {
         [69600] = {subName = "Ranger General of the Silver Covenant"},
         [69613] = {maxLevel = 90, minLevel = 90},
         [69615] = {subName = "Alliance Assault Leader"},
+        [69616] = {maxLevel = 9999, minLevel = 9999, subName = "Leader of the Kirin Tor"},
         [69618] = {maxLevel = 90, minLevel = 90},
         [69619] = {maxLevel = 90, minLevel = 90},
         [69621] = {maxLevel = 90, minLevel = 90},
