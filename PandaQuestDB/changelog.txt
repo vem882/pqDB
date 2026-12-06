@@ -2,6 +2,34 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1268
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,431 NPCs, 25 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 278 NPCs, 9 objects
+- npc 68192 - Hatchling - updated
+  - NPC level added (92)
+- npc 68305 - Smash Hoofstomp - updated
+  - NPC level added (93)
+- npc 68606 - Zoe Mae - updated
+  - NPC title added (Keith Westin's Companion)
+- npc 68833 - Sky Marshal - updated
+  - NPC level added (90)
+- npc 69835 - Shan'ze Battlemaster - updated
+  - NPC level added (92)
+- npc 69964 - Kanrethad Ebonlocke - updated
+  - NPC title added (Leader of the Black Harvest)
+  - NPC level added (9,999)
+- npc 70145 - Thunderwing - updated
+  - NPC level added (90)
+- npc 70155 - Griftah - updated
+  - NPC title added (Amazing Amulets)
+- npc 70566 - Drunken Wingrider - updated
+  - NPC level added (90)
+- npc 73556 - Earthen Familiar - updated
+  - NPC level added (1)
+  - coordinates: 4 spawn points added in Stormwind City
+- npc 73829 - Skywisp Moth - updated
+  - NPC level added (1)
+
 0.2.1267
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,420 NPCs, 25 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 277 NPCs, 9 objects
@@ -98,7 +126,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 9 spawn points added in Timeless Isle
 
 0.2.1258
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 275 NPCs, 9 objects
-
-0.2.1257
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 275 NPCs, 9 objects
