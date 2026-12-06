@@ -85427,6 +85427,7 @@ ns.Overrides.wowhead = {
         [71363] = {maxLevel = 92, minLevel = 92, subName = "Aspect of Death"},
         [71404] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [71407] = {maxLevel = 93, minLevel = 93},
+        [71409] = {subName = "Ace of the Set'thik"},
         [71424] = {subName = "The Black Prince"},
         [71426] = {subName = "The Black Prince"},
         [71440] = {subName = "Heals nearby party members."},
