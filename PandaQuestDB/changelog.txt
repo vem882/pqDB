@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1270
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,443 NPCs, 25 objects
+- npc 68349 - Lushwater Crane - updated
+  - NPC level added (90)
+- npc 68652 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+- npc 70499 - Tyrannical Flaskataur, Esq. - updated
+  - NPC title added (Purveyor of PvP Pieces)
+- npc 73081 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+
 0.2.1269
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,439 NPCs, 25 objects
 - npc 69804 - Qi'nor Slave - updated
@@ -138,8 +149,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Undercity
 - object 177681 - Gordunni Dirt Mound - updated
   - coordinates: 29 spawn points added in Feralas
-
-0.2.1259
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,393 NPCs, 23 objects
-- object 221547 - Fool's Cap - updated
-  - coordinates: 9 spawn points added in Timeless Isle
