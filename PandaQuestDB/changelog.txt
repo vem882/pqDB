@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1260
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,393 NPCs, 25 objects
+- object 103774 - Standard Issue Tools - updated
+  - coordinates: 4 spawn points added in Undercity
+- object 177681 - Gordunni Dirt Mound - updated
+  - coordinates: 29 spawn points added in Feralas
+
 0.2.1259
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,393 NPCs, 23 objects
 - object 221547 - Fool's Cap - updated
@@ -54,9 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,387 NPCs, 19 objects
 - npc 69562 - Nalak - updated
   - NPC title added (The Storm Lord)
-
-0.2.1249
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,386 NPCs, 19 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 130 NPCs, 12 objects
-- npc 71409 - Commander Zak'tar - updated
-  - NPC title added (Ace of the Set'thik)
