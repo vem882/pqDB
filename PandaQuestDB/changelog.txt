@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1247
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,385 NPCs, 19 objects
+- npc 71052 - Kor'kron Motivator - updated
+  - NPC level added (90)
+
 0.2.1246
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,384 NPCs, 19 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 129 NPCs, 11 objects
@@ -44,10 +49,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,380 NPCs, 19 objects
 - npc 70775 - Horde Deckhand - updated
   - NPC level added (90)
-
-0.2.1236
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,379 NPCs, 19 objects
-- npc 10663 - Manaclaw - updated
-  - coordinates: 4 spawn points added in Winterspring
-- npc 10664 - Scryer - updated
-  - coordinates: 7 spawn points added in Winterspring
