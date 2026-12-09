@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1295
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 355 NPCs, 6 objects
+
 0.2.1294
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 354 NPCs, 6 objects
 
@@ -70,10 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Westfall
 - npc 52536 - Blood Guard Zar'shi - updated
   - coordinates: 2 spawn points added in Orgrimmar
-
-0.2.1284
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,617 NPCs, 86 objects
-- npc 23220 - Shivan Assassin - updated
-  - coordinates: 6 spawn points added in Blade's Edge Mountains
-- npc 73144 - Lucan Malory - updated
-  - NPC title added (Conquest Quartermaster)
