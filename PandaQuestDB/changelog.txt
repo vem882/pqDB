@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1282
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,614 NPCs, 86 objects
+- npc 50353 - Manas - updated
+  - coordinates: 2 spawn points added in Winterspring
+- npc 51014 - Terrapis - updated
+  - coordinates: 27 spawn points added in Elwynn Forest
+  - coordinates: 2 spawn points added in Duskwood
+- npc 70173 - Reef Octopus - updated
+  - NPC level added (90)
+
 0.2.1281
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,611 NPCs, 86 objects
 - npc 10943 - Decrepit Guardian - updated
@@ -677,25 +687,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - item type added
 - item 10690 - Empty Vial Labeled #4 - fixed
   - item type added
-
-0.2.1271
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,452 NPCs, 25 objects
-- npc 68046 - Silver Covenant Vanquisher - updated
-  - NPC level added (90)
-- npc 69591 - Lurker in the Night - updated
-  - NPC level added (92)
-- npc 70072 - Felhunter - updated
-  - NPC level added (92)
-- npc 70134 - Nest Guardian - updated
-  - NPC level added (92)
-- npc 70963 - Lieutenant Fizzel - updated
-  - NPC title added (Demolitionist)
-  - NPC level added (92)
-- npc 73527 - Flarecore Golem - updated
-  - NPC level added (90)
-- npc 73588 - Marshal Troteman - updated
-  - NPC level added (91)
-- npc 73592 - King Varian Wrynn - updated
-  - NPC title added (King of Stormwind)
-- npc 73817 - Smiling Jade - updated
-  - NPC title added (Double Lucky Noodles)
