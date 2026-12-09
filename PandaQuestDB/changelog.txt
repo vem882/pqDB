@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1276
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,602 NPCs, 85 objects
+- npc 32385 - Doris Chiltonius - updated
+  - coordinates: 5 spawn points added in Orgrimmar
+
 0.2.1275
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,601 NPCs, 85 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 155 NPCs, 9 objects
@@ -756,13 +761,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Collector)
 - npc 73217 - Trade Prince Gallywix - updated
   - NPC title added (Leader of the Bilgewater Cartel)
-
-0.2.1265
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,402 NPCs, 25 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 276 NPCs, 9 objects
-- npc 69827 - Shan'ze Shadowcaster - updated
-  - NPC level added (91)
-- npc 72569 - Corrupted Fragment - updated
-  - NPC level added (90)
-- npc 73213 - Lady Sylvanas Windrunner - updated
-  - NPC title added (Banshee Queen)
