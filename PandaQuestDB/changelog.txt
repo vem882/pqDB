@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1280
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,607 NPCs, 86 objects
+- object 218052 - Ritual Artifact - updated
+  - coordinates: 4 spawn points added in Isle of Thunder
+
 0.2.1279
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,607 NPCs, 85 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 346 NPCs, 6 objects
@@ -694,22 +699,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Purveyor of PvP Pieces)
 - npc 73081 - Garrosh Hellscream - updated
   - NPC title added (Warchief)
-
-0.2.1269
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,439 NPCs, 25 objects
-- npc 69804 - Qi'nor Slave - updated
-  - NPC level added (90)
-- npc 69833 - Shan'ze Warrior - updated
-  - NPC level added (91)
-- npc 70263 - Elder Pterrorwing - updated
-  - NPC level added (90)
-- npc 70720 - Kreeg O'Lalley - updated
-  - NPC level added (90)
-- npc 72538 - Tormentor Sipe - updated
-  - NPC level added (75)
-- npc 73593 - Taran Zhu - updated
-  - NPC title added (Lord of the Shado-Pan)
-- npc 73728 - Darkspear Vanguard - updated
-  - NPC level added (89)
-- npc 74020 - Welbiz Cheerwhistle - updated
-  - NPC title added (Raid Finder Vendor)
