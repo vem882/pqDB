@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1291
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 351 NPCs, 6 objects
+
 0.2.1290
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,629 NPCs, 86 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 350 NPCs, 6 objects
@@ -82,8 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Elwynn Forest
 - npc 50967 - Craw the Ravager - updated
   - coordinates: 1 spawn point added in Hillsbrad Foothills
-
-0.2.1280
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,607 NPCs, 86 objects
-- object 218052 - Ritual Artifact - updated
-  - coordinates: 4 spawn points added in Isle of Thunder
