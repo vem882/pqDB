@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1275
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,601 NPCs, 85 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 155 NPCs, 9 objects
+- database - WoW Forever: data from the PandaQuest portal: 482 quests
+- npc 50832 - The Night Yowler - updated
+  - coordinates: 5 spawn points added in Townlong Steppes
+
 0.2.1274
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,600 NPCs, 85 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 343 NPCs, 6 objects
@@ -759,18 +766,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 73213 - Lady Sylvanas Windrunner - updated
   - NPC title added (Banshee Queen)
-
-0.2.1264
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,399 NPCs, 25 objects
-- npc 68972 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-- npc 69535 - Kun-Lai Summit Flame Guardian - updated
-  - NPC level added (87)
-- npc 69742 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
-  - NPC level added (93)
-- npc 70033 - Nedris Smuggler - updated
-  - NPC title added (Jurassic Expedition)
-  - NPC level added (90)
-- npc 72157 - Hagrus - updated
-  - NPC title added (Reagents)
