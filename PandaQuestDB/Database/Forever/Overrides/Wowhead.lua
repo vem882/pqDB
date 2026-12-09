@@ -3991,7 +3991,6 @@ ns.Overrides.wowhead = {
         [81954] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [81955] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [81956] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [84197] = {objectivesText = {"Give Deliana your Magister's Crown and Magister's Robes."}},
         [84332] = {objectivesText = {"You find a small runestone at the bottom of the chest..."}},
         [84394] = {objectivesText = {"Thanks to your donations, the library is thriving. Please, take this."}},
         [84395] = {objectivesText = {"Have you brought something to add to our collection?"}},
@@ -4117,11 +4116,6 @@ ns.Overrides.wowhead = {
                     "Powers of shadow, and the damned. Perhaps after you've seen enough of the world, you " ..
                     "will come to understand this as I have. Here, take this. This was passed to me as I " ..
                     "am now passing it to you. Perhaps a taste of this power will change your perspective.",
-            },
-        },
-        [95818] = {
-            objectivesText = {
-                "Bring the requested materials to Rotgath Stonebeard near the Great Forge in Ironforge.",
             },
         },
         [96246] = {
