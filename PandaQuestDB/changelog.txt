@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1277
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,604 NPCs, 85 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 156 NPCs, 9 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 344 NPCs, 6 objects
+- npc 50364 - Ripfang - updated
+  - coordinates: 40 spawn points added in Valley of the Four Winds
+- npc 50747 - Tix - updated
+  - coordinates: 4 spawn points added in Silithus
+  - coordinates: 4 spawn points added in Ahn'Qiraj: The Fallen Kingdom
+
 0.2.1276
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,602 NPCs, 85 objects
 - npc 32385 - Doris Chiltonius - updated
@@ -732,32 +742,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 72100 - Lil' B - updated
   - NPC level added (25)
-
-0.2.1266
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,414 NPCs, 25 objects
-- npc 68226 - Daggin Windbeard - updated
-  - NPC title added (Flight Master)
-- npc 68428 - Delia Sunseeker - updated
-  - NPC title added (Reliquary)
-  - NPC level added (90)
-- npc 68543 - Personal Assistant - updated
-  - NPC title added (The Entourage)
-- npc 68810 - Dirk Roughly - updated
-  - NPC level added (90)
-- npc 68999 - Rivett Clutchpop - updated
-  - NPC level added (90)
-- npc 69581 - Sunreaver Lieutenant - updated
-  - NPC level added (90)
-- npc 69656 - Sunreaver Servant - updated
-  - NPC level added (90)
-- npc 70091 - Silver Covenant Captain - updated
-  - NPC level added (90)
-- npc 71003 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
-- npc 71393 - Mogu Shadow Ritualist - updated
-  - NPC level added (92)
-- npc 72007 - Master Kukuru - updated
-  - NPC title added (Collector)
-- npc 73217 - Trade Prince Gallywix - updated
-  - NPC title added (Leader of the Bilgewater Cartel)
