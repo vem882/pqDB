@@ -86366,6 +86366,7 @@ ns.Overrides.wowhead = {
         [73305] = {subName = "Timeless Artifacts"},
         [73306] = {subName = "Lost Treasures of Shaohao"},
         [73340] = {maxLevel = 85, minLevel = 85},
+        [73346] = {maxLevel = 90, minLevel = 90, subName = "Innkeeper"},
         [73348] = {subName = "The Timewalkers"},
         [73353] = {subName = "The Timewalkers"},
         [73386] = {maxLevel = 90, minLevel = 90},
