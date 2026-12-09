@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1290
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,629 NPCs, 86 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 350 NPCs, 6 objects
+- npc 34505 - Copperpot Goon - updated
+  - coordinates: 7 spawn points added in The Storm Peaks
+- npc 39647 - Zalazane - updated
+  - coordinates: 6 spawn points added in Durotar
+- npc 40069 - Horde Poacher - updated
+  - coordinates: 40 spawn points added in Feralas
+- npc 70240 - Shan'ze Celestial Shaper - updated
+  - NPC title added (Hand of Shan Bu)
+
 0.2.1289
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,625 NPCs, 86 objects
 - npc 41741 - Horde Infantry - updated
@@ -75,13 +87,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,607 NPCs, 86 objects
 - object 218052 - Ritual Artifact - updated
   - coordinates: 4 spawn points added in Isle of Thunder
-
-0.2.1279
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,607 NPCs, 85 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 346 NPCs, 6 objects
-- npc 26502 - Wisp of Ragnaros - updated
-  - coordinates: 1 spawn point added in Silverpine Forest
-  - coordinates: 1 spawn point added in Ashenvale
-  - coordinates: 1 spawn point added in Nagrand
-- npc 54110 - Malfurion Stormrage - updated
-  - coordinates: 9 spawn points added in Molten Front
