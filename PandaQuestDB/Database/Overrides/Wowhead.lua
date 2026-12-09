@@ -78591,6 +78591,12 @@ ns.Overrides.wowhead = {
             },
             zoneID = 3519,
         },
+        [23220] = {
+            spawns = {
+                [3522] = {{31.4, 46.4}, {31.4, 46.8}, {31.6, 46.4}, {31.8, 45.4}, {31.8, 46.6}, {32.2, 47.8}},
+            },
+            zoneID = 3522,
+        },
         [23230] = {
             spawns = {
                 [3522] = {
@@ -86329,6 +86335,7 @@ ns.Overrides.wowhead = {
         [73138] = {subName = "The Black Prince"},
         [73142] = {subName = "Conquest Quartermaster"},
         [73143] = {subName = "Honor Quartermaster"},
+        [73144] = {subName = "Conquest Quartermaster"},
         [73145] = {subName = "Glorious Conquest Quartermaster"},
         [73147] = {subName = "Glorious Conquest Quartermaster"},
         [73148] = {subName = "Conquest Quartermaster"},

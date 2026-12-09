@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1284
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,617 NPCs, 86 objects
+- npc 23220 - Shivan Assassin - updated
+  - coordinates: 6 spawn points added in Blade's Edge Mountains
+- npc 73144 - Lucan Malory - updated
+  - NPC title added (Conquest Quartermaster)
+
 0.2.1283
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,615 NPCs, 86 objects
 - npc 50946 - Hogzilla - updated
@@ -80,8 +87,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Dragonblight
 - npc 51824 - Hiri'watha Deathguard - updated
   - coordinates: 1 spawn point added in The Hinterlands
-
-0.2.1273
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,597 NPCs, 85 objects
-- npc 68884 - Place Bombs Here! - updated
-  - NPC level added (1)
