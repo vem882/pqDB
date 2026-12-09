@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1293
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,633 NPCs, 86 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 352 NPCs, 6 objects
+- npc 35611 - Magistrix Erembria - updated
+  - coordinates: 22 spawn points added in Undercity
+
 0.2.1292
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,632 NPCs, 86 objects
 - npc 50359 - Urgolax - updated
@@ -73,13 +79,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,615 NPCs, 86 objects
 - npc 50946 - Hogzilla - updated
   - coordinates: 4 spawn points added in Searing Gorge
-
-0.2.1282
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,614 NPCs, 86 objects
-- npc 50353 - Manas - updated
-  - coordinates: 2 spawn points added in Winterspring
-- npc 51014 - Terrapis - updated
-  - coordinates: 27 spawn points added in Elwynn Forest
-  - coordinates: 2 spawn points added in Duskwood
-- npc 70173 - Reef Octopus - updated
-  - NPC level added (90)
