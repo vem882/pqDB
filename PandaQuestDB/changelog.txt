@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1281
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,611 NPCs, 86 objects
+- npc 10943 - Decrepit Guardian - updated
+  - coordinates: 4 spawn points added in Western Plaguelands
+- npc 50739 - Needlefang - updated
+  - coordinates: 12 spawn points added in Dread Wastes
+- npc 50916 - Lamepaw the Whimperer - updated
+  - coordinates: 7 spawn points added in Elwynn Forest
+- npc 50967 - Craw the Ravager - updated
+  - coordinates: 1 spawn point added in Hillsbrad Foothills
+
 0.2.1280
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,607 NPCs, 86 objects
 - object 218052 - Ritual Artifact - updated
@@ -688,14 +699,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (King of Stormwind)
 - npc 73817 - Smiling Jade - updated
   - NPC title added (Double Lucky Noodles)
-
-0.2.1270
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,443 NPCs, 25 objects
-- npc 68349 - Lushwater Crane - updated
-  - NPC level added (90)
-- npc 68652 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-- npc 70499 - Tyrannical Flaskataur, Esq. - updated
-  - NPC title added (Purveyor of PvP Pieces)
-- npc 73081 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
