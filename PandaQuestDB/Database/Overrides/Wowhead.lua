@@ -82637,6 +82637,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1519,
         },
+        [39639] = {spawns = {[14] = {{68.4, 71.4}, {68.4, 71.6}, {68.8, 71.4}, {68.8, 71.6}}}, zoneID = 14},
         [39650] = {spawns = {[357] = {{62.2, 30}, {62.4, 29.4}}}, zoneID = 357},
         [39755] = {
             spawns = {
@@ -84434,6 +84435,7 @@ ns.Overrides.wowhead = {
         [50967] = {spawns = {[267] = {{51.8, 86.8}}}, zoneID = 267},
         [50993] = {spawns = {[618] = {{35.4, 48.4}, {35.4, 49.2}, {35.6, 48.8}}}, zoneID = 618},
         [50997] = {spawns = {[618] = {{62.4, 24.4}, {62.4, 24.6}, {62.6, 25.2}}}, zoneID = 618},
+        [50998] = {spawns = {[5841] = {{37.2, 49.6}, {39.8, 48.2}, {46.8, 47.6}}}, zoneID = 5841},
         [51000] = {
             spawns = {[3] = {{72, 27.2}, {72, 27.6}, {72, 28.8}, {72.6, 28}, {72.8, 26.6}}},
             zoneID = 3,
@@ -86160,6 +86162,7 @@ ns.Overrides.wowhead = {
         [71393] = {maxLevel = 92, minLevel = 92},
         [71404] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [71407] = {maxLevel = 93, minLevel = 93},
+        [71408] = {subName = "The Sullen Stone"},
         [71409] = {subName = "Ace of the Set'thik"},
         [71424] = {subName = "The Black Prince"},
         [71426] = {subName = "The Black Prince"},
