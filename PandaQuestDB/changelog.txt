@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1273
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,597 NPCs, 85 objects
+- npc 68884 - Place Bombs Here! - updated
+  - NPC level added (1)
+
 0.2.1272
 - database - rebuilt from Questie 12.19.0+v1.1.12 (was 12.18.0+v1.1.10)
 - database - Classic Era rebuilt from Questie 12.19.0+v1.1.12 (was 12.18.0+v1.1.10)
@@ -765,6 +770,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 137 NPCs, 12 objects
 - npc 70387 - Servant to the Klaxxi - updated
   - NPC level added (90)
-
-0.2.1262
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 135 NPCs, 12 objects
