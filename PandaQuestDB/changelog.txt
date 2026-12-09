@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1274
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,600 NPCs, 85 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 343 NPCs, 6 objects
+- npc 30458 - Disturbed Taunka Ancestor - updated
+  - coordinates: 4 spawn points added in The Storm Peaks
+- npc 37857 - The Lich King - updated
+  - coordinates: 2 spawn points added in Dragonblight
+- npc 51824 - Hiri'watha Deathguard - updated
+  - coordinates: 1 spawn point added in The Hinterlands
+
 0.2.1273
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,597 NPCs, 85 objects
 - npc 68884 - Place Bombs Here! - updated
@@ -764,9 +774,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 72157 - Hagrus - updated
   - NPC title added (Reagents)
-
-0.2.1263
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,394 NPCs, 25 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 137 NPCs, 12 objects
-- npc 70387 - Servant to the Klaxxi - updated
-  - NPC level added (90)
