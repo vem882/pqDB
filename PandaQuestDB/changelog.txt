@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1297
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,636 NPCs, 86 objects
+- npc 32159 - Doomguard Pillager - updated
+  - coordinates: 33 spawn points added in Undercity
+- npc 50328 - Fangor - updated
+  - coordinates: 4 spawn points added in Deathknell
+
 0.2.1296
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,634 NPCs, 86 objects
 - npc 71694 - Deactivated Electromagnet - updated
@@ -60,14 +67,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,623 NPCs, 86 objects
 - npc 11355 - Gurubashi Warrior - updated
   - coordinates: 10 spawn points added in Northern Stranglethorn
-
-0.2.1286
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,622 NPCs, 86 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 157 NPCs, 9 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 347 NPCs, 6 objects
-- npc 39639 - Restless Zombie - updated
-  - coordinates: 4 spawn points added in Durotar
-- npc 50998 - Stompy - updated
-  - coordinates: 3 spawn points added in Kun-Lai Summit
-- npc 71408 - Kun-Da - updated
-  - NPC title added (The Sullen Stone)
