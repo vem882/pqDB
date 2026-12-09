@@ -2,6 +2,613 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1272
+- database - rebuilt from Questie 12.19.0+v1.1.12 (was 12.18.0+v1.1.10)
+- database - Classic Era rebuilt from Questie 12.19.0+v1.1.12 (was 12.18.0+v1.1.10)
+- database - TBC Anniversary rebuilt from Questie 12.19.0+v1.1.12 (was 12.18.0+v1.1.10)
+- database - WoW Forever rebuilt from Questie 12.19.0+v1.1.12 (was 12.18.0+v1.1.10)
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,596 NPCs, 85 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 154 NPCs, 9 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 342 NPCs, 6 objects
+- database - WoW Forever: data from the PandaQuest portal: 598 quests
+- quest 611 - The Curse of the Tides - updated
+  - data rewritten, nothing a player sees changed
+- quest 747 - The Hunt Begins - updated
+  - next quest in the chain added
+- quest 2932 - Grim Message - updated
+  - items it needs: +1
+- quest 2933 - Venom Bottles - updated
+  - data rewritten, nothing a player sees changed
+- quest 2936 - The Spider God - updated
+  - objectives added
+  - coordinates: 1 exploration point removed in Tanaris
+- quest 3568 - Seeping Corruption - updated
+  - items it needs: +4
+- quest 7840 - Lard Lost His Lunch - updated
+  - data rewritten, nothing a player sees changed
+- quest 8963 - Components of Importance - updated
+  - next quest in the chain corrected
+- quest 8964 - Components of Importance - updated
+  - next quest in the chain corrected
+- quest 8965 - Components of Importance - updated
+  - next quest in the chain corrected
+- quest 8985 - More Components of Importance - updated
+  - next quest in the chain corrected
+- quest 8987 - More Components of Importance - updated
+  - next quest in the chain corrected
+  - exclusive quests: +1, -1
+- quest 8988 - More Components of Importance - updated
+  - next quest in the chain corrected
+  - exclusive quests: +1, -1
+- quest 11917 - Striking Back - updated
+  - special flags added
+- quest 11921 - More Torch Tossing - updated
+  - special flags added
+- quest 11924 - More Torch Catching - updated
+  - special flags added
+- quest 11925 - More Torch Catching - updated
+  - special flags added
+- quest 11926 - More Torch Tossing - updated
+  - special flags added
+- quest 11947 - Striking Back - updated
+  - special flags added
+- quest 11948 - Striking Back - updated
+  - special flags added
+- quest 11952 - Striking Back - updated
+  - special flags added
+- quest 11953 - Striking Back - updated
+  - special flags added
+- quest 11954 - Striking Back - updated
+  - special flags added
+- quest 12124 - Informing the Queen - updated
+  - data rewritten, nothing a player sees changed
+- quest 13418 - Preparations for War - updated
+  - data rewritten, nothing a player sees changed
+- quest 13419 - Preparations for War - updated
+  - data rewritten, nothing a player sees changed
+- quest 14256 - The Emerging Threat - updated
+  - data rewritten, nothing a player sees changed
+- quest 14284 - A Revenant's Vengeance - updated
+  - data rewritten, nothing a player sees changed
+- quest 24575 - Liberation Day - updated
+  - objectives corrected
+- quest 26261 - Question the Slaves - updated
+  - objectives corrected
+- npc 4709 - [Deprecated for 4.x]Zamek - updated
+  - patrol path removed
+- npc 7050 - Defias Drone - updated
+  - patrol path corrected
+- npc 8504 - Dark Iron Sentry - updated
+  - coordinates: 12 spawn points added in Searing Gorge
+- npc 9601 - Treant Spirit - updated
+  - coordinates: 13 spawn points added in Felwood
+- npc 10660 - Cobalt Broodling - updated
+  - coordinates: 20 spawn points added in Winterspring
+- npc 10945 - Davil Crokford - updated
+  - coordinates: 3 spawn points added in Eastern Plaguelands
+- npc 14527 - Simone the Inconspicuous - updated
+  - coordinates in Un'Goro Crater: 14 spawn points added, 6 refined, 14 removed
+- npc 14737 - Smith Slagtree - updated
+  - patrol path removed
+- npc 15663 - War Effort Volunteer - updated
+  - coordinates: 40 spawn points added in Ironforge
+- npc 16666 - Feledis - updated
+  - patrol path added
+- npc 17105 - Emissary Valustraa - updated
+  - NPC title removed (Mage Trainer)
+- npc 18482 - Empoor - updated
+  - patrol path corrected
+- npc 18686 - Doomsayer Jurim - updated
+  - patrol path corrected
+- npc 31651 - Lady Sylvanas Windrunner - updated
+  - coordinates: 3 spawn points added in Tirisfal Glades
+  - coordinates: 3 spawn points added in Undercity
+- npc 32362 - Evee Copperspring - updated
+  - coordinates: 2 spawn points added in Tanaris
+- npc 32383 - Sergeant Thunderhorn - updated
+  - coordinates: 6 spawn points added in Orgrimmar
+- npc 34486 - Awakened Ancient - updated
+  - coordinates: 5 spawn points added in Darkshore
+- npc 34528 - Tahu Sagewind - updated
+  - coordinates: 7 spawn points added in Thunder Bluff
+- npc 34717 - Crewman Pipewrench - updated
+  - coordinates: 40 spawn points added in The Barrens
+  - coordinates: 28 spawn points added in Mulgore
+  - coordinates: 16 spawn points added in Durotar
+  - coordinates: 8 spawn points added in Thunder Bluff
+  - coordinates: also changed in 1 more zone
+- npc 36761 - Sharpshiv's Parachute - updated
+  - coordinates: 1 spawn point added in Azshara
+- npc 37538 - Scourge Zombie - updated
+  - coordinates: 2 spawn points added in Isle of Quel'Danas
+- npc 37539 - Ghoul Invader - updated
+  - coordinates: 3 spawn points added in Isle of Quel'Danas
+- npc 37573 - Razormane Boar - updated
+  - coordinates: 24 spawn points added in Southern Barrens
+- npc 38869 - Sassy Hardwrench - updated
+  - coordinates: 31 spawn points added in The Lost Isles
+- npc 39755 - Irradiated Infantry - updated
+  - coordinates: 21 spawn points added in Dun Morogh
+- npc 40137 - Verinias - updated
+  - coordinates: 1 spawn point added in Feralas
+- npc 40696 - Stormwind Soldier - updated
+  - coordinates: 2 spawn points added in Kelp'thar Forest
+- npc 40795 - Ravenous Oceanic Broadhead - updated
+  - coordinates: 21 spawn points added in Shimmering Expanse
+- npc 41336 - Illusionary Trickster - updated
+  - coordinates: 40 spawn points added in Desolace
+- npc 41738 - Krom'gar Caravan Hauler - updated
+  - coordinates: 10 spawn points added in Ashenvale
+  - coordinates: 1 spawn point added in Stonetalon Mountains
+- npc 42670 - Naz'jar Honor Guard - updated
+  - coordinates: 2 spawn points added in Abyssal Depths
+- npc 42765 - Captain Taylor - updated
+  - coordinates: 40 spawn points added in Abyssal Depths
+- npc 43680 - Grim Totem - updated
+  - coordinates: 4 spawn points added in Wetlands
+  - coordinates: 3 spawn points added in Mulgore
+- npc 43690 - Auctioneer Hesse - updated
+  - coordinates: 2 spawn points added in Stormwind City
+- npc 43935 - Stormwind Soldier - updated
+  - coordinates: 40 spawn points added in Abyssal Depths
+- npc 48966 - Flamescale Hatchling - updated
+  - coordinates: 7 spawn points added in Burning Steppes
+- npc 49255 - Ramkahen Ranger - updated
+  - coordinates: 7 spawn points added in Uldum
+- npc 49426 - Deathguard Darnell - updated
+  - coordinates: 2 spawn points added in Deathknell
+- npc 50332 - Darkplume - updated
+  - coordinates: 21 spawn points added in Kun-Lai Summit
+- npc 50333 - Featherfall - updated
+  - coordinates: 36 spawn points added in Townlong Steppes
+- npc 50355 - Sele'na - updated
+  - coordinates: 7 spawn points added in Townlong Steppes
+- npc 50734 - Siltriss - updated
+  - coordinates: 28 spawn points added in Townlong Steppes
+- npc 50752 - Tarantis - updated
+  - coordinates: 14 spawn points added in Elwynn Forest
+- npc 50782 - Brightcloud - updated
+  - coordinates: 2 spawn points added in The Jade Forest
+- npc 50783 - The Seeder - updated
+  - coordinates: 40 spawn points added in Valley of the Four Winds
+- npc 50807 - Catal - updated
+  - coordinates: 10 spawn points added in Burning Steppes
+- npc 50810 - Favored of Isiset - updated
+  - coordinates: 16 spawn points added in Burning Steppes
+- npc 50819 - Iceclaw - updated
+  - coordinates: 2 spawn points added in Winterspring
+- npc 50840 - Felmaw - updated
+  - coordinates: 23 spawn points added in Vale of Eternal Blossoms
+  - coordinates: 3 spawn points added in Valley of the Four Winds
+- npc 50922 - Warg - updated
+  - coordinates: 8 spawn points added in Western Plaguelands
+- npc 50958 - Okk the Grasper - updated
+  - coordinates: 11 spawn points added in Vale of Eternal Blossoms
+- npc 51007 - Serkett - updated
+  - coordinates: 6 spawn points added in Badlands
+- npc 51847 - Mudsprocket Bruiser - updated
+  - coordinates: 1 spawn point added in Dustwallow Marsh
+- npc 51856 - Una'fe Watcher - updated
+  - coordinates: 1 spawn point added in Southern Barrens
+- npc 51888 - New Agamand Deathguard - updated
+  - coordinates: 1 spawn point added in Howling Fjord
+- npc 52537 - Knight-Lieutenant T'Maire Sydes - updated
+  - coordinates: 1 spawn point added in Stormwind City
+- npc 53286 - Valstann Staghelm - updated
+  - coordinates: 3 spawn points added in Moonglade
+- npc 53291 - Istaria - updated
+  - coordinates: 2 spawn points added in Ashenvale
+- npc 56050 - Brendon Paulson - updated
+  - coordinates: 7 spawn points added in Darkmoon Island
+- npc 57767 - Wrathion - updated
+  - coordinates: 3 spawn points added in Hillsbrad Foothills
+- npc 62821 - Mystic Birdhat - updated
+  - coordinates: 33 spawn points added in Ironforge
+  - coordinates: 28 spawn points added in Dalaran -
+  - coordinates: 22 spawn points added in Undercity
+  - coordinates: 22 spawn points added in The Veiled Stair
+  - coordinates: also changed in 8 more zones
+- npc 63130 - Paleblade Flesheater - updated
+  - coordinates: 16 spawn points added in Vale of Eternal Blossoms
+- npc 64187 - Cornered Villager - updated
+  - coordinates: 25 spawn points added in Vale of Eternal Blossoms
+- npc 65325 - Puntable Marmot - updated
+  - coordinates: 21 spawn points added in Valley of the Four Winds
+  - coordinates: 18 spawn points added in Vale of Eternal Blossoms
+  - coordinates: 14 spawn points added in Kun-Lai Summit
+  - coordinates: 13 spawn points added in Krasarang Wilds
+  - coordinates: also changed in 4 more zones
+- npc 65411 - Sharpened Tuskarr Spear - updated
+  - coordinates: 15 spawn points added in Krasarang Wilds
+  - coordinates: 8 spawn points added in Kun-Lai Summit
+  - coordinates: 4 spawn points added in The Jade Forest
+  - coordinates: 2 spawn points added in Valley of the Four Winds
+  - coordinates: also changed in 1 more zone
+- npc 66598 - Origami Crane - updated
+  - coordinates: 2 spawn points added in Stormwind City
+  - coordinates: 2 spawn points added in Orgrimmar
+  - coordinates: 1 spawn point added in Valley of the Four Winds
+  - coordinates: 1 spawn point added in Krasarang Wilds
+- npc 67805 - Dominance Knight - updated
+  - data rewritten, nothing a player sees changed
+- npc 68014 - Fenix Hexwrench - updated
+  - NPC title added (Bodyguard)
+  - NPC level added (90)
+- npc 68063 - Dwarf Laborer - updated
+  - NPC level added (85)
+- npc 68095 - Obelisk of Deception - updated
+  - NPC level added (90)
+- npc 68096 - Ashtongue Primalist - updated
+  - NPC level added (90)
+- npc 68139 - Suffering Soul Fragment - updated
+  - NPC level added (90)
+- npc 68173 - Freed Imp - updated
+  - NPC level added (90)
+- npc 68243 - Pandaren Laborer - updated
+  - NPC level added (85)
+- npc 68247 - Pandaren Laborer - updated
+  - NPC level added (85)
+- npc 68335 - Fanlyr Silverthorn - updated
+  - NPC level added (90)
+- npc 68363 - Quackenbush - updated
+  - NPC title added (Bizmo's Brawlpub Quartermaster)
+- npc 68377 - Leona Earthwind - updated
+  - NPC level added (92)
+- npc 68420 - Fallsong Laborer - updated
+  - NPC level added (85)
+- npc 68477 - Kor'kron Sentry - updated
+  - NPC level added (90)
+- npc 68549 - Light Watcher - updated
+  - NPC title added (Follower of Skiggit)
+- npc 68739 - Kor'kron Elite - updated
+  - NPC level added (91)
+- npc 68767 - Skizz Skuzzjock - updated
+  - NPC title added (Statistics)
+  - NPC level added (90)
+- npc 68829 - Skyfire Engineer - updated
+  - NPC level added (90)
+- npc 68835 - Sully "The Pickle" McLeary - updated
+  - NPC title added (SI:7)
+- npc 68847 - Shieldwall Footman - updated
+  - NPC level added (90)
+- npc 68870 - Mishka - updated
+  - NPC level added (90)
+- npc 68902 - Sunny - updated
+  - NPC level added (90)
+- npc 68967 - Kor'kron Bodyguard - updated
+  - NPC level added (90)
+- npc 68989 - Beastblast Babblesnaff - updated
+  - NPC title added (Stable Master)
+- npc 69044 - Explosive Sheep - updated
+  - NPC level added (90)
+- npc 69232 - Ball Lightning - updated
+  - NPC level added (92)
+- npc 69323 - Tiny Tayger - updated
+  - NPC title added (Legacy Arena Weapons)
+- npc 69505 - Sentry Totem - updated
+  - NPC level added (90)
+- npc 69550 - Valley of the Four Winds Flame Guardian - updated
+  - NPC level added (86)
+- npc 69599 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+- npc 69617 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+- npc 69624 - Silver Covenant Spellbow - updated
+  - NPC level added (90)
+- npc 69803 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+- npc 69977 - Blood Guard Zar'shi - updated
+  - NPC title added (Honor Quartermaster)
+- npc 69980 - Evee Copperspring - updated
+  - NPC title added (Conquest Quartermaster)
+  - NPC level added (70)
+- npc 69981 - Hayden Christophen - updated
+  - NPC title added (Honor Quartermaster)
+  - NPC level added (91)
+- npc 70003 - Molthor - updated
+  - NPC title added (The Gatekeeper)
+- npc 70040 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+  - NPC level added (9,999)
+- npc 70041 - Vereesa Windrunner - updated
+  - NPC title added (Ranger General of the Silver...)
+  - NPC level added (9,999)
+- npc 70071 - Wild Imp - updated
+  - NPC level added (91)
+- npc 70092 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+  - NPC level added (9,999)
+- npc 70210 - Uda the Beast - updated
+  - NPC level added (90)
+- npc 70229 - Flaming Head - updated
+  - NPC title added (Head of Megaera)
+- npc 70231 - Silver Covenant Hippogryph - updated
+  - NPC level added (90)
+- npc 70262 - Silver Covenant Ranger - updated
+  - NPC level added (90)
+- npc 70371 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+- npc 70461 - Milly Greenfield - updated
+  - NPC title added (Assistant Seed Counter)
+- npc 70618 - The Golden Ram of Nahom - updated
+  - NPC level added (93)
+- npc 70656 - Nibbleh - updated
+  - NPC level added (93)
+- npc 70682 - Thunderhoof Supply Kodo - updated
+  - NPC title added (Big Blossom Mine)
+  - NPC level added (89)
+- npc 70799 - King Varian Wrynn - updated
+  - NPC title added (King of Stormwind)
+- npc 71025 - High Overseer Bloodmane - updated
+  - NPC title added (Horde Logistics Officer)
+- npc 71048 - Ionized Water - updated
+  - NPC level added (92)
+- npc 71057 - Sully "The Pickle" McLeary - updated
+  - NPC title added (SI:7)
+- npc 71142 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+- npc 71167 - Transport Cannon - updated
+  - NPC level added (90)
+- npc 71226 - Ravika - updated
+  - NPC title added (Darkspear Rebellion Quarterma...)
+  - NPC level added (90)
+- npc 71248 - Speegle Blasttorch - updated
+  - NPC title added (Hired Mercenary)
+- npc 71251 - Hoff Greasegun - updated
+  - NPC title added (Hired Mercenary)
+- npc 71304 - Iris Moondreamer - updated
+  - NPC title added (Quartermaster)
+- npc 71353 - Viletongue Decimator - updated
+  - NPC level added (91)
+- npc 71482 - Embodied Desperation - updated
+  - NPC level added (92)
+- npc 71492 - Maragor - updated
+  - NPC title added (Guardian of the Golden Doors)
+  - NPC level added (91)
+- npc 71516 - Kor'kron Ironblade - updated
+  - NPC level added (92)
+- npc 71519 - Kor'kron Warshaman - updated
+  - NPC level added (92)
+- npc 71752 - Activated Laser Turret - updated
+  - NPC level added (91)
+- npc 71788 - Crawler Mine - updated
+  - NPC level added (91)
+- npc 72249 - Galakras - updated
+  - NPC title added (The Last Brood of Galakrond)
+- npc 72316 - Scout Igor Corti - updated
+  - NPC title added (The Lion's Eye)
+- npc 72410 - Nogg - updated
+  - NPC title added (Apprentice Engineer)
+- npc 72619 - Earthbreaker Haromm - updated
+  - NPC level added (9,999)
+- npc 72819 - Brave Chuata - updated
+  - NPC title added (Siege of Orgrimmar Quartermaster)
+- npc 73001 - Ling of the Six Pools - updated
+  - NPC level added (92)
+- npc 73048 - Haohan Mudclaw - updated
+  - NPC level added (86)
+- npc 73167 - Huolon - updated
+  - NPC title added (The Black Wind)
+- npc 73190 - Necrolord Sipe - updated
+  - NPC title added (Combatant Mount Quartermaster)
+- npc 73481 - Weaver Belmaril - updated
+  - NPC title added (The Timewalkers)
+- npc 73498 - Watcher Barador - updated
+  - NPC title added (The Timewalkers)
+- npc 73513 - Watcher Zor'ka - updated
+  - NPC title added (The Timewalkers)
+- npc 73558 - King Varian Wrynn - updated
+  - NPC title added (King of Stormwind)
+  - NPC level added (9,999)
+- npc 73585 - Mishka - updated
+  - NPC title added (Combat Reagents)
+- npc 73724 - Zu Yin - updated
+  - NPC title added (The Flaming Fist)
+- npc 73837 - Pierre - updated
+  - NPC title added (Emily Cole's Companion)
+  - NPC level added (1)
+- npc 73860 - Darkspear Engineer - updated
+  - NPC level added (90)
+- npc 73868 - War Raptor - updated
+  - NPC level added (90)
+- npc 73910 - Vereesa Windrunner - updated
+  - NPC title added (Ranger General of the Silver...)
+- object 142702 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142703 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142704 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142705 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142706 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142707 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142708 - Venom Bottle - updated
+  - coordinates: 1 spawn point refined in The Hinterlands (moved up to 0.1% of the map)
+- object 142709 - Venom Bottle - updated
+  - coordinates: 1 spawn point added in The Hinterlands
+- object 142710 - Venom Bottle - updated
+  - coordinates: 1 spawn point added in The Hinterlands
+- object 142711 - Venom Bottle - updated
+  - coordinates: 1 spawn point added in The Hinterlands
+- object 142712 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142713 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 142714 - Venom Bottle - updated
+  - data rewritten, nothing a player sees changed
+- object 181574 - Glowing Crystal - updated
+  - coordinates: 23 spawn points added in Hellfire Peninsula
+- object 186887 - Large Jack-o'-Lantern - updated
+  - coordinates: 2 spawn points added in Dun Morogh
+  - coordinates: 2 spawn points added in Elwynn Forest
+  - coordinates: 2 spawn points added in Durotar
+  - coordinates: 2 spawn points added in Eversong Woods
+  - coordinates: also changed in 2 more zones
+- object 202655 - Troll Archaeology Find - updated
+  - coordinates: 40 spawn points added in Northern Stranglethorn
+  - coordinates: 40 spawn points added in The Hinterlands
+  - coordinates: 40 spawn points added in Zul'Drak
+  - coordinates: 40 spawn points added in Tanaris
+  - coordinates: also changed in 5 more zones
+- object 203071 - Night Elf Archaeology Find - updated
+  - coordinates: 40 spawn points added in Azshara
+  - coordinates: 40 spawn points added in Ashenvale
+  - coordinates: 40 spawn points added in Feralas
+  - coordinates: 40 spawn points added in Felwood
+  - coordinates: also changed in 8 more zones
+- object 203078 - Nerubian Archaeology Find - updated
+  - coordinates: 25 spawn points added in Borean Tundra
+  - coordinates: 23 spawn points added in Eastern Plaguelands
+  - coordinates: 23 spawn points added in Icecrown
+  - coordinates: 13 spawn points added in Zul'Drak
+  - coordinates: also changed in 1 more zone
+- object 204282 - Dwarf Archaeology Find - updated
+  - coordinates: 40 spawn points added in Badlands
+  - coordinates: 40 spawn points added in Wetlands
+  - coordinates: 40 spawn points added in Burning Steppes
+  - coordinates: 37 spawn points added in Searing Gorge
+  - coordinates: also changed in 6 more zones
+- object 206836 - Fossil Archaeology Find - updated
+  - coordinates: 40 spawn points added in Blasted Lands
+  - coordinates: 40 spawn points added in Western Plaguelands
+  - coordinates: 40 spawn points added in Tanaris
+  - coordinates: 40 spawn points added in Un'Goro Crater
+  - coordinates: also changed in 8 more zones
+- object 207188 - Draenei Archaeology Find - updated
+  - coordinates: 40 spawn points added in Terokkar Forest
+  - coordinates: 40 spawn points added in Shadowmoon Valley
+  - coordinates: 24 spawn points added in Zangarmarsh
+  - coordinates: 18 spawn points added in Hellfire Peninsula
+  - coordinates: also changed in 2 more zones
+- object 207190 - Tol'vir Archaeology Find - updated
+  - coordinates: 40 spawn points added in Uldum
+- object 207383 - Deep Amethyst Crystal Chunk - updated
+  - coordinates: 6 spawn points added in Deepholm
+- object 207384 - Deep Garnet Crystal Chunk - updated
+  - coordinates: 4 spawn points added in Deepholm
+- object 207477 - Silverbound Treasure Chest - updated
+  - coordinates: 5 spawn points added in Winterspring
+- object 207507 - Dark Iron Treasure Chest - updated
+  - coordinates: 6 spawn points added in Molten Front
+- object 213463 - Mistfall Water Bucket - updated
+  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
+- object 213960 - Yaungol Fire Carrier - updated
+  - coordinates: 2 spawn points added in Townlong Steppes
+- object 213964 - Malik's Stalwart Spear - updated
+  - coordinates: 1 spawn point added in Dread Wastes
+- object 213966 - Amber Encased Necklace - updated
+  - coordinates: 1 spawn point added in Dread Wastes
+- object 213968 - Swarming Cleaver of Ka'roz - updated
+  - coordinates: 1 spawn point added in Dread Wastes
+- object 213969 - Dissector's Staff of Mutation - updated
+  - coordinates: 1 spawn point added in Dread Wastes
+- object 214175 - Bag of Wu Kao Supplies - updated
+  - coordinates: 1 spawn point added in Townlong Steppes
+- object 214862 - Hatchling Poop - updated
+  - coordinates: 29 spawn points added in The Jade Forest
+- object 214863 - Hatchling Poop - updated
+  - coordinates: 24 spawn points added in The Jade Forest
+- object 216610 - Krasari Iron - updated
+  - coordinates: 36 spawn points added in A Little Patience
+- object 216620 - Jungle Hops - updated
+  - coordinates: 32 spawn points added in A Little Patience
+- object 216716 - Energized Iron Ore Chunk - updated
+  - coordinates: 18 spawn points added in Krasarang Wilds
+- object 218050 - Ritual Artifact - updated
+  - coordinates: 3 spawn points added in Isle of Thunder
+- object 218197 - Heavy Explosives - updated
+  - coordinates: 2 spawn points added in Isle of Thunder
+- object 220901 - Gleaming Treasure Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 220902 - Rope-Bound Treasure Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 220986 - Blackguard's Jetsam - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 220994 - Timeless Chest - updated
+  - coordinates: 4 spawn points added in Timeless Isle
+- object 220995 - Timeless Chest - updated
+  - coordinates: 3 spawn points added in Timeless Isle
+- object 220996 - Timeless Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 220998 - Timeless Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 221001 - Timeless Chest - updated
+  - coordinates: 3 spawn points added in Timeless Isle
+- object 221004 - Timeless Chest - updated
+  - coordinates: 3 spawn points added in Timeless Isle
+- object 221005 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 221006 - Timeless Chest - updated
+  - coordinates: 3 spawn points added in Timeless Isle
+- object 221007 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 221008 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 221014 - Timeless Chest - updated
+  - coordinates: 3 spawn points added in Timeless Isle
+- object 221015 - Timeless Chest - updated
+  - coordinates: 5 spawn points added in Timeless Isle
+- object 221016 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 221018 - Timeless Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 221020 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 221024 - Timeless Chest - updated
+  - coordinates: 4 spawn points added in Timeless Isle
+- object 221539 - Rich Ghost Iron Deposit - updated
+  - coordinates: 40 spawn points added in Timeless Isle
+- object 221542 - Green Tea Leaf - updated
+  - coordinates: 22 spawn points added in Timeless Isle
+- object 221543 - Rain Poppy - updated
+  - coordinates: 30 spawn points added in Timeless Isle
+- object 221544 - Silkweed - updated
+  - coordinates: 12 spawn points added in Timeless Isle
+- object 221670 - Moss-Covered Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 221671 - Sturdy Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 222685 - Crane Nest - updated
+  - coordinates: 35 spawn points added in Timeless Isle
+- object 222687 - Ordon Supplies - updated
+  - coordinates: 37 spawn points added in Timeless Isle
+- object 223086 - Moss-Covered Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 223087 - Moss-Covered Chest - updated
+  - coordinates: 3 spawn points added in Timeless Isle
+- object 223091 - Moss-Covered Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 223092 - Moss-Covered Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- object 223106 - Moss-Covered Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 223112 - Moss-Covered Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+- object 223116 - Sturdy Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+- item 10663 - Essence of Hakkar - updated
+  - dropped by NPCs: +1, -1
+- quest 7141 - The Battle of Alterac - fixed
+  - objectives added
+  - coordinates: 1 exploration point removed in Alterac Valley
+- quest 7142 - The Battle for Alterac - fixed
+  - objectives added
+  - coordinates: 1 exploration point removed in Alterac Valley
+- item 9319 - Nimboya's Laden Pike - fixed
+  - item type added
+- item 10687 - Empty Vial Labeled #1 - fixed
+  - item type added
+- item 10688 - Empty Vial Labeled #2 - fixed
+  - item type added
+- item 10689 - Empty Vial Labeled #3 - fixed
+  - item type added
+- item 10690 - Empty Vial Labeled #4 - fixed
+  - item type added
+
 0.2.1271
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,452 NPCs, 25 objects
 - npc 68046 - Silver Covenant Vanquisher - updated
@@ -161,6 +768,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1262
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 135 NPCs, 12 objects
-
-0.2.1261
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 134 NPCs, 12 objects

@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.18.0+v1.1.10 (MoP database + corrections from QuestieDB 1.1.10). DO NOT EDIT.
--- Built: 2026-12-03T00:06:44Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.19.0+v1.1.12 (MoP database + corrections from QuestieDB 1.1.12). DO NOT EDIT.
+-- Built: 2026-12-09T14:11:41Z. Schema version 1.
 -- Format: ns.Data.objects is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- objectKeys schema (7 fields). Load with loadstring(ns.Data.objects)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -3015,19 +3015,19 @@ ns.Data.objects = [=[return {
 [142696] = {"Matrix Punchograph 3005-D",nil,nil,{[721]={{-1,-1}}},721},
 [142698] = {"Witherbark Village",nil,nil,{[47]={{72.92,53.23},{45.89,39.6},{31.89,57.99}}},47},
 [142700] = {"Witherbark Village Spell Focus 02",nil,nil,{[47]={{31.91,58.39},{23.46,58.24}}},47},
-[142702] = {"Venom Bottle",nil,nil,{[47]={{23.54,58.8}}},47},
-[142703] = {"Venom Bottle",nil,nil,{[47]={{23.21,58.65}}},47},
-[142704] = {"Venom Bottle",nil,nil,{[47]={{23.22,58.64}}},47},
-[142705] = {"Venom Bottle",nil,nil,{[47]={{23.54,58.85}}},47},
-[142706] = {"Venom Bottle",nil,nil,{[47]={{23.53,58.85}}},47},
-[142707] = {"Venom Bottle",nil,nil,{[47]={{23.21,58.65}}},47},
-[142708] = {"Venom Bottle",nil,nil,nil,0},
-[142709] = {"Venom Bottle",nil,nil,nil,0},
-[142710] = {"Venom Bottle",nil,nil,nil,0},
-[142711] = {"Venom Bottle",nil,nil,nil,0},
-[142712] = {"Venom Bottle",nil,nil,{[47]={{31.55,57.76}}},47},
-[142713] = {"Venom Bottle",nil,nil,{[47]={{23,57.71}}},47},
-[142714] = {"Venom Bottle",nil,nil,{[47]={{22.99,57.73}}},47},
+[142702] = {"Venom Bottle",{},nil,{[47]={{23.54,58.8}}},47},
+[142703] = {"Venom Bottle",{},nil,{[47]={{23.21,58.65}}},47},
+[142704] = {"Venom Bottle",{},nil,{[47]={{23.22,58.64}}},47},
+[142705] = {"Venom Bottle",{},nil,{[47]={{23.54,58.85}}},47},
+[142706] = {"Venom Bottle",{},nil,{[47]={{23.53,58.85}}},47},
+[142707] = {"Venom Bottle",{},nil,{[47]={{23.21,58.65}}},47},
+[142708] = {"Venom Bottle",{},nil,{[47]={{31.55,57.69}}},47},
+[142709] = {"Venom Bottle",{},nil,{[47]={{31.53,57.72}}},47},
+[142710] = {"Venom Bottle",{},nil,{[47]={{31.55,57.73}}},47},
+[142711] = {"Venom Bottle",{},nil,{[47]={{31.57,57.79}}},47},
+[142712] = {"Venom Bottle",{},nil,{[47]={{31.55,57.76}}},47},
+[142713] = {"Venom Bottle",{},nil,{[47]={{23,57.71}}},47},
+[142714] = {"Venom Bottle",{},nil,{[47]={{22.99,57.73}}},47},
 [142715] = {"Tablet of Theka",nil,nil,{[1176]={{-1,-1}}},1176},
 [142716] = {"Shadra'Alor Altar",nil,nil,{[47]={{34.19,72.81}}},47},
 [142837] = {"Campfire",nil,nil,{[51]={{62.41,61.83}}},51},

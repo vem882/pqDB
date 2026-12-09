@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.18.0+v1.1.10 (MoP database + corrections from QuestieDB 1.1.10). DO NOT EDIT.
--- Built: 2026-12-03T00:06:44Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.19.0+v1.1.12 (MoP database + corrections from QuestieDB 1.1.12). DO NOT EDIT.
+-- Built: 2026-12-09T14:11:41Z. Schema version 1.
 -- Format: ns.Data.items is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- itemKeys schema (16 fields). Load with loadstring(ns.Data.items)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -7099,7 +7099,7 @@ ns.Data.items = [=[return {
 [9316] = {"Prismatic Punch Card",nil,{142696},nil,nil,nil,2048,nil,1,0,0,12,0},
 [9317] = {"Red, White and Blue Firework",nil,nil,nil,nil,nil,nil,nil,20,0,0,0,8,{8116,8117,8118,8121,8122,55278}},
 [9318] = {"Red Firework",nil,nil,nil,nil,nil,nil,nil,20,0,0,0,8,{8116,8117,8118,8121,8122,15011,15012,55278}},
-[9319] = {"Nimboya's Laden Pike",nil,nil,nil,nil,nil,1088,nil,1,0,0,0,0},
+[9319] = {"Nimboya's Laden Pike",nil,nil,nil,nil,nil,1088,nil,1,0,0,12,0},
 [9320] = {"Witherbark Skull",{2649,2650,2651,2652,2653,2654,17235},nil,nil,nil,nil,nil,nil,1,0,0,12,0},
 [9321] = {"Venom Bottle",nil,nil,nil,nil,nil,nil,nil,1,0,0,12,0},
 [9322] = {"Undamaged Venom Sac",{2686},nil,nil,nil,nil,67584,nil,1,0,0,12,0},
@@ -8197,7 +8197,7 @@ ns.Data.items = [=[return {
 [10660] = {"First Mosh'aru Tablet",{7272},nil,nil,nil,nil,2048,nil,1,0,0,12,0},
 [10661] = {"Second Mosh'aru Tablet",{7795},nil,nil,nil,nil,2048,nil,1,0,0,12,0},
 [10662] = {"Filled Egg of Hakkar",nil,nil,nil,nil,nil,64,nil,50,0,0,12,0},
-[10663] = {"Essence of Hakkar",{8440},nil,nil,nil,nil,3136,nil,1,0,0,12,0},
+[10663] = {"Essence of Hakkar",{8443},nil,nil,nil,nil,3136,nil,1,0,0,12,0},
 [10664] = {"A Note to Magus Rimtori",nil,nil,nil,nil,nil,nil,nil,45,45,0,12,0},
 [10678] = {"Magatha's Note",nil,nil,nil,nil,nil,nil,nil,0,1,0,12,0},
 [10679] = {"Andron's Note",nil,nil,nil,nil,nil,nil,nil,0,1,0,12,0},
@@ -8208,10 +8208,10 @@ ns.Data.items = [=[return {
 [10684] = {"Colossal Parachute",nil,nil,nil,nil,nil,65536,nil,25,0,0,0,0,{7772}},
 [10685] = {"Monster - Mace2H, Kazon's Maul",nil,nil,nil,nil,nil,nil,nil,1,1,0,2,5},
 [10686] = {"Aegis of Battle",nil,nil,nil,nil,{2938},nil,nil,55,0,0,4,6},
-[10687] = {"Empty Vial Labeled #1",nil,nil,{10695},nil,nil,64,nil,1,0,0,0,0},
-[10688] = {"Empty Vial Labeled #2",nil,nil,{10695},nil,nil,64,nil,1,0,0,0,0},
-[10689] = {"Empty Vial Labeled #3",nil,nil,{10695},nil,nil,64,nil,1,0,0,0,0},
-[10690] = {"Empty Vial Labeled #4",nil,nil,{10695},nil,nil,64,nil,1,0,0,0,0},
+[10687] = {"Empty Vial Labeled #1",nil,nil,{10695},nil,nil,64,nil,1,0,0,12,0},
+[10688] = {"Empty Vial Labeled #2",nil,nil,{10695},nil,nil,64,nil,1,0,0,12,0},
+[10689] = {"Empty Vial Labeled #3",nil,nil,{10695},nil,nil,64,nil,1,0,0,12,0},
+[10690] = {"Empty Vial Labeled #4",nil,nil,{10695},nil,nil,64,nil,1,0,0,12,0},
 [10691] = {"Filled Vial Labeled #1",{},{152598},nil,nil,nil,nil,nil,1,0,0,12,0,nil,{3568}},
 [10692] = {"Filled Vial Labeled #2",{},{152604},nil,nil,nil,nil,nil,1,0,0,12,0,nil,{3568}},
 [10693] = {"Filled Vial Labeled #3",{},{152605},nil,nil,nil,nil,nil,1,0,0,12,0,nil,{3568}},
