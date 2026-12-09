@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1292
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,632 NPCs, 86 objects
+- npc 50359 - Urgolax - updated
+  - coordinates: 22 spawn points added in Vale of Eternal Blossoms
+- npc 50942 - Snoot the Rooter - updated
+  - coordinates: 11 spawn points added in Elwynn Forest
+- npc 69000 - Shademaster Kiryn - updated
+  - NPC level added (90)
+
 0.2.1291
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 351 NPCs, 6 objects
 
@@ -74,14 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Duskwood
 - npc 70173 - Reef Octopus - updated
   - NPC level added (90)
-
-0.2.1281
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,611 NPCs, 86 objects
-- npc 10943 - Decrepit Guardian - updated
-  - coordinates: 4 spawn points added in Western Plaguelands
-- npc 50739 - Needlefang - updated
-  - coordinates: 12 spawn points added in Dread Wastes
-- npc 50916 - Lamepaw the Whimperer - updated
-  - coordinates: 7 spawn points added in Elwynn Forest
-- npc 50967 - Craw the Ravager - updated
-  - coordinates: 1 spawn point added in Hillsbrad Foothills
