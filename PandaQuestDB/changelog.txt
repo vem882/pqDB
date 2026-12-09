@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1285
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,619 NPCs, 86 objects
+- npc 42683 - Banner of the Brotherhood - updated
+  - coordinates: 1 spawn point added in Westfall
+- npc 52536 - Blood Guard Zar'shi - updated
+  - coordinates: 2 spawn points added in Orgrimmar
+
 0.2.1284
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,617 NPCs, 86 objects
 - npc 23220 - Shivan Assassin - updated
@@ -77,13 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - WoW Forever: data from the PandaQuest portal: 482 quests
 - npc 50832 - The Night Yowler - updated
   - coordinates: 5 spawn points added in Townlong Steppes
-
-0.2.1274
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,600 NPCs, 85 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 343 NPCs, 6 objects
-- npc 30458 - Disturbed Taunka Ancestor - updated
-  - coordinates: 4 spawn points added in The Storm Peaks
-- npc 37857 - The Lich King - updated
-  - coordinates: 2 spawn points added in Dragonblight
-- npc 51824 - Hiri'watha Deathguard - updated
-  - coordinates: 1 spawn point added in The Hinterlands
