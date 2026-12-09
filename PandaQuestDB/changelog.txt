@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1286
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,622 NPCs, 86 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 157 NPCs, 9 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 347 NPCs, 6 objects
+- npc 39639 - Restless Zombie - updated
+  - coordinates: 4 spawn points added in Durotar
+- npc 50998 - Stompy - updated
+  - coordinates: 3 spawn points added in Kun-Lai Summit
+- npc 71408 - Kun-Da - updated
+  - NPC title added (The Sullen Stone)
+
 0.2.1285
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,619 NPCs, 86 objects
 - npc 42683 - Banner of the Brotherhood - updated
@@ -77,10 +88,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,602 NPCs, 85 objects
 - npc 32385 - Doris Chiltonius - updated
   - coordinates: 5 spawn points added in Orgrimmar
-
-0.2.1275
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,601 NPCs, 85 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 155 NPCs, 9 objects
-- database - WoW Forever: data from the PandaQuest portal: 482 quests
-- npc 50832 - The Night Yowler - updated
-  - coordinates: 5 spawn points added in Townlong Steppes
