@@ -84520,6 +84520,7 @@ ns.Overrides.wowhead = {
             spawns = {[46] = {{28.4, 33.2}, {28.4, 33.6}, {28.8, 32.8}, {29, 34.6}, {29.4, 31.8}}},
             zoneID = 46,
         },
+        [50843] = {spawns = {[5840] = {{29, 32}, {33.6, 53.2}, {34.6, 32.4}, {75.2, 25.2}}}, zoneID = 5840},
         [50850] = {
             spawns = {
                 [5785] = {
@@ -86759,6 +86760,7 @@ ns.Overrides.wowhead = {
         [73929] = {maxLevel = 89, minLevel = 89},
         [73941] = {subName = "High Chieftain"},
         [73951] = {subName = "Expert of the Sri'thik"},
+        [74003] = {maxLevel = 85, minLevel = 85},
         [74019] = {subName = "Heroic Vendor"},
         [74020] = {subName = "Raid Finder Vendor"},
         [74021] = {subName = "Raid Vendor"},
