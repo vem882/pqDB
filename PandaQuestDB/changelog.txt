@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1322
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,681 NPCs, 91 objects
+- npc 41754 - Hellscream's Vanguard - updated
+  - coordinates: 2 spawn points added in Kelp'thar Forest
+- npc 50915 - Snort - updated
+  - coordinates: 5 spawn points added in Eastern Plaguelands
+
 0.2.1321
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,679 NPCs, 91 objects
 - npc 37988 - Zuni - updated
@@ -80,8 +87,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,666 NPCs, 87 objects
 - npc 50955 - Carcinak - updated
   - coordinates: 2 spawn points added in Hillsbrad Foothills
-
-0.2.1311
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,665 NPCs, 87 objects
-- npc 68905 - Lu'lin - updated
-  - NPC title added (Mistress of Solitude)
