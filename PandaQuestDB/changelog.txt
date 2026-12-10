@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1366
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,754 NPCs, 94 objects
+- npc 50768 - Garn the Toxic - updated
+  - coordinates: 4 spawn points added in Krasarang Wilds
+- npc 50825 - Feras - updated
+  - coordinates: 3 spawn points added in Stonetalon Mountains
+- npc 50937 - Hamhide - updated
+  - coordinates: 5 spawn points added in Western Plaguelands
+
 0.2.1365
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,751 NPCs, 94 objects
 - npc 50930 - Hibernus the Sleeper - updated
@@ -64,15 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 9 spawn points added in Durotar
 - npc 50986 - Goldenback - updated
   - coordinates: 1 spawn point added in Stonetalon Mountains
-
-0.2.1355
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,736 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 382 NPCs, 7 objects
-- npc 10947 - Darrowshire Betrayer - updated
-  - coordinates: 4 spawn points added in Eastern Plaguelands
-- npc 11708 - Coral Moongale - updated
-  - coordinates: 4 spawn points added in Azshara
-- npc 39799 - Gasherikk - updated
-  - coordinates: 3 spawn points added in Dun Morogh
-- npc 70470 - Feng Zhe - updated
-  - NPC title added (The Acrobat)
