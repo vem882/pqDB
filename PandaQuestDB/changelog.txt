@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1354
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,732 NPCs, 94 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 160 NPCs, 9 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 381 NPCs, 7 objects
+- npc 68245 - Pandaren Laborer - updated
+  - NPC level added (85)
+
 0.2.1353
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,731 NPCs, 94 objects
 - npc 11690 - Gnarlpine Instigator - updated
@@ -137,19 +144,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Mount Hyjal
 - npc 68547 - Skiggit - updated
   - NPC title added (Keeper of the Light Thingy)
-
-0.2.1343
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,710 NPCs, 93 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 376 NPCs, 6 objects
-- npc 32345 - Grindgear Toy Gorilla - updated
-  - coordinates: 20 spawn points added in Orgrimmar
-  - coordinates: 13 spawn points added in Dalaran -
-  - coordinates: 8 spawn points added in Stormwind City
-  - coordinates: 7 spawn points added in Ironforge
-  - coordinates: also changed in 2 more zones
-- npc 35255 - Death Shade - updated
-  - coordinates: 5 spawn points added in Icecrown
-- npc 50357 - Sunwing - updated
-  - coordinates: 7 spawn points added in Burning Steppes
-- npc 50837 - Kash - updated
-  - coordinates: 13 spawn points added in Swamp of Sorrows
