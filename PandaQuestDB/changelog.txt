@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1360
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 385 NPCs, 7 objects
+
 0.2.1359
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,743 NPCs, 94 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 161 NPCs, 9 objects
@@ -79,11 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Borean Tundra
 - npc 53678 - Hydrius - updated
   - coordinates: 2 spawn points added in Abyssal Depths
-
-0.2.1349
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,724 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 379 NPCs, 7 objects
-- npc 19288 - Dreadknight - updated
-  - coordinates: 9 spawn points added in Blasted Lands
-- object 218053 - Ritual Artifact - updated
-  - coordinates: 5 spawn points added in Isle of Thunder
