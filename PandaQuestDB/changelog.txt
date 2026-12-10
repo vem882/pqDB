@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1349
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,724 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 379 NPCs, 7 objects
+- npc 19288 - Dreadknight - updated
+  - coordinates: 9 spawn points added in Blasted Lands
+- object 218053 - Ritual Artifact - updated
+  - coordinates: 5 spawn points added in Isle of Thunder
+
 0.2.1348
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,723 NPCs, 93 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 378 NPCs, 7 objects
@@ -138,6 +146,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 375 NPCs, 6 objects
 - npc 57883 - Blackwyrm Cultist - updated
   - coordinates: 34 spawn points added in Deadwind Pass
-
-0.2.1338
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 374 NPCs, 6 objects
