@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1307
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,655 NPCs, 87 objects
+- npc 14462 - Thundering Invader - updated
+  - coordinates: 40 spawn points added in Azshara
+- npc 51841 - Shadowprey Guardian - updated
+  - coordinates: 1 spawn point added in Desolace
+
 0.2.1306
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,653 NPCs, 87 objects
 - database - Classic Era: data from the PandaQuest portal: 3,714 quests, 158 NPCs, 9 objects
@@ -75,8 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 33 spawn points added in Undercity
 - npc 50328 - Fangor - updated
   - coordinates: 4 spawn points added in Deathknell
-
-0.2.1296
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,634 NPCs, 86 objects
-- npc 71694 - Deactivated Electromagnet - updated
-  - NPC level added (91)
