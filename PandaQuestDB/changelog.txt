@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1355
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,736 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 382 NPCs, 7 objects
+- npc 10947 - Darrowshire Betrayer - updated
+  - coordinates: 4 spawn points added in Eastern Plaguelands
+- npc 11708 - Coral Moongale - updated
+  - coordinates: 4 spawn points added in Azshara
+- npc 39799 - Gasherikk - updated
+  - coordinates: 3 spawn points added in Dun Morogh
+- npc 70470 - Feng Zhe - updated
+  - NPC title added (The Acrobat)
+
 0.2.1354
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,732 NPCs, 94 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 160 NPCs, 9 objects
@@ -78,69 +90,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Azshara
 - npc 40884 - Deepholm Denizen - updated
   - coordinates: 2 spawn points added in Mount Hyjal
-
-0.2.1344
-- database - rebuilt from Questie 12.19.1+v1.1.13 (was 12.19.0+v1.1.12)
-- database - Classic Era rebuilt from Questie 12.19.1+v1.1.13 (was 12.19.0+v1.1.12)
-- database - TBC Anniversary rebuilt from Questie 12.19.1+v1.1.13 (was 12.19.0+v1.1.12)
-- database - WoW Forever rebuilt from Questie 12.19.1+v1.1.13 (was 12.19.0+v1.1.12)
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,715 NPCs, 93 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 159 NPCs, 9 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 377 NPCs, 6 objects
-- database - WoW Forever: data from the PandaQuest portal: 480 quests
-- quest 1474 - The Binding - updated
-  - exclusive quests: -1
-- quest 1476 - Hearts of the Pure - updated
-  - exclusive quests: -1
-- quest 1508 - Blind Cazul - updated
-  - exclusive quests: -1
-- quest 1509 - News of Dogran - updated
-  - exclusive quests: -1
-- quest 1510 - News of Dogran - updated
-  - exclusive quests: -1
-- quest 1511 - Ken'zigla's Draught - updated
-  - exclusive quests: -1
-- quest 1512 - Love's Gift - updated
-  - exclusive quests: -1
-- quest 1513 - The Binding - updated
-  - exclusive quests: -1
-- quest 1515 - Dogran's Captivity - updated
-  - exclusive quests: -1
-- quest 3639 - Show Your Work - updated
-  - reputation reward removed
-- quest 3641 - Show Your Work - updated
-  - reputation reward removed
-- quest 3643 - Show Your Work - updated
-  - reputation reward removed
-- quest 5141 - Dragonscale Leatherworking - updated
-  - reputation reward removed
-- quest 5143 - Tribal Leatherworking - updated
-  - reputation reward removed
-- quest 5144 - Elemental Leatherworking - updated
-  - reputation reward removed
-- quest 5145 - Dragonscale Leatherworking - updated
-  - reputation reward removed
-- quest 5146 - Elemental Leatherworking - updated
-  - reputation reward removed
-- quest 5148 - Tribal Leatherworking - updated
-  - reputation reward removed
-- quest 65593 - Hearts of the Lovers - updated
-  - exclusive quests: -1
-- quest 65597 - The Binding - updated
-  - exclusive quests: -1
-- quest 65601 - Love Hurts - updated
-  - exclusive quests: -1
-- quest 65604 - The Binding - updated
-  - exclusive quests: -1
-- quest 65610 - Wish You Were Here - updated
-  - exclusive quests: -1
-- npc 7848 - Lurking Feral Scar - updated
-  - coordinates in Feralas: 5 spawn points added, 1 refined
-- npc 40188 - Attuned Frog - updated
-  - coordinates: 9 spawn points added in Durotar
-- npc 51254 - Captain Dirgehammer - updated
-  - coordinates: 2 spawn points added in Stormwind City
-- npc 52798 - Kalecgos - updated
-  - coordinates: 1 spawn point added in Mount Hyjal
-- npc 68547 - Skiggit - updated
-  - NPC title added (Keeper of the Light Thingy)
