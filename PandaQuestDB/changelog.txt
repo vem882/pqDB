@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1359
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,743 NPCs, 94 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 161 NPCs, 9 objects
+- npc 32354 - Leeni "Smiley" Smalls - updated
+  - coordinates: 1 spawn point added in Netherstorm
+- npc 43518 - Wild Rat - updated
+  - coordinates: 7 spawn points added in Redridge Mountains
+- npc 68501 - Ishi - updated
+  - NPC title added (Blademaster)
+
 0.2.1358
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,740 NPCs, 94 objects
 - npc 50772 - Shadowbane - updated
@@ -77,11 +87,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 9 spawn points added in Blasted Lands
 - object 218053 - Ritual Artifact - updated
   - coordinates: 5 spawn points added in Isle of Thunder
-
-0.2.1348
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,723 NPCs, 93 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 378 NPCs, 7 objects
-- npc 52204 - Gyrotilt - updated
-  - coordinates: 7 spawn points added in The Barrens
-- npc 72545 - Mokvar the Treasurer - updated
-  - NPC level added (92)
