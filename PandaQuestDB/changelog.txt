@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1311
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,665 NPCs, 87 objects
+- npc 68905 - Lu'lin - updated
+  - NPC title added (Mistress of Solitude)
+
 0.2.1310
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,664 NPCs, 87 objects
 - npc 27411 - Freed Alliance Scout - updated
@@ -78,8 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Elwynn Forest
 - npc 57892 - Blackwyrm Mage - updated
   - coordinates: 36 spawn points added in Deadwind Pass
-
-0.2.1300
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,643 NPCs, 86 objects
-- npc 19461 - Tamed Ravager - updated
-  - coordinates: 40 spawn points added in Hellfire Peninsula
