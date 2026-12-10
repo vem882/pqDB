@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1332
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,694 NPCs, 91 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 371 NPCs, 6 objects
+- npc 35918 - Orc Scout - updated
+  - coordinates: 1 spawn point added in The Lost Isles
+
 0.2.1331
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,693 NPCs, 91 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 370 NPCs, 6 objects
@@ -67,16 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Kelp'thar Forest
 - npc 50915 - Snort - updated
   - coordinates: 5 spawn points added in Eastern Plaguelands
-
-0.2.1321
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,679 NPCs, 91 objects
-- npc 37988 - Zuni - updated
-  - coordinates: 7 spawn points added in Durotar
-  - coordinates: 5 spawn points added in Echo Isles
-- object 103574 - Filled Containment Coffer - updated
-  - coordinates: 19 spawn points added in Undercity
-  - coordinates: 16 spawn points added in Stormwind City
-- object 206946 - Origami Rock - updated
-  - coordinates: 19 spawn points added in Orgrimmar
-  - coordinates: 11 spawn points added in Deepholm
-  - coordinates: 7 spawn points added in Stormwind City
