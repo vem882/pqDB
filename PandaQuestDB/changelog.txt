@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1334
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,697 NPCs, 91 objects
+- npc 42392 - Azsh'ir Warrior - updated
+  - coordinates: 21 spawn points added in Abyssal Depths
+
 0.2.1333
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,696 NPCs, 91 objects
 - npc 51514 - Camp Ataya Brave - updated
@@ -67,9 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Vale of Eternal Blossoms
 - npc 74003 - Luna the Beauty - updated
   - NPC level added (85)
-
-0.2.1323
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,682 NPCs, 91 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 362 NPCs, 6 objects
-- npc 73307 - Speaker Gulan - updated
-  - NPC title added (Emissary of Ordos)
