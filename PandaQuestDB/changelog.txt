@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1317
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,673 NPCs, 88 objects
+- npc 65310 - Turnip Punching Bag - updated
+  - coordinates: 40 spawn points added in Valley of the Four Winds
+  - coordinates: 27 spawn points added in Vale of Eternal Blossoms
+  - coordinates: 14 spawn points added in Dread Wastes
+  - coordinates: 6 spawn points added in Krasarang Wilds
+  - coordinates: also changed in 2 more zones
+
 0.2.1316
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 360 NPCs, 6 objects
 
@@ -75,11 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Azshara
 - npc 51841 - Shadowprey Guardian - updated
   - coordinates: 1 spawn point added in Desolace
-
-0.2.1306
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,653 NPCs, 87 objects
-- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 158 NPCs, 9 objects
-- npc 50766 - Sulik'shor - updated
-  - coordinates: 40 spawn points added in Valley of the Four Winds
-- npc 50929 - Little Bjorn - updated
-  - coordinates: 2 spawn points added in Hillsbrad Foothills
