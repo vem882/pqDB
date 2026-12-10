@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1302
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,647 NPCs, 86 objects
+- npc 69006 - Lion's Vindicator - updated
+  - NPC level added (90)
+- npc 70335 - Ji Firepaw - updated
+  - NPC title added (Master of Huojin)
+
 0.2.1301
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,645 NPCs, 86 objects
 - npc 51699 - Wickerman Reveler - updated
@@ -65,6 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 11 spawn points added in Elwynn Forest
 - npc 69000 - Shademaster Kiryn - updated
   - NPC level added (90)
-
-0.2.1291
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 351 NPCs, 6 objects
