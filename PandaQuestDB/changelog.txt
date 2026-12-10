@@ -2,6 +2,22 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1343
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,710 NPCs, 93 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 376 NPCs, 6 objects
+- npc 32345 - Grindgear Toy Gorilla - updated
+  - coordinates: 20 spawn points added in Orgrimmar
+  - coordinates: 13 spawn points added in Dalaran -
+  - coordinates: 8 spawn points added in Stormwind City
+  - coordinates: 7 spawn points added in Ironforge
+  - coordinates: also changed in 2 more zones
+- npc 35255 - Death Shade - updated
+  - coordinates: 5 spawn points added in Icecrown
+- npc 50357 - Sunwing - updated
+  - coordinates: 7 spawn points added in Burning Steppes
+- npc 50837 - Kash - updated
+  - coordinates: 13 spawn points added in Swamp of Sorrows
+
 0.2.1342
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,706 NPCs, 93 objects
 - npc 53956 - Thrall - updated
@@ -67,9 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Feralas
 - npc 68535 - Zoe Mae - updated
   - NPC title added (Tasha's Companion)
-
-0.2.1332
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,694 NPCs, 91 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 371 NPCs, 6 objects
-- npc 35918 - Orc Scout - updated
-  - coordinates: 1 spawn point added in The Lost Isles
