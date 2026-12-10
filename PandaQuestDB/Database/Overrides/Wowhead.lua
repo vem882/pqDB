@@ -86038,6 +86038,7 @@ ns.Overrides.wowhead = {
         [68464] = {subName = "Grand Master Pet Tamer"},
         [68465] = {subName = "Grand Master Pet Tamer"},
         [68470] = {maxLevel = 90, minLevel = 90},
+        [68471] = {maxLevel = 90, minLevel = 90},
         [68472] = {maxLevel = 90, minLevel = 90},
         [68475] = {maxLevel = 91, minLevel = 91},
         [68477] = {maxLevel = 90, minLevel = 90},

@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1341
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,704 NPCs, 93 objects
+- npc 68471 - Skyglaive Archer - updated
+  - NPC level added (90)
+
 0.2.1340
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,703 NPCs, 93 objects
 - npc 11466 - Highborne Summoner - updated
@@ -68,8 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Twilight Highlands
 - npc 53959 - Thrall - updated
   - coordinates: 5 spawn points added in Molten Front
-
-0.2.1330
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,691 NPCs, 91 objects
-- npc 53755 - Thrall - updated
-  - coordinates: 1 spawn point added in Deepholm
