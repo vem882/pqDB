@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1324
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,684 NPCs, 91 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 363 NPCs, 6 objects
+- npc 50843 - Portent - updated
+  - coordinates: 4 spawn points added in Vale of Eternal Blossoms
+- npc 74003 - Luna the Beauty - updated
+  - NPC level added (85)
+
 0.2.1323
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,682 NPCs, 91 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 362 NPCs, 6 objects
@@ -76,15 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,671 NPCs, 87 objects
 - npc 51532 - Speedbarge Security - updated
   - coordinates: 1 spawn point added in Thousand Needles
-
-0.2.1313
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,670 NPCs, 87 objects
-- npc 51801 - Honor Hold Defender - updated
-  - coordinates: 4 spawn points added in Hellfire Peninsula
-- npc 70375 - Bound Water Elemental - updated
-  - NPC title added (Lady Jaina Proudmoore's Guardian)
-  - NPC level added (90)
-- npc 71097 - Ragefire Peon - updated
-  - NPC level added (90)
-- npc 71276 - The Prophet Skeram - updated
-  - NPC level added (9,999)
