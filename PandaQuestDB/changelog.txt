@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1306
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,653 NPCs, 87 objects
+- database - Classic Era: data from the PandaQuest portal: 3,714 quests, 158 NPCs, 9 objects
+- npc 50766 - Sulik'shor - updated
+  - coordinates: 40 spawn points added in Valley of the Four Winds
+- npc 50929 - Little Bjorn - updated
+  - coordinates: 2 spawn points added in Hillsbrad Foothills
+
 0.2.1305
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,651 NPCs, 87 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 358 NPCs, 6 objects
@@ -72,6 +80,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,634 NPCs, 86 objects
 - npc 71694 - Deactivated Electromagnet - updated
   - NPC level added (91)
-
-0.2.1295
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 355 NPCs, 6 objects
