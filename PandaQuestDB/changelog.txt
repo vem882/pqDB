@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1309
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,659 NPCs, 87 objects
+- npc 10719 - Herald of Thrall - updated
+  - coordinates: 1 spawn point added in The Barrens
+- npc 72145 - Grol'dar - updated
+  - NPC title added (Warlock Trainer)
+
 0.2.1308
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,657 NPCs, 87 objects
 - npc 39382 - Cho'gall - updated
@@ -68,17 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,642 NPCs, 86 objects
 - npc 50763 - Shadowstalker - updated
   - coordinates: 1 spawn point added in Tirisfal Glades
-
-0.2.1298
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,641 NPCs, 86 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 356 NPCs, 6 objects
-- npc 32160 - Khanok the Impassable - updated
-  - coordinates: 40 spawn points added in Undercity
-- npc 36926 - Ticker - updated
-  - coordinates: 3 spawn points added in Azshara
-- npc 39759 - Tankbuster Cannon - updated
-  - coordinates: 7 spawn points added in Dun Morogh
-- npc 60445 - Swirling Mists - updated
-  - coordinates: 1 spawn point added in Krasarang Wilds
-- npc 71331 - Transport Cannon - updated
-  - NPC level added (90)
