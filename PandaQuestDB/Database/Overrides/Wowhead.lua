@@ -81588,6 +81588,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 210,
         },
+        [32354] = {spawns = {[3523] = {{33, 64}}}, zoneID = 3523},
         [32355] = {spawns = {[3523] = {{33, 64.2}}}, zoneID = 3523},
         [32356] = {spawns = {[3523] = {{33, 64.2}}}, zoneID = 3523},
         [32359] = {spawns = {[440] = {{51.2, 28}, {51.4, 27}}}, zoneID = 440},
@@ -83412,6 +83413,14 @@ ns.Overrides.wowhead = {
         [43457] = {spawns = {[44] = {{35.6, 47.8}}}, zoneID = 44},
         [43460] = {spawns = {[44] = {{52.4, 55.4}, {52.4, 55.6}, {52.6, 55.4}, {52.6, 55.6}}}, zoneID = 44},
         [43498] = {spawns = {[406] = {{75.2, 57.4}, {75.2, 58}}}, zoneID = 406},
+        [43518] = {
+            spawns = {
+                [44] = {
+                    {52.6, 55.6}, {69, 61.2}, {69, 75.8}, {69.2, 59.4}, {69.4, 60}, {70, 62.2}, {73.4, 64.8},
+                },
+            },
+            zoneID = 44,
+        },
         [43539] = {
             spawns = {
                 [47] = {
@@ -86198,6 +86207,7 @@ ns.Overrides.wowhead = {
         [68486] = {maxLevel = 90, minLevel = 90},
         [68490] = {maxLevel = 90, minLevel = 90},
         [68492] = {subName = "Tallstrider Handler"},
+        [68501] = {subName = "Blademaster"},
         [68504] = {maxLevel = 90, minLevel = 90},
         [68514] = {maxLevel = 9999, minLevel = 9999, subName = "King of Stormwind"},
         [68519] = {subName = "Explorer's League"},
