@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1358
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,740 NPCs, 94 objects
+- npc 50772 - Shadowbane - updated
+  - coordinates: 9 spawn points added in Townlong Steppes
+
 0.2.1357
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,739 NPCs, 94 objects
 - npc 51013 - Rockhide the Immovable - updated
@@ -80,12 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in The Barrens
 - npc 72545 - Mokvar the Treasurer - updated
   - NPC level added (92)
-
-0.2.1347
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,721 NPCs, 93 objects
-- npc 37893 - Vegard the Unforgiven - updated
-  - coordinates: 2 spawn points added in Dragonblight
-- npc 50342 - Heronis - updated
-  - coordinates: 2 spawn points added in Dustwallow Marsh
-- npc 72572 - Kor'kron Dark Shaman - updated
-  - NPC level added (90)
