@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1314
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,671 NPCs, 87 objects
+- npc 51532 - Speedbarge Security - updated
+  - coordinates: 1 spawn point added in Thousand Needles
+
 0.2.1313
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,670 NPCs, 87 objects
 - npc 51801 - Honor Hold Defender - updated
@@ -78,11 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (The Timewalkers)
 - object 221026 - Timeless Chest - updated
   - coordinates: 2 spawn points added in Timeless Isle
-
-0.2.1303
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,649 NPCs, 86 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 357 NPCs, 6 objects
-- npc 57810 - Blackhowl Sniper - updated
-  - coordinates: 36 spawn points added in Ruins of Gilneas
-- npc 70702 - Flame Hound - updated
-  - NPC level added (90)
