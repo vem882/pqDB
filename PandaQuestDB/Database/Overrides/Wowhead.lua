@@ -82578,6 +82578,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1497,
         },
+        [35918] = {spawns = {[4720] = {{35.4, 75.6}}}, zoneID = 4720},
         [36419] = {spawns = {[405] = {{54.2, 9.2}}}, zoneID = 405},
         [36472] = {subName = "Secret Laboratory Archives"},
         [36481] = {
