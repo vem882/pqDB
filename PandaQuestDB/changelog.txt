@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1357
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,739 NPCs, 94 objects
+- npc 51013 - Rockhide the Immovable - updated
+  - coordinates: 2 spawn points added in Townlong Steppes
+
 0.2.1356
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,738 NPCs, 94 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 383 NPCs, 7 objects
@@ -84,6 +89,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Dustwallow Marsh
 - npc 72572 - Kor'kron Dark Shaman - updated
   - NPC level added (90)
-
-0.2.1346
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 378 NPCs, 6 objects
