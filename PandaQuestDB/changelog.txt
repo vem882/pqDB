@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1337
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,701 NPCs, 93 objects
+- object 218049 - Ritual Artifact - updated
+  - coordinates: 6 spawn points added in Isle of Thunder
+
 0.2.1336
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,701 NPCs, 92 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 373 NPCs, 6 objects
@@ -73,13 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 368 NPCs, 6 objects
 - npc 39820 - Rocket Launcher - updated
   - coordinates: 5 spawn points added in Dun Morogh
-
-0.2.1326
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,687 NPCs, 91 objects
-- npc 39374 - Warhound - updated
-  - coordinates: 3 spawn points added in Tanaris
-- npc 51002 - Scorpoxx - updated
-  - coordinates: 6 spawn points added in Searing Gorge
-- npc 68237 - Tyrande Whisperwind - updated
-  - NPC title added (High Priestess of Elune)
-  - NPC level added (9,999)
