@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1365
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,751 NPCs, 94 objects
+- npc 50930 - Hibernus the Sleeper - updated
+  - coordinates: 4 spawn points added in Tirisfal Glades
+
 0.2.1364
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,750 NPCs, 94 objects
 - npc 71089 - Sunwalker Dezco - updated
@@ -71,10 +76,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in Dun Morogh
 - npc 70470 - Feng Zhe - updated
   - NPC title added (The Acrobat)
-
-0.2.1354
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,732 NPCs, 94 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 160 NPCs, 9 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 381 NPCs, 7 objects
-- npc 68245 - Pandaren Laborer - updated
-  - NPC level added (85)
