@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1353
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,731 NPCs, 94 objects
+- npc 11690 - Gnarlpine Instigator - updated
+  - coordinates: 3 spawn points added in Teldrassil
+- npc 34721 - Chief Officer Ograh - updated
+  - coordinates: 19 spawn points added in The Barrens
+  - coordinates: 14 spawn points added in Mulgore
+  - coordinates: 4 spawn points added in Durotar
+  - coordinates: 4 spawn points added in Thunder Bluff
+  - coordinates: also changed in 1 more zone
+- npc 50995 - Bruiser - updated
+  - coordinates: 1 spawn point added in Winterspring
+
 0.2.1352
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,728 NPCs, 94 objects
 - npc 50882 - Chupacabros - updated
@@ -140,11 +153,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Burning Steppes
 - npc 50837 - Kash - updated
   - coordinates: 13 spawn points added in Swamp of Sorrows
-
-0.2.1342
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,706 NPCs, 93 objects
-- npc 53956 - Thrall - updated
-  - coordinates: 3 spawn points added in Molten Front
-- npc 53977 - Darkcaller Yanka - updated
-  - coordinates: 1 spawn point added in Tirisfal Glades
-  - coordinates: 1 spawn point added in Orgrimmar
