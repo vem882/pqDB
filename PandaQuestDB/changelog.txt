@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1361
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,746 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 386 NPCs, 7 objects
+- npc 32378 - Valeera Sanguinar - updated
+  - coordinates: 6 spawn points added in Tirisfal Glades
+- npc 50823 - The Ferocious - updated
+  - coordinates: 7 spawn points added in The Jade Forest
+- npc 70665 - Kor'kron Dire Soldier - updated
+  - NPC level added (91)
+
 0.2.1360
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 385 NPCs, 7 objects
 
@@ -75,10 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 380 NPCs, 7 objects
 - npc 51018 - Zormus - updated
   - coordinates: 4 spawn points added in Badlands
-
-0.2.1350
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,726 NPCs, 94 objects
-- npc 53241 - Dragon Disc - updated
-  - coordinates: 1 spawn point added in Borean Tundra
-- npc 53678 - Hydrius - updated
-  - coordinates: 2 spawn points added in Abyssal Depths
