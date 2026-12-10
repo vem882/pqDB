@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1328
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,689 NPCs, 91 objects
+- npc 25096 - Crewman Gearspinner - updated
+  - coordinates: 3 spawn points added in The Barrens
+  - coordinates: 2 spawn points added in Northern Stranglethorn
+  - coordinates: 1 spawn point added in The Cape of Stranglethorn
+
 0.2.1327
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,688 NPCs, 91 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 368 NPCs, 6 objects
@@ -76,12 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 5 spawn points added in Badlands
 - npc 68340 - Weeping Despair - updated
   - NPC level added (90)
-
-0.2.1317
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,673 NPCs, 88 objects
-- npc 65310 - Turnip Punching Bag - updated
-  - coordinates: 40 spawn points added in Valley of the Four Winds
-  - coordinates: 27 spawn points added in Vale of Eternal Blossoms
-  - coordinates: 14 spawn points added in Dread Wastes
-  - coordinates: 6 spawn points added in Krasarang Wilds
-  - coordinates: also changed in 2 more zones
