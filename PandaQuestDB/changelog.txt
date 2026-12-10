@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1362
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,747 NPCs, 94 objects
+- npc 53289 - Leyara - updated
+  - coordinates: 3 spawn points added in Ashenvale
+
 0.2.1361
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,746 NPCs, 94 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 386 NPCs, 7 objects
@@ -79,9 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,728 NPCs, 94 objects
 - npc 50882 - Chupacabros - updated
   - coordinates: 8 spawn points added in Swamp of Sorrows
-
-0.2.1351
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,727 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 380 NPCs, 7 objects
-- npc 51018 - Zormus - updated
-  - coordinates: 4 spawn points added in Badlands
