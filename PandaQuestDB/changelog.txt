@@ -2,6 +2,20 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1335
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,699 NPCs, 92 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 372 NPCs, 6 objects
+- npc 37846 - Blood-Queen Lana'thel - updated
+  - coordinates: 1 spawn point added in Icecrown
+- npc 55787 - Peaceful Beast Spirit - updated
+  - coordinates: 29 spawn points added in The Jade Forest
+- object 214985 - Gold Coins - updated
+  - coordinates: 31 spawn points added in Dread Wastes
+  - coordinates: 26 spawn points added in Valley of the Four Winds
+  - coordinates: 26 spawn points added in Townlong Steppes
+  - coordinates: 16 spawn points added in Isle of Thunder
+  - coordinates: also changed in 2 more zones
+
 0.2.1334
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,697 NPCs, 91 objects
 - npc 42392 - Azsh'ir Warrior - updated
@@ -64,11 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1325
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 366 NPCs, 6 objects
-
-0.2.1324
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,684 NPCs, 91 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 363 NPCs, 6 objects
-- npc 50843 - Portent - updated
-  - coordinates: 4 spawn points added in Vale of Eternal Blossoms
-- npc 74003 - Luna the Beauty - updated
-  - NPC level added (85)
