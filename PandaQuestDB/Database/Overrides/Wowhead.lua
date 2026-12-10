@@ -74681,6 +74681,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 139,
         },
+        [10719] = {spawns = {[17] = {{51.6, 31}}}, zoneID = 17},
         [10739] = {spawns = {[28] = {{53.6, 64.6}}}, zoneID = 28},
         [10756] = {
             spawns = {
@@ -86479,6 +86480,7 @@ ns.Overrides.wowhead = {
         [72098] = {maxLevel = 25, minLevel = 25},
         [72100] = {maxLevel = 25, minLevel = 25},
         [72144] = {maxLevel = 60, minLevel = 60, subName = "Warlock Trainer"},
+        [72145] = {subName = "Warlock Trainer"},
         [72152] = {maxLevel = 40, minLevel = 40, subName = "Warlock Trainer"},
         [72157] = {subName = "Reagents"},
         [72173] = {subName = "Blade Merchant"},
