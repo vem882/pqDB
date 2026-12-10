@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1352
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,728 NPCs, 94 objects
+- npc 50882 - Chupacabros - updated
+  - coordinates: 8 spawn points added in Swamp of Sorrows
+
 0.2.1351
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,727 NPCs, 94 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 380 NPCs, 7 objects
@@ -143,8 +148,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 53977 - Darkcaller Yanka - updated
   - coordinates: 1 spawn point added in Tirisfal Glades
   - coordinates: 1 spawn point added in Orgrimmar
-
-0.2.1341
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,704 NPCs, 93 objects
-- npc 68471 - Skyglaive Archer - updated
-  - NPC level added (90)
