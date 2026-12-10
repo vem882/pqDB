@@ -86663,6 +86663,7 @@ ns.Overrides.wowhead = {
         [73280] = {subName = "High Priestess of Elune"},
         [73305] = {subName = "Timeless Artifacts"},
         [73306] = {subName = "Lost Treasures of Shaohao"},
+        [73307] = {subName = "Emissary of Ordos"},
         [73340] = {maxLevel = 85, minLevel = 85},
         [73346] = {maxLevel = 90, minLevel = 90, subName = "Innkeeper"},
         [73348] = {subName = "The Timewalkers"},

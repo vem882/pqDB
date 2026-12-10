@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1323
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,682 NPCs, 91 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 362 NPCs, 6 objects
+- npc 73307 - Speaker Gulan - updated
+  - NPC title added (Emissary of Ordos)
+
 0.2.1322
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,681 NPCs, 91 objects
 - npc 41754 - Hellscream's Vanguard - updated
@@ -82,8 +88,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 71276 - The Prophet Skeram - updated
   - NPC level added (9,999)
-
-0.2.1312
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,666 NPCs, 87 objects
-- npc 50955 - Carcinak - updated
-  - coordinates: 2 spawn points added in Hillsbrad Foothills
