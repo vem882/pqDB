@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1325
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 366 NPCs, 6 objects
+
 0.2.1324
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,684 NPCs, 91 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 363 NPCs, 6 objects
@@ -79,8 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Nagrand
   - coordinates: 31 spawn points added in Terokkar Forest
   - coordinates: 17 spawn points added in Shadowmoon Valley
-
-0.2.1314
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,671 NPCs, 87 objects
-- npc 51532 - Speedbarge Security - updated
-  - coordinates: 1 spawn point added in Thousand Needles
