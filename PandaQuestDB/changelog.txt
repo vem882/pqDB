@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1300
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,643 NPCs, 86 objects
+- npc 19461 - Tamed Ravager - updated
+  - coordinates: 40 spawn points added in Hellfire Peninsula
+
 0.2.1299
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,642 NPCs, 86 objects
 - npc 50763 - Shadowstalker - updated
@@ -68,9 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Feralas
 - npc 70240 - Shan'ze Celestial Shaper - updated
   - NPC title added (Hand of Shan Bu)
-
-0.2.1289
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,625 NPCs, 86 objects
-- npc 41741 - Horde Infantry - updated
-  - coordinates: 13 spawn points added in Ashenvale
-  - coordinates: 6 spawn points added in Stonetalon Mountains
