@@ -86257,6 +86257,7 @@ ns.Overrides.wowhead = {
         [70169] = {maxLevel = 9999, minLevel = 9999, subName = "The Five Sorcerers"},
         [70173] = {maxLevel = 90, minLevel = 90},
         [70185] = {maxLevel = 90, minLevel = 90},
+        [70193] = {maxLevel = 90, minLevel = 90},
         [70202] = {subName = "Disciple of Iron Qon"},
         [70210] = {maxLevel = 90, minLevel = 90},
         [70213] = {maxLevel = 90, minLevel = 90},
@@ -87520,6 +87521,7 @@ ns.Overrides.wowhead = {
         [221018] = {spawns = {[6757] = {{59.1, 40}}}, zoneID = 6757},
         [221020] = {spawns = {[6757] = {{59.6, 40.4}, {59.6, 40.5}}}, zoneID = 6757},
         [221021] = {spawns = {[6757] = {{58.6, 41.1}}}, zoneID = 6757},
+        [221023] = {spawns = {[6757] = {{58.6, 40.9}}}, zoneID = 6757},
         [221024] = {
             spawns = {[6757] = {{59.3, 41.4}, {59.4, 41.5}, {59.5, 41.4}, {59.5, 41.5}}},
             zoneID = 6757,

@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1319
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,676 NPCs, 89 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 361 NPCs, 6 objects
+- npc 70193 - Silver Covenant Spellbow - updated
+  - NPC level added (90)
+- object 221023 - Timeless Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+
 0.2.1318
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,675 NPCs, 88 objects
 - npc 50838 - Tabbs - updated
@@ -77,10 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in The Barrens
 - npc 72145 - Grol'dar - updated
   - NPC title added (Warlock Trainer)
-
-0.2.1308
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,657 NPCs, 87 objects
-- npc 39382 - Cho'gall - updated
-  - coordinates: 3 spawn points added in Feralas
-- npc 50805 - Omnis - updated
-  - coordinates: 40 spawn points added in Dread Wastes
