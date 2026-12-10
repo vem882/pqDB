@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1312
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,666 NPCs, 87 objects
+- npc 50955 - Carcinak - updated
+  - coordinates: 2 spawn points added in Hillsbrad Foothills
+
 0.2.1311
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,665 NPCs, 87 objects
 - npc 68905 - Lu'lin - updated
@@ -76,10 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 70335 - Ji Firepaw - updated
   - NPC title added (Master of Huojin)
-
-0.2.1301
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,645 NPCs, 86 objects
-- npc 51699 - Wickerman Reveler - updated
-  - coordinates: 1 spawn point added in Elwynn Forest
-- npc 57892 - Blackwyrm Mage - updated
-  - coordinates: 36 spawn points added in Deadwind Pass
