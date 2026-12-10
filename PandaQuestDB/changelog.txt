@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1310
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,664 NPCs, 87 objects
+- npc 27411 - Freed Alliance Scout - updated
+  - coordinates: 2 spawn points added in Grizzly Hills
+- npc 27465 - Forgotten Soul - updated
+  - coordinates: 24 spawn points added in Dragonblight
+- npc 50728 - Deathstrike - updated
+  - coordinates: 4 spawn points added in Badlands
+- npc 50759 - Iriss the Widow - updated
+  - coordinates: 3 spawn points added in Stonetalon Mountains
+- npc 69057 - Bragund Brightlink - updated
+  - NPC title added (Mail Armor Merchant)
+
 0.2.1309
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,659 NPCs, 87 objects
 - npc 10719 - Herald of Thrall - updated
@@ -70,8 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,643 NPCs, 86 objects
 - npc 19461 - Tamed Ravager - updated
   - coordinates: 40 spawn points added in Hellfire Peninsula
-
-0.2.1299
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,642 NPCs, 86 objects
-- npc 50763 - Shadowstalker - updated
-  - coordinates: 1 spawn point added in Tirisfal Glades
