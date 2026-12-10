@@ -86584,6 +86584,7 @@ ns.Overrides.wowhead = {
         [73606] = {subName = "Banshee Queen"},
         [73607] = {subName = "Prince of Stormwind"},
         [73614] = {subName = "Alliance Supplies"},
+        [73615] = {subName = "The Timewalkers"},
         [73616] = {subName = "The Timewalkers"},
         [73620] = {subName = "Warchief"},
         [73622] = {subName = "Innkeeper"},
@@ -87375,6 +87376,7 @@ ns.Overrides.wowhead = {
             spawns = {[6757] = {{59.3, 41.4}, {59.4, 41.5}, {59.5, 41.4}, {59.5, 41.5}}},
             zoneID = 6757,
         },
+        [221026] = {spawns = {[6757] = {{58.8, 40.4}, {58.8, 40.5}}}, zoneID = 6757},
         [221539] = {
             spawns = {
                 [6757] = {
