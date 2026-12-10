@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1318
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,675 NPCs, 88 objects
+- npc 50838 - Tabbs - updated
+  - coordinates: 5 spawn points added in Badlands
+- npc 68340 - Weeping Despair - updated
+  - NPC level added (90)
+
 0.2.1317
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,673 NPCs, 88 objects
 - npc 65310 - Turnip Punching Bag - updated
@@ -77,10 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in Feralas
 - npc 50805 - Omnis - updated
   - coordinates: 40 spawn points added in Dread Wastes
-
-0.2.1307
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,655 NPCs, 87 objects
-- npc 14462 - Thundering Invader - updated
-  - coordinates: 40 spawn points added in Azshara
-- npc 51841 - Shadowprey Guardian - updated
-  - coordinates: 1 spawn point added in Desolace

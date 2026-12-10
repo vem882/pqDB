@@ -84478,6 +84478,10 @@ ns.Overrides.wowhead = {
             spawns = {[6138] = {{54.8, 66}, {55, 64.6}, {55.2, 63.4}, {55.2, 63.8}, {55.6, 63.2}}},
             zoneID = 6138,
         },
+        [50838] = {
+            spawns = {[3] = {{57.6, 59.2}, {58, 59.6}, {58.4, 60.6}, {58.6, 59.6}, {58.6, 60.8}}},
+            zoneID = 3,
+        },
         [50840] = {
             spawns = {
                 [5805] = {{23.2, 26.2}, {24.6, 28.4}, {24.8, 28.6}},
@@ -85898,6 +85902,7 @@ ns.Overrides.wowhead = {
         [68326] = {maxLevel = 90, minLevel = 90},
         [68335] = {maxLevel = 90, minLevel = 90},
         [68337] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
+        [68340] = {maxLevel = 90, minLevel = 90},
         [68341] = {maxLevel = 92, minLevel = 92},
         [68342] = {maxLevel = 90, minLevel = 90},
         [68345] = {maxLevel = 90, minLevel = 90},
