@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1301
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,645 NPCs, 86 objects
+- npc 51699 - Wickerman Reveler - updated
+  - coordinates: 1 spawn point added in Elwynn Forest
+- npc 57892 - Blackwyrm Mage - updated
+  - coordinates: 36 spawn points added in Deadwind Pass
+
 0.2.1300
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,643 NPCs, 86 objects
 - npc 19461 - Tamed Ravager - updated
@@ -61,15 +68,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1291
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 351 NPCs, 6 objects
-
-0.2.1290
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,629 NPCs, 86 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 350 NPCs, 6 objects
-- npc 34505 - Copperpot Goon - updated
-  - coordinates: 7 spawn points added in The Storm Peaks
-- npc 39647 - Zalazane - updated
-  - coordinates: 6 spawn points added in Durotar
-- npc 40069 - Horde Poacher - updated
-  - coordinates: 40 spawn points added in Feralas
-- npc 70240 - Shan'ze Celestial Shaper - updated
-  - NPC title added (Hand of Shan Bu)
