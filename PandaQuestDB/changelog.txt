@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1338
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 374 NPCs, 6 objects
+
 0.2.1337
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,701 NPCs, 93 objects
 - object 218049 - Ritual Artifact - updated
@@ -72,9 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in The Barrens
   - coordinates: 2 spawn points added in Northern Stranglethorn
   - coordinates: 1 spawn point added in The Cape of Stranglethorn
-
-0.2.1327
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,688 NPCs, 91 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 368 NPCs, 6 objects
-- npc 39820 - Rocket Launcher - updated
-  - coordinates: 5 spawn points added in Dun Morogh
