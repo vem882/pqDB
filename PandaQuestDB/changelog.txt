@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1345
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,718 NPCs, 93 objects
+- npc 25098 - Bosun Thunderhorn - updated
+  - coordinates: 10 spawn points added in The Barrens
+  - coordinates: 5 spawn points added in Northern Stranglethorn
+  - coordinates: 1 spawn point added in The Cape of Stranglethorn
+- npc 36928 - Patch - updated
+  - coordinates: 1 spawn point added in Azshara
+- npc 40884 - Deepholm Denizen - updated
+  - coordinates: 2 spawn points added in Mount Hyjal
+
 0.2.1344
 - database - rebuilt from Questie 12.19.1+v1.1.13 (was 12.19.0+v1.1.12)
 - database - Classic Era rebuilt from Questie 12.19.1+v1.1.13 (was 12.19.0+v1.1.12)
@@ -137,8 +148,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 26 spawn points added in Townlong Steppes
   - coordinates: 16 spawn points added in Isle of Thunder
   - coordinates: also changed in 2 more zones
-
-0.2.1334
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,697 NPCs, 91 objects
-- npc 42392 - Azsh'ir Warrior - updated
-  - coordinates: 21 spawn points added in Abyssal Depths
