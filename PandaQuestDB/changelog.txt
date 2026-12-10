@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1320
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,678 NPCs, 89 objects
+- npc 36801 - Junior Bombardier - updated
+  - coordinates: 15 spawn points added in Azshara
+- npc 42820 - Faceless Shadoweaver - updated
+  - coordinates: 2 spawn points added in Abyssal Depths
+
 0.2.1319
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,676 NPCs, 89 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 361 NPCs, 6 objects
@@ -78,10 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in Stonetalon Mountains
 - npc 69057 - Bragund Brightlink - updated
   - NPC title added (Mail Armor Merchant)
-
-0.2.1309
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,659 NPCs, 87 objects
-- npc 10719 - Herald of Thrall - updated
-  - coordinates: 1 spawn point added in The Barrens
-- npc 72145 - Grol'dar - updated
-  - NPC title added (Warlock Trainer)
