@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1363
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,749 NPCs, 94 objects
+- npc 35835 - Shipwrecker - updated
+  - coordinates: 40 spawn points added in Azshara
+- npc 68740 - Fennie Hornswaggle - updated
+  - NPC title added (Explorer's League)
+
 0.2.1362
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,747 NPCs, 94 objects
 - npc 53289 - Leyara - updated
@@ -79,8 +86,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: also changed in 1 more zone
 - npc 50995 - Bruiser - updated
   - coordinates: 1 spawn point added in Winterspring
-
-0.2.1352
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,728 NPCs, 94 objects
-- npc 50882 - Chupacabros - updated
-  - coordinates: 8 spawn points added in Swamp of Sorrows
