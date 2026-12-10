@@ -81600,6 +81600,10 @@ ns.Overrides.wowhead = {
             zoneID = 1637,
         },
         [32376] = {spawns = {[85] = {{50, 68.4}, {50, 68.6}}}, zoneID = 85},
+        [32378] = {
+            spawns = {[85] = {{49.6, 67.2}, {50, 68.4}, {50, 68.6}, {50.8, 69.2}, {51, 69.8}, {51, 71.6}}},
+            zoneID = 85,
+        },
         [32379] = {spawns = {[1519] = {{75, 67}}}, zoneID = 1519},
         [32380] = {spawns = {[1519] = {{74.8, 67}}}, zoneID = 1519},
         [32381] = {spawns = {[1519] = {{74.8, 67.6}, {75, 67.4}}}, zoneID = 1519},
@@ -84628,6 +84632,15 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5840,
         },
+        [50823] = {
+            spawns = {
+                [5785] = {
+                    {41.6, 37}, {42.4, 38.2}, {42.4, 38.8}, {42.4, 39.8}, {42.6, 38}, {42.6, 38.8},
+                    {42.8, 39.6},
+                },
+            },
+            zoneID = 5785,
+        },
         [50828] = {
             spawns = {
                 [5805] = {
@@ -86611,6 +86624,7 @@ ns.Overrides.wowhead = {
         [70619] = {maxLevel = 93, minLevel = 93},
         [70656] = {maxLevel = 93, minLevel = 93},
         [70659] = {maxLevel = 93, minLevel = 93},
+        [70665] = {maxLevel = 91, minLevel = 91},
         [70666] = {maxLevel = 92, minLevel = 92},
         [70677] = {maxLevel = 92, minLevel = 92, subName = "The Dynamite Monkey Monk"},
         [70678] = {maxLevel = 92, minLevel = 92},
