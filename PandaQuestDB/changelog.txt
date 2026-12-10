@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1303
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,649 NPCs, 86 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 357 NPCs, 6 objects
+- npc 57810 - Blackhowl Sniper - updated
+  - coordinates: 36 spawn points added in Ruins of Gilneas
+- npc 70702 - Flame Hound - updated
+  - NPC level added (90)
+
 0.2.1302
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,647 NPCs, 86 objects
 - npc 69006 - Lion's Vindicator - updated
@@ -63,12 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 352 NPCs, 6 objects
 - npc 35611 - Magistrix Erembria - updated
   - coordinates: 22 spawn points added in Undercity
-
-0.2.1292
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,632 NPCs, 86 objects
-- npc 50359 - Urgolax - updated
-  - coordinates: 22 spawn points added in Vale of Eternal Blossoms
-- npc 50942 - Snoot the Rooter - updated
-  - coordinates: 11 spawn points added in Elwynn Forest
-- npc 69000 - Shademaster Kiryn - updated
-  - NPC level added (90)
