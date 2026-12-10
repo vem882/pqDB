@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.19.0+v1.1.12 (Forever database + corrections from QuestieDB 1.1.12). DO NOT EDIT.
--- Built: 2026-12-09T14:11:41Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.19.1+v1.1.13 (Forever database + corrections from QuestieDB 1.1.13). DO NOT EDIT.
+-- Built: 2026-12-10T16:10:56Z. Schema version 1.
 -- Format: ns.Data.items is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- itemKeys schema (16 fields). Load with loadstring(ns.Data.items)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -6858,7 +6858,7 @@ ns.Data.items = [=[return {
 [11058] = {"Sha'ni's Nose-Ring",{8977},nil,nil,nil,nil,2048,nil,1,0,0,12,0},
 [11078] = {"Relic Coffer Key",{8889,8890,8891,8892,8893,8894,8895,8898,8899,8903,8929,8983,9019,9033,9041,9056,9319,9437,9438,9439,9441,9442,9443,9445,9476,9537,9541,9554,9680,10043},nil,nil,nil,nil,64,nil,1,0,0,12,0},
 [11079] = {"Gor'tesh's Lopped Off Head",nil,nil,nil,nil,nil,64,nil,1,0,0,12,0},
-[11080] = {"Gor'tesh's Lopped Off Head",{9176,260466},nil,nil,nil,nil,2048,nil,1,0,0,12,0},
+[11080] = {"Gor'tesh's Lopped Off Head",{9176},nil,nil,nil,nil,2048,nil,1,0,0,12,0},
 [11081] = {"Formula: Enchant Shield - Lesser Protection",{3,48,98,122,124,154,202,203,205,206,210,212,213,217,335,345,422,423,424,426,428,429,430,431,432,433,434,435,436,437,440,441,442,445,446,449,452,458,485,505,517,518,531,533,539,545,547,565,568,569,570,578,580,594,598,604,615,619,622,623,624,625,628,634,636,641,657,681,683,824,832,889,892,898,909,923,930,948,949,1007,1008,1009,1010,1011,1012,1015,1016,1020,1021,1022,1024,1025,1026,1027,1028,1029,1031,1032,1033,1034,1035,1036,1039,1040,1042,1043,1044,1051,1052,1053,1057,1069,1111,1157,1164,1165,1167,1169,1178,1179,1180,1181,1185,1189,1192,1194,1197,1216,1251,1258,1270,1393,1400,1417,1696,1706,1707,1708,1711,1715,1717,1725,1726,1727,1729,1731,1732,1939,1940,1954,1955,1956,1973,1974,2053,2071,2089,2102,2103,2106,2156,2157,2165,2168,2169,2170,2174,2179,2181,2205,2206,2237,2244,2248,2260,2261,2265,2266,2267,2268,2269,2336,2339,2344,2345,2349,2350,2351,2354,2356,2360,2368,2370,2375,2376,2384,2385,2387,2408,2451,2529,2586,2850,2852,3238,3239,3240,3245,3249,3250,3251,3252,3256,3258,3261,3263,3278,3282,3283,3286,3374,3375,3376,3377,3378,3385,3386,3395,3424,3426,3434,3435,3452,3456,3457,3458,3459,3461,3466,3630,3631,3632,3633,3634,3636,3637,3638,3640,3641,3655,3712,3713,3715,3717,3730,3732,3733,3743,3748,3749,3750,3752,3755,3758,3767,3770,3772,3781,3783,3789,3799,3808,3809,3817,3819,3820,3823,3824,3840,3849,3851,3853,3854,3855,3857,3859,3861,3862,3863,3865,3866,3868,3873,3875,3877,3899,3917,3921,3922,3923,3924,3925,3926,3928,3947,3987,3989,3999,4003,4004,4006,4007,4008,4009,4012,4013,4014,4016,4018,4020,4022,4023,4024,4025,4026,4028,4029,4034,4036,4040,4042,4044,4050,4053,4054,4061,4064,4065,4067,4093,4094,4097,4099,4100,4107,4124,4126,4128,4129,4142,4249,4281,4282,4284,4285,4293,4306,4409,4416,4417,4418,4435,4436,4437,4440,4442,4462,4463,4464,4511,4514,4515,4516,4518,4519,4520,4523,4531,4548,4623,4627,4788,4789,4798,4799,4802,4803,4805,4807,4809,4810,4812,4813,4815,4818,4819,4820,4823,4825,4827,5048,5053,5056,5755,5756,5761,5762,5763,6020,6035,6132,6206,6207,6208,6210,6211,6213,6220,6221,6222,6223,6226,6233,6329,6575,6668,7603,8886,9524,10617,10756,10758,10759,10760,11683,11912,11913,11915,11918,12759,12856,12860,12897,14357},{2847,2849,2850,2852,2855,3714,3715,4095,4096,74447,74448,75295,75296,75297,75298,75299,75300,105570,105578,105579,106319,111095,153462},{4633,6307},nil,nil,64,nil,22,0,0,9,8},
 [11082] = {"Greater Astral Essence",nil,nil,nil,nil,nil,nil,nil,25,0,0,7,12},
 [11083] = {"Soul Dust",nil,nil,nil,nil,nil,nil,nil,25,0,0,7,12},
@@ -17730,7 +17730,7 @@ ns.Data.items = [=[return {
 [242709] = {"Character Bank Tab Bag (DNT)",nil,nil,nil,nil,nil,nil,nil,30,nil,nil,1,0},
 [242710] = {"Monster Weapon [DNT]",nil,nil,nil,nil,nil,nil,nil,1,1,nil,2,7},
 [243177] = {"Ingenious Toy",{212252},nil,nil,nil,nil,nil,nil,1,nil,nil,13,0},
-[243203] = {"Humongous Crystal",{6146,6147,6148},nil,nil,nil,nil,nil,nil,1,50,nil,12,0},
+[243203] = {"Humongous Crystal",{6146,6147,6148},nil,nil,90813,nil,nil,nil,1,50,nil,12,0},
 [243266] = {"Fel-Tainted Giblets",{244530,248042},nil,nil,nil,nil,nil,nil,60,nil,nil,12,0},
 [243299] = {"Big Bag o' Gold",nil,nil,nil,nil,nil,nil,nil,1,nil,nil,15,0},
 [244228] = {"Sash of the Tipsy Sage",nil,nil,nil,nil,nil,nil,nil,1,1,nil,4,5},
@@ -17755,7 +17755,7 @@ ns.Data.items = [=[return {
 [246778] = {"Sin'dorei Tome of Summoning",nil,nil,nil,nil,nil,nil,nil,1,1,nil,12,0},
 [246780] = {"Heart of Vek'zol",{247015},nil,nil,nil,nil,nil,nil,1,1,nil,12,0},
 [246885] = {"Soft Cow Doll",{255523},nil,nil,nil,nil,nil,nil,1,1,nil,12,0},
-[246888] = {"Humongous Crystal",{6146,6147,6148},nil,nil,nil,nil,nil,nil,1,50,nil,12,0},
+[246888] = {"Humongous Crystal",{6146,6147,6148},nil,nil,91607,nil,nil,nil,1,50,nil,12,0},
 [246938] = {"Tear of Mennar",{247972},nil,nil,nil,nil,nil,nil,1,1,nil,12,0},
 [246948] = {"Distilled Firewater",nil,nil,nil,nil,nil,nil,nil,45,45,nil,0,2,nil,{94324}},
 [247000] = {"Fel-Tainted Rock",nil,nil,nil,nil,nil,nil,nil,60,nil,nil,12,0},
@@ -23056,7 +23056,7 @@ ns.Data.items = [=[return {
 [281166] = {"Panda Collar",nil,nil,nil,nil,nil,nil,nil,20,nil,nil,15,2},
 [281167] = {"Zergling Leash",nil,nil,nil,nil,nil,nil,nil,20,nil,nil,15,2},
 [281168] = {"Diablo Stone",nil,nil,nil,nil,nil,nil,nil,20,nil,nil,15,2},
-[281228] = {"Filled Freshwater Phial",nil,nil,nil,nil,nil,nil,nil,1,nil,nil,12,0},
+[281228] = {"Filled Freshwater Phial",nil,{649370},nil,nil,nil,nil,nil,1,nil,nil,12,0},
 [281229] = {"Empty Phial",nil,nil,nil,nil,nil,nil,nil,1,nil,nil,12,0},
 [281234] = {"Potion of Winterspring Shrouding",nil,nil,nil,nil,{98462},nil,nil,1,55,nil,0,1},
 [281240] = {"Tom's Gift",nil,nil,nil,nil,nil,nil,nil,1,1,nil,12,0,nil,{98459}},

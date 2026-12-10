@@ -73740,6 +73740,11 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1,
         },
+        [7848] = {
+            spawns = {
+                [357] = {{54.8, 52.4}, {55.2, 53.4}, {55.2, 53.8}, {55.4, 54.6}, {55.6, 51.8}, {55.6, 52.6}},
+            },
+        },
         [7851] = {
             spawns = {
                 [4] = {
@@ -82913,6 +82918,15 @@ ns.Overrides.wowhead = {
             },
             zoneID = 14,
         },
+        [40188] = {
+            spawns = {
+                [14] = {
+                    {57.4, 72.4}, {57.4, 72.6}, {57.4, 74.8}, {57.6, 72.4}, {57.6, 72.6}, {63.6, 73.8},
+                    {67.6, 88.4}, {69, 85.2}, {70, 74},
+                },
+            },
+            zoneID = 14,
+        },
         [40195] = {
             spawns = {
                 [14] = {
@@ -84887,6 +84901,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5042,
         },
+        [51254] = {spawns = {[1519] = {{74.8, 67.6}, {75, 67.4}}}, zoneID = 1519},
         [51255] = {spawns = {[1519] = {{74.8, 67.4}, {74.8, 67.6}}}, zoneID = 1519},
         [51256] = {spawns = {[1519] = {{75, 67}}}, zoneID = 1519},
         [51334] = {
@@ -84992,6 +85007,7 @@ ns.Overrides.wowhead = {
         [52790] = {spawns = {[616] = {{60.2, 30.2}}}, zoneID = 616},
         [52792] = {spawns = {[616] = {{60.2, 30.2}}}, zoneID = 616},
         [52797] = {spawns = {[616] = {{60.2, 30}}}, zoneID = 616},
+        [52798] = {spawns = {[616] = {{60.2, 30}}}, zoneID = 616},
         [52799] = {spawns = {[616] = {{60.2, 30}}}, zoneID = 616},
         [52826] = {
             spawns = {
@@ -86098,6 +86114,7 @@ ns.Overrides.wowhead = {
         [68519] = {subName = "Explorer's League"},
         [68535] = {subName = "Tasha's Companion"},
         [68543] = {subName = "The Entourage"},
+        [68547] = {subName = "Keeper of the Light Thingy"},
         [68549] = {subName = "Follower of Skiggit"},
         [68550] = {maxLevel = 90, minLevel = 90},
         [68552] = {maxLevel = 90, minLevel = 90},

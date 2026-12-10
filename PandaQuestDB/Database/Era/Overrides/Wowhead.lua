@@ -25540,14 +25540,6 @@ ns.Overrides.wowhead = {
                 "need to pay me for my troubles... I'll supply the bones.",
             rewardItems = {{22483, 1}},
         },
-        [9085] = {
-            description = "After you bring down the defenses of the Scourge summoning circles that have " ..
-                "appeared in the zones under attack, you will be able to confront the acolytes who " ..
-                "protect them.\n\nIn truth, these are not men. They are shadows, some of the Lich King's " ..
-                "most frightening creatures. They can be revealed using the necrotic runes they carry, " ..
-                "and then destroyed with magic or strength of arms.",
-            rewardChoices = {{23123, 5}, {23122, 5}},
-        },
         [9086] = {
             description = "Many heroes fell in the last war and many continue to perish at the hands of " ..
                 "the Scourge to this day. From the corpses of the fallen, the armor is stripped and taken " ..
@@ -25612,7 +25604,6 @@ ns.Overrides.wowhead = {
                 "craft Dreamwalker armor.",
             rewardItems = {{22495, 1}},
         },
-        [9094] = {rewardChoices = {{23084, 1}, {23081, 1}, {23082, 1}, {23078, 1}}},
         [9095] = {
             description = "As a Watcher, I was allowed access to many of Medivh's personal effects. Among " ..
                 "those items, I found the tomes most enlightening. While the majority of the books were " ..
@@ -25903,21 +25894,6 @@ ns.Overrides.wowhead = {
             rewardItems = {{22568, 1}},
         },
         [9142] = {rewardItems = {{22568, 1}}},
-        [9153] = {
-            description = "The floating necropolises of the Scourge plague the lands of Horde and " ..
-                "Alliance alike. Tanaris, the Blasted Lands, Winterspring and the Burning Steppes are " ..
-                "blanketed in the shadows of the flying fortresses.\n\nOnly through our combined efforts " ..
-                "will they be turned away.\n\nThe necropolises are supported by magical circles at " ..
-                "various points in the invaded areas. We have determined that destroying the mindless " ..
-                "hordes that surround these circles will destroy their defenses.",
-            rewardChoices = {{23123, 2}, {23122, 2}},
-        },
-        [9154] = {
-            description = "The Scourge have returned in greater numbers than we have seen before. The " ..
-                "Argent Dawn is recruiting all willing and capable men and women to defend our " ..
-                "lands.\n\nIf we share common cause, take this document to the Keeper of the Rolls at " ..
-                "Light's Hope Chapel in the Eastern Plaguelands.",
-        },
         [9165] = {
             description = "Without the help of adventurers, my caravan would have never made it! Scourge " ..
                 "were coming out of the woodwork to try and stop us from getting here.\n\n<Guard Didier " ..
@@ -26346,60 +26322,6 @@ ns.Overrides.wowhead = {
                 "break from within... Defeat the demonic being that controls the staff and return to me.",
             rewardItems = {{22631, 1}},
         },
-        [9260] = {
-            description = "The Scourge is camped upon our very doorstep; we cannot remain idle! Surely " ..
-                "you will step up to defend Stormwind from these accursed invaders?\n\nThere are strange " ..
-                "runic circles outside, glowing with the same energy that surrounds the undead and the " ..
-                "Necropolis above. They have significance, I'm certain, and I want you to find out what. " ..
-                "Thin the numbers of those aberrations while you're at it; bring me proof of their death " ..
-                "along with your results, and I will reward you. Go!",
-            rewardMoney = 100,
-        },
-        [9261] = {
-            description = "The Scourge is camped upon our very doorstep; we cannot remain idle! Surely " ..
-                "you will step up to defend Ironforge from these accursed invaders?\n\nThere are strange " ..
-                "runic circles outside, glowing with the same energy that surrounds the undead and the " ..
-                "Necropolis above. They have significance, I'm certain, and I want you to find out what. " ..
-                "Thin the numbers of those aberrations while you're at it; bring me proof of their death " ..
-                "along with your results, and I will reward you. Go!",
-            rewardMoney = 250,
-        },
-        [9262] = {
-            description = "The Scourge is camped upon our very doorstep; we cannot remain idle! Surely " ..
-                "you will step up to defend Darnassus from these accursed invaders?\n\nThere are strange " ..
-                "runic circles outside, glowing with the same energy that surrounds the undead and the " ..
-                "Necropolis above. They have significance, I'm certain, and I want you to find out what. " ..
-                "Thin the numbers of those aberrations while you're at it; bring me proof of their death " ..
-                "along with your results, and I will reward you. Go!",
-            rewardMoney = 250,
-        },
-        [9263] = {
-            description = "The Scourge is camped upon our very doorstep; we cannot remain idle! Surely " ..
-                "you will step up to defend Orgrimmar from these accursed invaders?\n\nThere are strange " ..
-                "runic circles outside, glowing with the same energy that surrounds the undead and the " ..
-                "Necropolis above. They have significance, I'm certain, and I want you to find out what. " ..
-                "Thin the numbers of those aberrations while you're at it; bring me proof of their death " ..
-                "along with your results, and I will reward you. Go!",
-            rewardMoney = 250,
-        },
-        [9264] = {
-            description = "The Scourge is camped upon our very doorstep; we cannot remain idle! Surely " ..
-                "you will step up to defend Thunder Bluff from these accursed invaders?\n\nThere are " ..
-                "strange runic circles outside, glowing with the same energy that surrounds the undead " ..
-                "and the Necropolis above. They have significance, I'm certain, and I want you to find " ..
-                "out what. Thin the numbers of those aberrations while you're at it; bring me proof of " ..
-                "their death along with your results, and I will reward you. Go!",
-            rewardMoney = 250,
-        },
-        [9265] = {
-            description = "The Scourge is camped upon our very doorstep; we cannot remain idle! Surely " ..
-                "you will step up to defend the Undercity from these accursed invaders?\n\nThere are " ..
-                "strange runic circles outside, glowing with the same energy that surrounds the undead " ..
-                "and the Necropolis above. They have significance, I'm certain, and I want you to find " ..
-                "out what. Thin the numbers of those aberrations while you're at it; bring me proof of " ..
-                "their death along with your results, and I will reward you. Go!",
-            rewardMoney = 175,
-        },
         [9269] = {
             description = "This final task will be the most difficult of all, <name>. You have faced and " ..
                 "defeated both an Old God and the Lich King's General, but now you must face the hand of " ..
@@ -26428,63 +26350,6 @@ ns.Overrides.wowhead = {
             rewardItems = {{22630, 1}},
         },
         [9272] = {rewardItems = {{22746, 1}}},
-        [9292] = {
-            description = "On the corpse of the fallen abomination, you discover a cracked crystal, " ..
-                "slowly pulsing with necrotic energy.",
-            rewardChoices = {{23123, 1}, {23122, 1}},
-        },
-        [9295] = {
-            description = "You found this letter on one of the many Scourge minions you've slain. From " ..
-                "its appearance and smell, it has been with the undead for some time. Perhaps someone at " ..
-                "Light's Hope Chapel would be interested in examining it further...",
-            rewardXP = 3300,
-        },
-        [9299] = {
-            description = "You found this letter on one of the many Scourge minions you've slain. From " ..
-                "its appearance and smell, it has been with the undead for some time. Perhaps someone at " ..
-                "Light's Hope Chapel would be interested in examining it further...",
-            rewardXP = 3300,
-        },
-        [9300] = {
-            description = "You found this letter on one of the many Scourge minions you've slain. From " ..
-                "its appearance and smell, it has been with the undead for some time. Perhaps someone at " ..
-                "Light's Hope Chapel would be interested in examining it further...",
-            rewardXP = 3300,
-        },
-        [9301] = {
-            description = "You found this letter on one of the many Scourge minions you've slain. From " ..
-                "its appearance and smell, it has been with the undead for some time. Perhaps someone at " ..
-                "Light's Hope Chapel would be interested in examining it further...",
-            rewardXP = 3300,
-        },
-        [9302] = {
-            description = "You found this letter on one of the many Scourge minions you've slain. From " ..
-                "its appearance and smell, it has been with the undead for some time. Perhaps someone at " ..
-                "Light's Hope Chapel would be interested in examining it further...",
-            rewardXP = 3300,
-        },
-        [9304] = {
-            description = "You found this letter on one of the many Scourge minions you've slain. From " ..
-                "its appearance and smell, it has been with the undead for some time. Perhaps someone at " ..
-                "Light's Hope Chapel would be interested in examining it further...",
-            rewardXP = 3300,
-        },
-        [9310] = {
-            description = "On the corpse of the fallen wight, you find a crystal that is faintly " ..
-                "radiating necrotic energy.",
-            rewardChoices = {{23123, 1}, {23122, 1}},
-        },
-        [9317] = {rewardItems = {{23122, 1}}},
-        [9318] = {rewardItems = {{23123, 1}}},
-        [9320] = {rewardItems = {{13444, 1}}},
-        [9321] = {rewardItems = {{13446, 1}}},
-        [9333] = {rewardChoices = {{23084, 1}, {23081, 1}, {23082, 1}, {23078, 1}}},
-        [9334] = {rewardItems = {{23123, 1}}},
-        [9335] = {rewardItems = {{23122, 1}}},
-        [9336] = {rewardItems = {{13446, 1}}},
-        [9337] = {rewardItems = {{13444, 1}}},
-        [9341] = {rewardItems = {{22999, 1}}},
-        [9343] = {rewardItems = {{22999, 1}}},
         [9362] = {
             description = "There isn't much time, <name>! My scrying spells have revealed a powerful " ..
                 "source of magic. I cannot leave the tower, and would ask you to kill the vile creature " ..
@@ -26966,6 +26831,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 440,
         },
+        [7848] = {spawns = {[357] = {{55.2, 53.4}, {55.2, 53.8}}}},
         [8017] = {
             spawns = {
                 [14] = {

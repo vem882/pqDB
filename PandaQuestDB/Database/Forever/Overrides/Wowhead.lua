@@ -1736,26 +1736,6 @@ ns.Overrides.wowhead = {
                     "Your acts bring honor to you, and to us.",
             },
         },
-        [7621] = {
-            objectivesText = {
-                "<class>, you are about to undergo a rigorous series of events which shall test all of " ..
-                    "your abilities. I suggest that you listen to the story that I have to tell. Be " ..
-                    "warned, you must complete this task alone. It is recommended that your allies remain " ..
-                    "at a distance. Interference by outside agents will result in a most severe " ..
-                    "punishment. Destiny has led you and you alone here. Battle with honor. Harness the " ..
-                    "Light.",
-            },
-        },
-        [7633] = {
-            objectivesText = {
-                "Your diligence and integrity has been noted, <class>. We are Ancients: Protectors of " ..
-                    "this once great forest. Our physical forms were destroyed 10,000 years ago when " ..
-                    "Archimonde and the Burning Legion marched upon Hyjal. Our spirits, however, remain " ..
-                    "intact. There are tasks that we can offer. Tasks that if completed will open up the " ..
-                    "secrets of the Ancients to you. Know this, should you complete these tasks, merely " ..
-                    "return to this rock and we shall answer the calling.",
-            },
-        },
         [7652] = {
             objectivesText = {
                 "Aright, mister, I got a hot deal for ya. I'm lookin' to offload some of these here " ..
