@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1348
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,723 NPCs, 93 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 378 NPCs, 7 objects
+- npc 52204 - Gyrotilt - updated
+  - coordinates: 7 spawn points added in The Barrens
+- npc 72545 - Mokvar the Treasurer - updated
+  - NPC level added (92)
+
 0.2.1347
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,721 NPCs, 93 objects
 - npc 37893 - Vegard the Unforgiven - updated
@@ -133,8 +141,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1338
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 374 NPCs, 6 objects
-
-0.2.1337
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,701 NPCs, 93 objects
-- object 218049 - Ritual Artifact - updated
-  - coordinates: 6 spawn points added in Isle of Thunder

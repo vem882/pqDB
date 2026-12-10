@@ -84980,6 +84980,15 @@ ns.Overrides.wowhead = {
             },
             zoneID = 40,
         },
+        [52204] = {
+            spawns = {
+                [17] = {
+                    {31.8, 46}, {34.6, 46.6}, {36.8, 47.2}, {41.6, 51.2}, {49.4, 57.6}, {54.4, 41.8},
+                    {60.2, 19},
+                },
+            },
+            zoneID = 17,
+        },
         [52211] = {spawns = {[17] = {{46.8, 37.8}}}, zoneID = 17},
         [52218] = {
             spawns = {
@@ -86749,6 +86758,7 @@ ns.Overrides.wowhead = {
         [72515] = {maxLevel = 90, minLevel = 90},
         [72536] = {subName = "Proving Grounds Instructor"},
         [72538] = {maxLevel = 75, minLevel = 75},
+        [72545] = {maxLevel = 92, minLevel = 92},
         [72546] = {maxLevel = 90, minLevel = 90},
         [72549] = {maxLevel = 89, minLevel = 89},
         [72553] = {maxLevel = 92, minLevel = 92, subName = "Shadowmage Lord"},
