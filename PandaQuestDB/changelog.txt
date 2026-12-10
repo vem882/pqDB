@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1342
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,706 NPCs, 93 objects
+- npc 53956 - Thrall - updated
+  - coordinates: 3 spawn points added in Molten Front
+- npc 53977 - Darkcaller Yanka - updated
+  - coordinates: 1 spawn point added in Tirisfal Glades
+  - coordinates: 1 spawn point added in Orgrimmar
+
 0.2.1341
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,704 NPCs, 93 objects
 - npc 68471 - Skyglaive Archer - updated
@@ -65,11 +73,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 371 NPCs, 6 objects
 - npc 35918 - Orc Scout - updated
   - coordinates: 1 spawn point added in The Lost Isles
-
-0.2.1331
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,693 NPCs, 91 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 370 NPCs, 6 objects
-- npc 50466 - Warlord Krogg - updated
-  - coordinates: 1 spawn point added in Twilight Highlands
-- npc 53959 - Thrall - updated
-  - coordinates: 5 spawn points added in Molten Front
