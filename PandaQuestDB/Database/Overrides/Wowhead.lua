@@ -85992,6 +85992,7 @@ ns.Overrides.wowhead = {
         [68885] = {maxLevel = 1, minLevel = 1},
         [68886] = {maxLevel = 1, minLevel = 1},
         [68902] = {maxLevel = 90, minLevel = 90},
+        [68905] = {subName = "Mistress of Solitude"},
         [68908] = {subName = "SI:7"},
         [68920] = {maxLevel = 93, minLevel = 93, subName = "Warchief"},
         [68922] = {subName = "Leader of the Kirin Tor"},
