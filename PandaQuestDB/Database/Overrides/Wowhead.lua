@@ -82685,6 +82685,7 @@ ns.Overrides.wowhead = {
         [37846] = {spawns = {[210] = {{74.4, 31.2}}}, zoneID = 210},
         [37857] = {spawns = {[65] = {{75, 20.4}, {75, 20.6}}}, zoneID = 65},
         [37881] = {spawns = {[65] = {{75, 20.8}, {75.8, 20.4}, {75.8, 20.8}}}, zoneID = 65},
+        [37893] = {spawns = {[65] = {{75, 20.4}, {75, 20.6}}}, zoneID = 65},
         [37946] = {
             spawns = {
                 [4714] = {
@@ -84127,6 +84128,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5841,
         },
+        [50342] = {spawns = {[15] = {{39.8, 28.2}, {40.4, 28.6}}}, zoneID = 15},
         [50343] = {spawns = {[406] = {{59.6, 64.6}, {59.8, 64}, {60, 63.2}}}, zoneID = 406},
         [50344] = {
             spawns = {
@@ -86754,6 +86756,7 @@ ns.Overrides.wowhead = {
         [72561] = {subName = "Banshee Queen"},
         [72569] = {maxLevel = 90, minLevel = 90},
         [72570] = {maxLevel = 90, minLevel = 90},
+        [72572] = {maxLevel = 90, minLevel = 90},
         [72619] = {maxLevel = 9999, minLevel = 9999},
         [72641] = {maxLevel = 90, minLevel = 90},
         [72695] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},

@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1347
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,721 NPCs, 93 objects
+- npc 37893 - Vegard the Unforgiven - updated
+  - coordinates: 2 spawn points added in Dragonblight
+- npc 50342 - Heronis - updated
+  - coordinates: 2 spawn points added in Dustwallow Marsh
+- npc 72572 - Kor'kron Dark Shaman - updated
+  - NPC level added (90)
+
 0.2.1346
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 378 NPCs, 6 objects
 
@@ -129,11 +138,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,701 NPCs, 93 objects
 - object 218049 - Ritual Artifact - updated
   - coordinates: 6 spawn points added in Isle of Thunder
-
-0.2.1336
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,701 NPCs, 92 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 373 NPCs, 6 objects
-- npc 10954 - Bloodletter - updated
-  - coordinates: 6 spawn points added in Eastern Plaguelands
-- npc 71113 - Kor'kron Deadeye - updated
-  - NPC level added (90)
