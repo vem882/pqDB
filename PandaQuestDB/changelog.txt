@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1351
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,727 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 380 NPCs, 7 objects
+- npc 51018 - Zormus - updated
+  - coordinates: 4 spawn points added in Badlands
+
 0.2.1350
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,726 NPCs, 94 objects
 - npc 53241 - Dragon Disc - updated
@@ -142,8 +148,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,704 NPCs, 93 objects
 - npc 68471 - Skyglaive Archer - updated
   - NPC level added (90)
-
-0.2.1340
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,703 NPCs, 93 objects
-- npc 11466 - Highborne Summoner - updated
-  - NPC title added (House of Shen'dralar)
