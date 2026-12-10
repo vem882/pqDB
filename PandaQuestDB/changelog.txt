@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1313
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,670 NPCs, 87 objects
+- npc 51801 - Honor Hold Defender - updated
+  - coordinates: 4 spawn points added in Hellfire Peninsula
+- npc 70375 - Bound Water Elemental - updated
+  - NPC title added (Lady Jaina Proudmoore's Guardian)
+  - NPC level added (90)
+- npc 71097 - Ragefire Peon - updated
+  - NPC level added (90)
+- npc 71276 - The Prophet Skeram - updated
+  - NPC level added (9,999)
+
 0.2.1312
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,666 NPCs, 87 objects
 - npc 50955 - Carcinak - updated
@@ -74,10 +86,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 36 spawn points added in Ruins of Gilneas
 - npc 70702 - Flame Hound - updated
   - NPC level added (90)
-
-0.2.1302
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,647 NPCs, 86 objects
-- npc 69006 - Lion's Vindicator - updated
-  - NPC level added (90)
-- npc 70335 - Ji Firepaw - updated
-  - NPC title added (Master of Huojin)
