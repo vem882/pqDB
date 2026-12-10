@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1327
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,688 NPCs, 91 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 368 NPCs, 6 objects
+- npc 39820 - Rocket Launcher - updated
+  - coordinates: 5 spawn points added in Dun Morogh
+
 0.2.1326
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,687 NPCs, 91 objects
 - npc 39374 - Warhound - updated
@@ -79,6 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 14 spawn points added in Dread Wastes
   - coordinates: 6 spawn points added in Krasarang Wilds
   - coordinates: also changed in 2 more zones
-
-0.2.1316
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 360 NPCs, 6 objects
