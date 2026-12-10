@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1316
+- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 360 NPCs, 6 objects
+
 0.2.1315
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,672 NPCs, 88 objects
 - npc 70090 - Silver Covenant Assassin - updated
@@ -80,9 +83,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Valley of the Four Winds
 - npc 50929 - Little Bjorn - updated
   - coordinates: 2 spawn points added in Hillsbrad Foothills
-
-0.2.1305
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,651 NPCs, 87 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 358 NPCs, 6 objects
-- npc 19287 - Invading Voidwalker - updated
-  - coordinates: 12 spawn points added in Blasted Lands
