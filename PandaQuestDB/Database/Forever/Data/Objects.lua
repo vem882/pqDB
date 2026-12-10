@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.19.0+v1.1.12 (Forever database + corrections from QuestieDB 1.1.12). DO NOT EDIT.
--- Built: 2026-12-09T14:11:41Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.19.1+v1.1.13 (Forever database + corrections from QuestieDB 1.1.13). DO NOT EDIT.
+-- Built: 2026-12-10T16:10:56Z. Schema version 1.
 -- Format: ns.Data.objects is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- objectKeys schema (7 fields). Load with loadstring(ns.Data.objects)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -7168,6 +7168,7 @@ ns.Data.objects = [=[return {
 [649103] = {"Moist Crystal Fragment",nil,nil,{[16667]={{-1,-1}}},16667},
 [649125] = {"Grave Marker",nil,nil,{[616]={{22.4,50.35},{27.75,60.72}}},616},
 [649232] = {"Marsh Gas Vent",nil,nil,{[16591]={{59.52,59.22},{60.15,60.86},{60.18,58.58},{60.69,59.46},{60.93,57.69},{60.98,61.08},{61.84,60.75},{62.34,55.18},{62.34,59.01},{62.36,57.1},{63.23,57.49},{63.39,58.87},{63.61,54.91},{64.21,56.63}}},16591},
+[649370] = {"Freshwater Spout",nil,nil,{[16591]={{61.97,56.26}}},16591},
 [649374] = {"Vibrant Flower",nil,nil,{[16651]={{63.08,78.48},{63.24,76.71},{63.4,74.64},{63.57,78.84},{63.74,69.84},{64.02,70.38},{64.23,77.64},{64.42,74.45},{64.95,69.07},{65.4,64.35},{65.93,58.78},{65.93,77.97},{66.58,61.12},{66.71,61.62},{66.95,59.87},{67.25,60.59},{67.55,66.82},{67.85,63.17},{68.22,71.58},{69.36,73.17},{70.75,72.54},{73.39,73.68}}},16651},
 [650219] = {"The Jewel of the Horizon",nil,nil,{[616]={{47.75,59.47}}},616},
 [650227] = {"Azgalor's Remains",nil,nil,{[616]={{49.39,34.48}}},616},
