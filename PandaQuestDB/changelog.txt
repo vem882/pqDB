@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1326
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,687 NPCs, 91 objects
+- npc 39374 - Warhound - updated
+  - coordinates: 3 spawn points added in Tanaris
+- npc 51002 - Scorpoxx - updated
+  - coordinates: 6 spawn points added in Searing Gorge
+- npc 68237 - Tyrande Whisperwind - updated
+  - NPC title added (High Priestess of Elune)
+  - NPC level added (9,999)
+
 0.2.1325
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 366 NPCs, 6 objects
 
@@ -72,13 +82,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1316
 - database - TBC Anniversary: data from the PandaQuest portal: 5,334 quests, 360 NPCs, 6 objects
-
-0.2.1315
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,672 NPCs, 88 objects
-- npc 70090 - Silver Covenant Assassin - updated
-  - NPC level added (90)
-- object 207187 - Orc Archaeology Find - updated
-  - coordinates: 40 spawn points added in Hellfire Peninsula
-  - coordinates: 40 spawn points added in Nagrand
-  - coordinates: 31 spawn points added in Terokkar Forest
-  - coordinates: 17 spawn points added in Shadowmoon Valley
