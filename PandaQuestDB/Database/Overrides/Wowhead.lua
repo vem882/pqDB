@@ -74948,6 +74948,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 33,
         },
+        [11466] = {subName = "House of Shen'dralar"},
         [11486] = {subName = "Ruler of the Shen'dralar"},
         [11548] = {spawns = {[16] = {{11.4, 78}}}, zoneID = 16},
         [11610] = {spawns = {[28] = {{52, 28}}}, zoneID = 28},
