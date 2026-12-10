@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1364
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,750 NPCs, 94 objects
+- npc 71089 - Sunwalker Dezco - updated
+  - NPC title added (Dawnchaser Chieftain)
+
 0.2.1363
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,749 NPCs, 94 objects
 - npc 35835 - Shipwrecker - updated
@@ -73,16 +78,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 381 NPCs, 7 objects
 - npc 68245 - Pandaren Laborer - updated
   - NPC level added (85)
-
-0.2.1353
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,731 NPCs, 94 objects
-- npc 11690 - Gnarlpine Instigator - updated
-  - coordinates: 3 spawn points added in Teldrassil
-- npc 34721 - Chief Officer Ograh - updated
-  - coordinates: 19 spawn points added in The Barrens
-  - coordinates: 14 spawn points added in Mulgore
-  - coordinates: 4 spawn points added in Durotar
-  - coordinates: 4 spawn points added in Thunder Bluff
-  - coordinates: also changed in 1 more zone
-- npc 50995 - Bruiser - updated
-  - coordinates: 1 spawn point added in Winterspring
