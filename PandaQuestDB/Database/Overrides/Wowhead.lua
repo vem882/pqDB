@@ -82751,6 +82751,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 1,
         },
+        [39374] = {spawns = {[440] = {{51.4, 28.4}, {51.6, 28.2}, {51.6, 28.6}}}, zoneID = 440},
         [39382] = {spawns = {[357] = {{62.2, 28}, {62.4, 29.2}, {62.6, 29.2}}}, zoneID = 357},
         [39478] = {
             spawns = {
@@ -84674,6 +84675,12 @@ ns.Overrides.wowhead = {
             zoneID = 3,
         },
         [51001] = {spawns = {[400] = {{81.4, 96.4}, {81.8, 96}, {82.2, 95.2}}}, zoneID = 400},
+        [51002] = {
+            spawns = {
+                [51] = {{16.6, 37.2}, {17.2, 38.6}, {17.4, 38.2}, {17.6, 39.6}, {18.2, 38.4}, {18.2, 38.8}},
+            },
+            zoneID = 51,
+        },
         [51007] = {
             spawns = {
                 [3] = {{26.2, 38.4}, {26.4, 37.2}, {26.4, 38.6}, {26.6, 38.8}, {26.8, 38}, {27.6, 38.4}},
@@ -85906,6 +85913,7 @@ ns.Overrides.wowhead = {
         [68225] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
         [68226] = {subName = "Flight Master"},
         [68234] = {subName = "Earthen Ring"},
+        [68237] = {maxLevel = 9999, minLevel = 9999, subName = "High Priestess of Elune"},
         [68242] = {subName = "King of Stormwind"},
         [68243] = {maxLevel = 85, minLevel = 85},
         [68246] = {maxLevel = 85, minLevel = 85},
