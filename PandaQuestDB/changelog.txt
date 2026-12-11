@@ -2,6 +2,20 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1382
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,785 NPCs, 94 objects
+- npc 14454 - The Windreaver - updated
+  - coordinates: 40 spawn points added in Silithus
+- npc 56055 - Kupp Coincare - updated
+  - coordinates: 2 spawn points added in Darkmoon Island
+- npc 56914 - Flamebringer - updated
+  - coordinates: 40 spawn points added in Grizzly Hills
+- npc 57893 - Blackwyrm Bruiser - updated
+  - coordinates: 40 spawn points added in Deadwind Pass
+- npc 73326 - Mystic Quillstar - updated
+  - NPC title added (Arcane Reforger)
+  - NPC level added (90)
+
 0.2.1381
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,780 NPCs, 94 objects
 - npc 50905 - Cida - updated
@@ -74,14 +88,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1372
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 393 NPCs, 7 objects
-
-0.2.1371
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,763 NPCs, 94 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 162 NPCs, 9 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 391 NPCs, 7 objects
-- npc 11817 - Krah'ranik - updated
-  - coordinates: 1 spawn point added in Darkshore
-- npc 50892 - Cyn - updated
-  - coordinates: 3 spawn points added in Thousand Needles
-- npc 60122 - Shao-Tien Commander - updated
-  - coordinates: 29 spawn points added in Vale of Eternal Blossoms
