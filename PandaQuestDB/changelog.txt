@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1376
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 394 NPCs, 7 objects
+
 0.2.1375
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,771 NPCs, 94 objects
 - npc 9694 - Slavering Ember Worg - updated
@@ -76,8 +79,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in Stonetalon Mountains
 - npc 50937 - Hamhide - updated
   - coordinates: 5 spawn points added in Western Plaguelands
-
-0.2.1365
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,751 NPCs, 94 objects
-- npc 50930 - Hibernus the Sleeper - updated
-  - coordinates: 4 spawn points added in Tirisfal Glades
