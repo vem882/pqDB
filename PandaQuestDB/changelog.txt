@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1386
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,793 NPCs, 94 objects
+- npc 39819 - Irradiated Mechano-Tank - updated
+  - coordinates: 16 spawn points added in Dun Morogh
+
 0.2.1385
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,792 NPCs, 94 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 395 NPCs, 7 objects
@@ -83,14 +88,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1376
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 394 NPCs, 7 objects
-
-0.2.1375
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,771 NPCs, 94 objects
-- npc 9694 - Slavering Ember Worg - updated
-  - coordinates: 40 spawn points added in Burning Steppes
-- npc 50731 - Blackfang - updated
-  - coordinates: 4 spawn points added in Badlands
-- npc 50947 - Varah - updated
-  - coordinates: 7 spawn points added in Eastern Plaguelands
-- npc 69548 - Shadowed Loa Spirit - updated
-  - NPC level added (92)
