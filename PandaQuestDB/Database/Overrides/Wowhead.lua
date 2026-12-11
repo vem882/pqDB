@@ -84807,6 +84807,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5785,
         },
+        [50864] = {spawns = {[361] = {{59.2, 7.8}, {59.4, 6.8}, {59.6, 6.8}}}, zoneID = 361},
         [50874] = {spawns = {[406] = {{44.4, 49.4}, {44.4, 49.6}}}, zoneID = 406},
         [50875] = {spawns = {[15] = {{34, 70.2}, {34, 70.6}, {34.6, 71.2}, {34.8, 70}}}, zoneID = 15},
         [50876] = {
@@ -86822,6 +86823,7 @@ ns.Overrides.wowhead = {
         [71424] = {subName = "The Black Prince"},
         [71426] = {subName = "The Black Prince"},
         [71440] = {subName = "Heals nearby party members."},
+        [71443] = {maxLevel = 60, minLevel = 60, spawns = {[6757] = {{34.6, 52.2}}}, zoneID = 6757},
         [71444] = {maxLevel = 1, minLevel = 1, spawns = {[6757] = {{34.8, 51.4}}}, zoneID = 6757},
         [71462] = {maxLevel = 1, minLevel = 1},
         [71467] = {maxLevel = 90, minLevel = 90},
@@ -86926,6 +86928,7 @@ ns.Overrides.wowhead = {
         [72264] = {maxLevel = 92, minLevel = 92},
         [72289] = {subName = "The Vale Rumbler"},
         [72302] = {subName = "Leader of the Kirin Tor"},
+        [72312] = {subName = "The King's Royal Guard"},
         [72313] = {maxLevel = 89, minLevel = 89, subName = "The King's Royal Guard"},
         [72315] = {subName = "Turalyon's Might"},
         [72316] = {subName = "The Lion's Eye"},
