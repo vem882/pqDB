@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1403
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 404 NPCs, 7 objects
+
 0.2.1402
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,816 NPCs, 95 objects
 - npc 71591 - Automated Shredder - updated
@@ -52,10 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,809 NPCs, 94 objects
 - npc 64612 - Observer Owl - updated
   - coordinates: 14 spawn points added in Vale of Eternal Blossoms
-
-0.2.1392
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,808 NPCs, 94 objects
-- npc 50895 - Volux - updated
-  - coordinates: 1 spawn point added in Stonetalon Mountains
-- npc 70493 - Direhorn - updated
-  - NPC level added (90)
