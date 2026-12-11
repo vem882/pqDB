@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1384
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,789 NPCs, 94 objects
+- npc 60294 - Gasaran - updated
+  - coordinates: 5 spawn points added in Vale of Eternal Blossoms
+- npc 72263 - Essence of Corruption - updated
+  - NPC level added (92)
+
 0.2.1383
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,787 NPCs, 94 objects
 - npc 51518 - Loch Modan Mountaineer - updated
@@ -87,8 +94,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Timeless Isle
 - npc 72312 - Highguard Kailus - updated
   - NPC title added (The King's Royal Guard)
-
-0.2.1373
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,764 NPCs, 94 objects
-- npc 54067 - Jaga - updated
-  - coordinates: 1 spawn point added in Orgrimmar

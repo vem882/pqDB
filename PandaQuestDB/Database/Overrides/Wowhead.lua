@@ -85819,6 +85819,10 @@ ns.Overrides.wowhead = {
             zoneID = 5840,
         },
         [60272] = {spawns = {[5840] = {{78.8, 35.4}, {78.8, 35.6}}}, zoneID = 5840},
+        [60294] = {
+            spawns = {[5840] = {{20.4, 21.2}, {21.2, 19.4}, {21.4, 20}, {21.6, 20}, {22, 22.6}}},
+            zoneID = 5840,
+        },
         [60297] = {
             spawns = {
                 [5840] = {
@@ -87042,6 +87046,7 @@ ns.Overrides.wowhead = {
         [72193] = {subName = "The Gushing Maw"},
         [72249] = {subName = "The Last Brood of Galakrond"},
         [72254] = {maxLevel = 90, minLevel = 90},
+        [72263] = {maxLevel = 92, minLevel = 92},
         [72264] = {maxLevel = 92, minLevel = 92},
         [72289] = {subName = "The Vale Rumbler"},
         [72302] = {subName = "Leader of the Kirin Tor"},
