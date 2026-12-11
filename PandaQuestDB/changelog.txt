@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1375
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,771 NPCs, 94 objects
+- npc 9694 - Slavering Ember Worg - updated
+  - coordinates: 40 spawn points added in Burning Steppes
+- npc 50731 - Blackfang - updated
+  - coordinates: 4 spawn points added in Badlands
+- npc 50947 - Varah - updated
+  - coordinates: 7 spawn points added in Eastern Plaguelands
+- npc 69548 - Shadowed Loa Spirit - updated
+  - NPC level added (92)
+
 0.2.1374
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,767 NPCs, 94 objects
 - npc 50864 - Thicket - updated
@@ -70,8 +81,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,751 NPCs, 94 objects
 - npc 50930 - Hibernus the Sleeper - updated
   - coordinates: 4 spawn points added in Tirisfal Glades
-
-0.2.1364
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,750 NPCs, 94 objects
-- npc 71089 - Sunwalker Dezco - updated
-  - NPC title added (Dawnchaser Chieftain)
