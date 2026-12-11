@@ -2,6 +2,24 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1388
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,801 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 397 NPCs, 7 objects
+- npc 25079 - Deathguard Fowles - updated
+  - coordinates: 9 spawn points added in Orgrimmar
+  - coordinates: 7 spawn points added in Tirisfal Glades
+  - coordinates: 4 spawn points added in Durotar
+- npc 34067 - Splintertree Demolisher - updated
+  - coordinates: 1 spawn point added in Ashenvale
+- npc 39480 - Budd - updated
+  - coordinates: 21 spawn points added in Stormwind City
+  - coordinates: 21 spawn points added in Kelp'thar Forest
+  - coordinates: 12 spawn points added in Vashj'ir
+- npc 59238 - Twisted Tormentor - updated
+  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
+- npc 71543 - Immerseus - updated
+  - NPC title added (Tears of the Vale)
+
 0.2.1387
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,796 NPCs, 94 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 396 NPCs, 7 objects
@@ -87,11 +105,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in The Cape of Stranglethorn
 - npc 72430 - Shan'ti - updated
   - NPC title added (Fruit Vendor)
-
-0.2.1377
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,773 NPCs, 94 objects
-- npc 68066 - Fire Head - updated
-  - NPC title added (Head of Megaera)
-- npc 70225 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
