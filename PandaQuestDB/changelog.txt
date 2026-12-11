@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1373
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,764 NPCs, 94 objects
+- npc 54067 - Jaga - updated
+  - coordinates: 1 spawn point added in Orgrimmar
+
 0.2.1372
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 393 NPCs, 7 objects
 
@@ -67,8 +72,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Azshara
 - npc 68740 - Fennie Hornswaggle - updated
   - NPC title added (Explorer's League)
-
-0.2.1362
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,747 NPCs, 94 objects
-- npc 53289 - Leyara - updated
-  - coordinates: 3 spawn points added in Ashenvale
