@@ -87245,6 +87245,7 @@ ns.Overrides.wowhead = {
         [73212] = {subName = "Regent Lord of Quel'Thalas"},
         [73213] = {subName = "Banshee Queen"},
         [73217] = {subName = "Leader of the Bilgewater Cartel"},
+        [73266] = {maxLevel = 90, minLevel = 90, subName = "The Timewalkers"},
         [73267] = {subName = "The Timewalkers"},
         [73280] = {subName = "High Priestess of Elune"},
         [73305] = {subName = "Timeless Artifacts"},
