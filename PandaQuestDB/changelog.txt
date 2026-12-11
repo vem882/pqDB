@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1412
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,821 NPCs, 96 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 168 NPCs, 9 objects
+- npc 72104 - Patience - updated
+  - NPC level added (25)
+
 0.2.1411
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 408 NPCs, 7 objects
 
@@ -48,8 +54,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,816 NPCs, 95 objects
 - npc 71591 - Automated Shredder - updated
   - NPC level added (92)
-
-0.2.1401
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,815 NPCs, 95 objects
-- npc 68479 - Sarannha Skyglaive - updated
-  - NPC level added (90)
