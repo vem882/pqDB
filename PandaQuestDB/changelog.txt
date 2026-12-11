@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1414
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,822 NPCs, 96 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 169 NPCs, 9 objects
+- npc 73095 - Blackfuse Engineer - updated
+  - NPC title added (Blackfuse Company)
+
 0.2.1413
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 409 NPCs, 7 objects
 
@@ -49,6 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 73266 - Warden Virgil - updated
   - NPC title added (The Timewalkers)
   - NPC level added (90)
-
-0.2.1403
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 404 NPCs, 7 objects
