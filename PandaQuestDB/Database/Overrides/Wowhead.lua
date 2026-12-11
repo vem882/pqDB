@@ -85509,6 +85509,7 @@ ns.Overrides.wowhead = {
             zoneID = 5861,
         },
         [56051] = {spawns = {[5861] = {{39, 74.4}, {42.6, 69}, {42.6, 70.2}, {43.8, 69.2}}}, zoneID = 5861},
+        [56052] = {spawns = {[5861] = {{31.2, 34.2}, {31.6, 33.6}}}, zoneID = 5861},
         [56053] = {spawns = {[5861] = {{62, 65.6}, {65, 63}}}, zoneID = 5861},
         [56054] = {spawns = {[5861] = {{69, 69.6}, {69.4, 68.4}}}, zoneID = 5861},
         [56055] = {spawns = {[5861] = {{43.8, 27.4}, {44.4, 28.6}}}, zoneID = 5861},
@@ -86406,6 +86407,7 @@ ns.Overrides.wowhead = {
         [68342] = {maxLevel = 90, minLevel = 90},
         [68345] = {maxLevel = 90, minLevel = 90},
         [68347] = {maxLevel = 90, minLevel = 90},
+        [68348] = {maxLevel = 90, minLevel = 90},
         [68349] = {maxLevel = 90, minLevel = 90},
         [68353] = {maxLevel = 90, minLevel = 90},
         [68357] = {subName = "Korune Warlord"},
@@ -86968,6 +86970,7 @@ ns.Overrides.wowhead = {
         [71519] = {maxLevel = 92, minLevel = 92},
         [71530] = {subName = "Test Realm Purveyor of PvP Pieces"},
         [71585] = {maxLevel = 40, minLevel = 40},
+        [71606] = {maxLevel = 91, minLevel = 91},
         [71610] = {maxLevel = 90, minLevel = 90},
         [71617] = {
             maxLevel = 91,
