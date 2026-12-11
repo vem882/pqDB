@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1370
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,760 NPCs, 94 objects
+- npc 48429 - First Lieutenant Wiley - updated
+  - coordinates: 40 spawn points added in Shimmering Expanse
+- npc 48837 - Gobby Nozzlerocket - updated
+  - coordinates: 1 spawn point added in Eastern Plaguelands
+- npc 50349 - Kang - updated
+  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
+- npc 50846 - Slavermaw - updated
+  - coordinates: 12 spawn points added in Searing Gorge
+
 0.2.1369
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 390 NPCs, 7 objects
 
@@ -60,13 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1360
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 385 NPCs, 7 objects
-
-0.2.1359
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,743 NPCs, 94 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 161 NPCs, 9 objects
-- npc 32354 - Leeni "Smiley" Smalls - updated
-  - coordinates: 1 spawn point added in Netherstorm
-- npc 43518 - Wild Rat - updated
-  - coordinates: 7 spawn points added in Redridge Mountains
-- npc 68501 - Ishi - updated
-  - NPC title added (Blademaster)
