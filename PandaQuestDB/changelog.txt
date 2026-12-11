@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1381
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,780 NPCs, 94 objects
+- npc 50905 - Cida - updated
+  - coordinates: 1 spawn point added in Felwood
+
 0.2.1380
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,779 NPCs, 94 objects
 - npc 49638 - Portal to Andorhal - updated
@@ -80,14 +85,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 3 spawn points added in Thousand Needles
 - npc 60122 - Shao-Tien Commander - updated
   - coordinates: 29 spawn points added in Vale of Eternal Blossoms
-
-0.2.1370
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,760 NPCs, 94 objects
-- npc 48429 - First Lieutenant Wiley - updated
-  - coordinates: 40 spawn points added in Shimmering Expanse
-- npc 48837 - Gobby Nozzlerocket - updated
-  - coordinates: 1 spawn point added in Eastern Plaguelands
-- npc 50349 - Kang - updated
-  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
-- npc 50846 - Slavermaw - updated
-  - coordinates: 12 spawn points added in Searing Gorge
