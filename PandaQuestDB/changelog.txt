@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1411
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 408 NPCs, 7 objects
+
 0.2.1410
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 167 NPCs, 9 objects
 
@@ -49,14 +52,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1401
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,815 NPCs, 95 objects
 - npc 68479 - Sarannha Skyglaive - updated
-  - NPC level added (90)
-
-0.2.1400
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,814 NPCs, 95 objects
-- npc 68764 - Willard "Bubbles" Wilcox - updated
-  - NPC title added (Rabble Rouser)
-  - NPC level added (90)
-- npc 70355 - Reliquary Pick - updated
-  - NPC title added (Reveals hidden artifacts.)
-- npc 72366 - Darkspear Headhunter - updated
   - NPC level added (90)
