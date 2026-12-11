@@ -87059,6 +87059,7 @@ ns.Overrides.wowhead = {
         [71530] = {subName = "Test Realm Purveyor of PvP Pieces"},
         [71543] = {subName = "Tears of the Vale"},
         [71585] = {maxLevel = 40, minLevel = 40},
+        [71591] = {maxLevel = 92, minLevel = 92},
         [71606] = {maxLevel = 91, minLevel = 91},
         [71610] = {maxLevel = 90, minLevel = 90},
         [71617] = {
