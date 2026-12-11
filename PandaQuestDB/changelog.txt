@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1379
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,777 NPCs, 94 objects
+- npc 27882 - Brew Bubble - updated
+  - coordinates: 12 spawn points added in Dalaran -
+  - coordinates: 2 spawn points added in Ironforge
+  - coordinates: 2 spawn points added in Thunder Bluff
+  - coordinates: 1 spawn point added in Wetlands
+  - coordinates: also changed in 6 more zones
+- npc 50931 - Mange - updated
+  - coordinates: 4 spawn points added in Western Plaguelands
+
 0.2.1378
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,775 NPCs, 94 objects
 - npc 42855 - Spirit Wolf - updated
@@ -76,6 +87,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1369
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 390 NPCs, 7 objects
-
-0.2.1368
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 388 NPCs, 7 objects
