@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1389
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,804 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 398 NPCs, 7 objects
+- npc 19407 - Azuremyst Vindicator - updated
+  - coordinates: 8 spawn points added in Blasted Lands
+- npc 42261 - Erunak Stonespeaker - updated
+  - coordinates: 21 spawn points added in Abyssal Depths
+- npc 72620 - Wavebinder Kardris - updated
+  - NPC level added (9,999)
+
 0.2.1388
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,801 NPCs, 94 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 397 NPCs, 7 objects
@@ -95,13 +105,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: also changed in 6 more zones
 - npc 50931 - Mange - updated
   - coordinates: 4 spawn points added in Western Plaguelands
-
-0.2.1378
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,775 NPCs, 94 objects
-- npc 42855 - Spirit Wolf - updated
-  - coordinates: 19 spawn points added in Stonetalon Mountains
-  - coordinates: 7 spawn points added in Feralas
-  - coordinates: 5 spawn points added in The Hinterlands
-  - coordinates: 3 spawn points added in The Cape of Stranglethorn
-- npc 72430 - Shan'ti - updated
-  - NPC title added (Fruit Vendor)
