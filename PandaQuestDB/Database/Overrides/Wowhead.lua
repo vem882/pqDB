@@ -86720,6 +86720,7 @@ ns.Overrides.wowhead = {
         [69463] = {maxLevel = 90, minLevel = 90},
         [69473] = {subName = "Fallen Keeper of Storms"},
         [69478] = {maxLevel = 9999, minLevel = 9999, subName = "Regent Lord of Quel'Thalas"},
+        [69479] = {maxLevel = 92, minLevel = 92},
         [69481] = {subName = "Regent Lord of Quel'Thalas"},
         [69485] = {maxLevel = 90, minLevel = 90},
         [69486] = {maxLevel = 90, minLevel = 90},
