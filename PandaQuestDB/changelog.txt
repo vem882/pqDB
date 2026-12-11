@@ -2,6 +2,17 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1371
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,763 NPCs, 94 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 162 NPCs, 9 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 391 NPCs, 7 objects
+- npc 11817 - Krah'ranik - updated
+  - coordinates: 1 spawn point added in Darkshore
+- npc 50892 - Cyn - updated
+  - coordinates: 3 spawn points added in Thousand Needles
+- npc 60122 - Shao-Tien Commander - updated
+  - coordinates: 29 spawn points added in Vale of Eternal Blossoms
+
 0.2.1370
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,760 NPCs, 94 objects
 - npc 48429 - First Lieutenant Wiley - updated
@@ -68,6 +79,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in The Jade Forest
 - npc 70665 - Kor'kron Dire Soldier - updated
   - NPC level added (91)
-
-0.2.1360
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 385 NPCs, 7 objects
