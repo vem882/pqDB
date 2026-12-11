@@ -74921,6 +74921,7 @@ ns.Overrides.wowhead = {
         },
         [11116] = {spawns = {[400] = {{46, 51.4}, {46, 51.6}}}, zoneID = 400},
         [11117] = {spawns = {[400] = {{45.8, 51}}}, zoneID = 400},
+        [11141] = {spawns = {[361] = {{35.4, 59}, {35.4, 59.6}, {35.6, 59}}}, zoneID = 361},
         [11180] = {
             spawns = {
                 [361] = {
@@ -86348,6 +86349,7 @@ ns.Overrides.wowhead = {
         [68140] = {maxLevel = 90, minLevel = 90},
         [68141] = {maxLevel = 90, minLevel = 90},
         [68142] = {maxLevel = 90, minLevel = 90},
+        [68143] = {maxLevel = 92, minLevel = 92},
         [68150] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68151] = {maxLevel = 9999, minLevel = 9999},
         [68154] = {maxLevel = 80, minLevel = 80},
@@ -87138,6 +87140,7 @@ ns.Overrides.wowhead = {
         [73212] = {subName = "Regent Lord of Quel'Thalas"},
         [73213] = {subName = "Banshee Queen"},
         [73217] = {subName = "Leader of the Bilgewater Cartel"},
+        [73267] = {subName = "The Timewalkers"},
         [73280] = {subName = "High Priestess of Elune"},
         [73305] = {subName = "Timeless Artifacts"},
         [73306] = {subName = "Lost Treasures of Shaohao"},

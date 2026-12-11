@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1385
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,792 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 395 NPCs, 7 objects
+- npc 11141 - Spirit of Trey Lightforge - updated
+  - coordinates: 3 spawn points added in Felwood
+- npc 68143 - Squad Leader Bosh - updated
+  - NPC level added (92)
+- npc 73267 - Watcher Bianca - updated
+  - NPC title added (The Timewalkers)
+
 0.2.1384
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,789 NPCs, 94 objects
 - npc 60294 - Gasaran - updated
@@ -84,13 +94,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 7 spawn points added in Eastern Plaguelands
 - npc 69548 - Shadowed Loa Spirit - updated
   - NPC level added (92)
-
-0.2.1374
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,767 NPCs, 94 objects
-- npc 50864 - Thicket - updated
-  - coordinates: 3 spawn points added in Felwood
-- npc 71443 - Tornado - updated
-  - NPC level added (60)
-  - coordinates: 1 spawn point added in Timeless Isle
-- npc 72312 - Highguard Kailus - updated
-  - NPC title added (The King's Royal Guard)
