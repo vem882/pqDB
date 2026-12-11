@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1402
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,816 NPCs, 95 objects
+- npc 71591 - Automated Shredder - updated
+  - NPC level added (92)
+
 0.2.1401
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,815 NPCs, 95 objects
 - npc 68479 - Sarannha Skyglaive - updated
@@ -54,6 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Stonetalon Mountains
 - npc 70493 - Direhorn - updated
   - NPC level added (90)
-
-0.2.1391
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 399 NPCs, 7 objects
