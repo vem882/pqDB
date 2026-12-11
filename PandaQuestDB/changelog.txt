@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1367
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,756 NPCs, 94 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 387 NPCs, 7 objects
+- npc 32365 - Lady Sylvanas Windrunner - updated
+  - coordinates: 12 spawn points added in Undercity
+  - coordinates: 4 spawn points added in Orgrimmar
+- npc 34565 - Innocuous Townsman - updated
+  - coordinates: 5 spawn points added in Hillsbrad Foothills
+
 0.2.1366
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,754 NPCs, 94 objects
 - npc 50768 - Garn the Toxic - updated
@@ -65,11 +74,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,739 NPCs, 94 objects
 - npc 51013 - Rockhide the Immovable - updated
   - coordinates: 2 spawn points added in Townlong Steppes
-
-0.2.1356
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,738 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 383 NPCs, 7 objects
-- npc 40189 - Jun'do the Traitor - updated
-  - coordinates: 9 spawn points added in Durotar
-- npc 50986 - Goldenback - updated
-  - coordinates: 1 spawn point added in Stonetalon Mountains
