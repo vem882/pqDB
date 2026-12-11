@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1395
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,809 NPCs, 95 objects
+- object 209582 - Scroll of Sorrow - updated
+  - coordinates: 2 spawn points added in The Jade Forest
+
 0.2.1394
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 400 NPCs, 7 objects
 
@@ -79,10 +84,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 73267 - Watcher Bianca - updated
   - NPC title added (The Timewalkers)
-
-0.2.1384
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,789 NPCs, 94 objects
-- npc 60294 - Gasaran - updated
-  - coordinates: 5 spawn points added in Vale of Eternal Blossoms
-- npc 72263 - Essence of Corruption - updated
-  - NPC level added (92)
