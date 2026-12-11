@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1417
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,823 NPCs, 96 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 412 NPCs, 7 objects
+- npc 66771 - Corbeau effront - updated
+  - coordinates: 6 spawn points added in Valley of the Four Winds
+  - coordinates: 4 spawn points added in Vale of Eternal Blossoms
+  - coordinates: 2 spawn points added in Kun-Lai Summit
+  - coordinates: 2 spawn points added in Dread Wastes
+
 0.2.1416
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 411 NPCs, 7 objects
 
@@ -47,7 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 166 NPCs, 9 objects
 - object 223098 - Moss-Covered Chest - updated
   - coordinates: 2 spawn points added in Timeless Isle
-
-0.2.1406
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 165 NPCs, 9 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 406 NPCs, 7 objects
