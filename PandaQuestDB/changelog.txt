@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1392
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,808 NPCs, 94 objects
+- npc 50895 - Volux - updated
+  - coordinates: 1 spawn point added in Stonetalon Mountains
+- npc 70493 - Direhorn - updated
+  - NPC level added (90)
+
 0.2.1391
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 399 NPCs, 7 objects
 
@@ -92,8 +99,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 73326 - Mystic Quillstar - updated
   - NPC title added (Arcane Reforger)
   - NPC level added (90)
-
-0.2.1381
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,780 NPCs, 94 objects
-- npc 50905 - Cida - updated
-  - coordinates: 1 spawn point added in Felwood

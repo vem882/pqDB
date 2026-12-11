@@ -84974,6 +84974,7 @@ ns.Overrides.wowhead = {
             zoneID = 45,
         },
         [50892] = {spawns = {[400] = {{55.2, 40.4}, {55.2, 40.6}, {55.2, 41.8}}}, zoneID = 400},
+        [50895] = {spawns = {[406] = {{39.8, 46}}}, zoneID = 406},
         [50901] = {spawns = {[15] = {{41.4, 43.8}, {42, 42.2}, {42, 42.6}}}, zoneID = 15},
         [50903] = {
             spawns = {
@@ -86908,6 +86909,7 @@ ns.Overrides.wowhead = {
         [70476] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [70478] = {maxLevel = 90, minLevel = 90},
         [70480] = {maxLevel = 90, minLevel = 90},
+        [70493] = {maxLevel = 90, minLevel = 90},
         [70499] = {subName = "Purveyor of PvP Pieces"},
         [70501] = {maxLevel = 90, minLevel = 90},
         [70509] = {maxLevel = 90, minLevel = 90},
