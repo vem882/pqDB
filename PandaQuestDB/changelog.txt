@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1380
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,779 NPCs, 94 objects
+- npc 49638 - Portal to Andorhal - updated
+  - coordinates: 1 spawn point added in The Cape of Stranglethorn
+- npc 50778 - Ironweb - updated
+  - coordinates: 4 spawn points added in Western Plaguelands
+
 0.2.1379
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,777 NPCs, 94 objects
 - npc 27882 - Brew Bubble - updated
@@ -84,6 +91,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Vale of Eternal Blossoms
 - npc 50846 - Slavermaw - updated
   - coordinates: 12 spawn points added in Searing Gorge
-
-0.2.1369
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 390 NPCs, 7 objects
