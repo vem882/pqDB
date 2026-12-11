@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1400
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,814 NPCs, 95 objects
+- npc 68764 - Willard "Bubbles" Wilcox - updated
+  - NPC title added (Rabble Rouser)
+  - NPC level added (90)
+- npc 70355 - Reliquary Pick - updated
+  - NPC title added (Reveals hidden artifacts.)
+- npc 72366 - Darkspear Headhunter - updated
+  - NPC level added (90)
+
 0.2.1399
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,811 NPCs, 95 objects
 - npc 70170 - Sunwalker Dezco - updated
@@ -49,13 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Eastern Plaguelands
 - npc 70501 - Silver Covenant Hippogryph - updated
   - NPC level added (90)
-
-0.2.1389
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,804 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 398 NPCs, 7 objects
-- npc 19407 - Azuremyst Vindicator - updated
-  - coordinates: 8 spawn points added in Blasted Lands
-- npc 42261 - Erunak Stonespeaker - updated
-  - coordinates: 21 spawn points added in Abyssal Depths
-- npc 72620 - Wavebinder Kardris - updated
-  - NPC level added (9,999)
