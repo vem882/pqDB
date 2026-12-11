@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1393
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,809 NPCs, 94 objects
+- npc 64612 - Observer Owl - updated
+  - coordinates: 14 spawn points added in Vale of Eternal Blossoms
+
 0.2.1392
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,808 NPCs, 94 objects
 - npc 50895 - Volux - updated
@@ -85,17 +90,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 18 spawn points added in Loch Modan
 - npc 60444 - Swirling Mists - updated
   - coordinates: 1 spawn point added in Krasarang Wilds
-
-0.2.1382
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,785 NPCs, 94 objects
-- npc 14454 - The Windreaver - updated
-  - coordinates: 40 spawn points added in Silithus
-- npc 56055 - Kupp Coincare - updated
-  - coordinates: 2 spawn points added in Darkmoon Island
-- npc 56914 - Flamebringer - updated
-  - coordinates: 40 spawn points added in Grizzly Hills
-- npc 57893 - Blackwyrm Bruiser - updated
-  - coordinates: 40 spawn points added in Deadwind Pass
-- npc 73326 - Mystic Quillstar - updated
-  - NPC title added (Arcane Reforger)
-  - NPC level added (90)
