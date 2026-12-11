@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1405
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 164 NPCs, 9 objects
+
 0.2.1404
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,817 NPCs, 95 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 405 NPCs, 7 objects
@@ -54,6 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,809 NPCs, 95 objects
 - object 209582 - Scroll of Sorrow - updated
   - coordinates: 2 spawn points added in The Jade Forest
-
-0.2.1394
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 400 NPCs, 7 objects
