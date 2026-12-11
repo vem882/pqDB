@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1396
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,810 NPCs, 95 objects
+- npc 69479 - Beast of Nightmares - updated
+  - NPC level added (92)
+
 0.2.1395
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,809 NPCs, 95 objects
 - object 209582 - Scroll of Sorrow - updated
@@ -74,13 +79,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,793 NPCs, 94 objects
 - npc 39819 - Irradiated Mechano-Tank - updated
   - coordinates: 16 spawn points added in Dun Morogh
-
-0.2.1385
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,792 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 395 NPCs, 7 objects
-- npc 11141 - Spirit of Trey Lightforge - updated
-  - coordinates: 3 spawn points added in Felwood
-- npc 68143 - Squad Leader Bosh - updated
-  - NPC level added (92)
-- npc 73267 - Watcher Bianca - updated
-  - NPC title added (The Timewalkers)
