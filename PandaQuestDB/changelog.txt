@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1399
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,811 NPCs, 95 objects
+- npc 70170 - Sunwalker Dezco - updated
+  - NPC title added (Dawnchaser Chieftain)
+  - NPC level added (90)
+
 0.2.1398
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 403 NPCs, 7 objects
 
@@ -53,21 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 21 spawn points added in Abyssal Depths
 - npc 72620 - Wavebinder Kardris - updated
   - NPC level added (9,999)
-
-0.2.1388
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,801 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 397 NPCs, 7 objects
-- npc 25079 - Deathguard Fowles - updated
-  - coordinates: 9 spawn points added in Orgrimmar
-  - coordinates: 7 spawn points added in Tirisfal Glades
-  - coordinates: 4 spawn points added in Durotar
-- npc 34067 - Splintertree Demolisher - updated
-  - coordinates: 1 spawn point added in Ashenvale
-- npc 39480 - Budd - updated
-  - coordinates: 21 spawn points added in Stormwind City
-  - coordinates: 21 spawn points added in Kelp'thar Forest
-  - coordinates: 12 spawn points added in Vashj'ir
-- npc 59238 - Twisted Tormentor - updated
-  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
-- npc 71543 - Immerseus - updated
-  - NPC title added (Tears of the Vale)
