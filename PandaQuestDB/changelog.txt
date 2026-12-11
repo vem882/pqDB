@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1404
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,817 NPCs, 95 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 405 NPCs, 7 objects
+- npc 73266 - Warden Virgil - updated
+  - NPC title added (The Timewalkers)
+  - NPC level added (90)
+
 0.2.1403
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 404 NPCs, 7 objects
 
@@ -50,8 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1394
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 400 NPCs, 7 objects
-
-0.2.1393
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,809 NPCs, 94 objects
-- npc 64612 - Observer Owl - updated
-  - coordinates: 14 spawn points added in Vale of Eternal Blossoms
