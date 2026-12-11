@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1409
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,820 NPCs, 96 objects
+- npc 70983 - T440 Dual-Mode Robot - updated
+  - NPC level added (93)
+- npc 71055 - Kor'kron Spotter - updated
+  - NPC level added (90)
+
 0.2.1408
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,818 NPCs, 96 objects
 - npc 71328 - Lieutenant Fuseblast - updated
@@ -56,6 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70170 - Sunwalker Dezco - updated
   - NPC title added (Dawnchaser Chieftain)
   - NPC level added (90)
-
-0.2.1398
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 403 NPCs, 7 objects
