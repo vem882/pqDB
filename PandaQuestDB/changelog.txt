@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1398
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 403 NPCs, 7 objects
+
 0.2.1397
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 163 NPCs, 9 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 402 NPCs, 7 objects
@@ -68,13 +71,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 40 spawn points added in Vale of Eternal Blossoms
 - npc 71543 - Immerseus - updated
   - NPC title added (Tears of the Vale)
-
-0.2.1387
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,796 NPCs, 94 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 396 NPCs, 7 objects
-- npc 56052 - Zazla - updated
-  - coordinates: 2 spawn points added in Darkmoon Island
-- npc 68348 - Krasari Stalker - updated
-  - NPC level added (90)
-- npc 71606 - Deactivated Missile Turret - updated
-  - NPC level added (91)
