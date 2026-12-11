@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1413
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 409 NPCs, 7 objects
+
 0.2.1412
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,821 NPCs, 96 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 168 NPCs, 9 objects
@@ -49,8 +52,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1403
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 404 NPCs, 7 objects
-
-0.2.1402
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,816 NPCs, 95 objects
-- npc 71591 - Automated Shredder - updated
-  - NPC level added (92)
