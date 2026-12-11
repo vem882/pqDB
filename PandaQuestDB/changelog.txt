@@ -2,6 +2,16 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1374
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,767 NPCs, 94 objects
+- npc 50864 - Thicket - updated
+  - coordinates: 3 spawn points added in Felwood
+- npc 71443 - Tornado - updated
+  - NPC level added (60)
+  - coordinates: 1 spawn point added in Timeless Isle
+- npc 72312 - Highguard Kailus - updated
+  - NPC title added (The King's Royal Guard)
+
 0.2.1373
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,764 NPCs, 94 objects
 - npc 54067 - Jaga - updated
@@ -65,10 +75,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,750 NPCs, 94 objects
 - npc 71089 - Sunwalker Dezco - updated
   - NPC title added (Dawnchaser Chieftain)
-
-0.2.1363
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,749 NPCs, 94 objects
-- npc 35835 - Shipwrecker - updated
-  - coordinates: 40 spawn points added in Azshara
-- npc 68740 - Fennie Hornswaggle - updated
-  - NPC title added (Explorer's League)
