@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1415
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 410 NPCs, 7 objects
+
 0.2.1414
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,822 NPCs, 96 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 169 NPCs, 9 objects
@@ -48,10 +51,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1405
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 164 NPCs, 9 objects
-
-0.2.1404
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,817 NPCs, 95 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 405 NPCs, 7 objects
-- npc 73266 - Warden Virgil - updated
-  - NPC title added (The Timewalkers)
-  - NPC level added (90)
