@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1401
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,815 NPCs, 95 objects
+- npc 68479 - Sarannha Skyglaive - updated
+  - NPC level added (90)
+
 0.2.1400
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,814 NPCs, 95 objects
 - npc 68764 - Willard "Bubbles" Wilcox - updated
@@ -52,10 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1391
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 399 NPCs, 7 objects
-
-0.2.1390
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,806 NPCs, 94 objects
-- npc 14484 - Injured Peasant - updated
-  - coordinates: 4 spawn points added in Eastern Plaguelands
-- npc 70501 - Silver Covenant Hippogryph - updated
-  - NPC level added (90)
