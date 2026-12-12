@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1463
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 435 NPCs, 7 objects
+
 0.2.1462
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 434 NPCs, 7 objects
 
@@ -53,8 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1453
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 432 NPCs, 7 objects
-
-0.2.1452
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,847 NPCs, 96 objects
-- npc 69153 - Living Sand - updated
-  - NPC level added (92)
