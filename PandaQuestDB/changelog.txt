@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1470
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 440 NPCs, 7 objects
+
 0.2.1469
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,862 NPCs, 97 objects
 - npc 72180 - Gordul - updated
@@ -84,9 +87,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,855 NPCs, 97 objects
 - npc 70301 - Softpaws - updated
   - NPC title added (Riding Trainer)
-
-0.2.1459
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,854 NPCs, 97 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 433 NPCs, 7 objects
-- npc 69821 - Thunder Lord - updated
-  - NPC title added (The Emperor's Shield)
