@@ -87198,6 +87198,7 @@ ns.Overrides.wowhead = {
         [72152] = {maxLevel = 40, minLevel = 40, subName = "Warlock Trainer"},
         [72157] = {subName = "Reagents"},
         [72159] = {subName = "Staff Merchant"},
+        [72161] = {subName = "Shadowmage Lord"},
         [72173] = {subName = "Blade Merchant"},
         [72174] = {subName = "Poison Supplies"},
         [72175] = {subName = "Rogue Trainer"},
