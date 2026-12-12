@@ -2,6 +2,10 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1428
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 170 NPCs, 10 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 419 NPCs, 7 objects
+
 0.2.1427
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,830 NPCs, 96 objects
 - npc 71897 - Nairn - updated
@@ -48,12 +52,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1418
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 169 NPCs, 10 objects
-
-0.2.1417
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,823 NPCs, 96 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 412 NPCs, 7 objects
-- npc 66771 - Corbeau effront - updated
-  - coordinates: 6 spawn points added in Valley of the Four Winds
-  - coordinates: 4 spawn points added in Vale of Eternal Blossoms
-  - coordinates: 2 spawn points added in Kun-Lai Summit
-  - coordinates: 2 spawn points added in Dread Wastes
