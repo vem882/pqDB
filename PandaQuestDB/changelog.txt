@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1427
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,830 NPCs, 96 objects
+- npc 71897 - Nairn - updated
+  - NPC level added (25)
+
 0.2.1426
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,829 NPCs, 96 objects
 - npc 64843 - Stonebark Trickster - updated
@@ -52,6 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 4 spawn points added in Vale of Eternal Blossoms
   - coordinates: 2 spawn points added in Kun-Lai Summit
   - coordinates: 2 spawn points added in Dread Wastes
-
-0.2.1416
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 411 NPCs, 7 objects
