@@ -2,6 +2,14 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1456
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,851 NPCs, 97 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 432 NPCs, 7 objects
+- npc 72114 - River - updated
+  - NPC level added (25)
+- object 221003 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+
 0.2.1455
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,850 NPCs, 96 objects
 - npc 69914 - Toby - updated
@@ -51,6 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,842 NPCs, 96 objects
 - npc 70128 - Tame Thunderwing - updated
   - NPC level added (90)
-
-0.2.1445
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 426 NPCs, 7 objects
