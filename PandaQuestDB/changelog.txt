@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1430
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,833 NPCs, 96 objects
+- npc 68508 - Bloodhilt Earth-Singer - updated
+  - NPC level added (90)
+- npc 69363 - Stolen Soul - updated
+  - NPC level added (90)
+
 0.2.1429
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,831 NPCs, 96 objects
 - npc 64183 - Enormous Stone Quilen - updated
@@ -48,10 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1420
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 415 NPCs, 7 objects
-
-0.2.1419
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,824 NPCs, 96 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 414 NPCs, 7 objects
-- npc 70750 - Raaaargh - updated
-  - NPC title added ("The Bear")
-  - NPC level added (92)
