@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1443
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,841 NPCs, 96 objects
+- npc 65565 - Squeakers - updated
+  - coordinates: 8 spawn points added in Vale of Eternal Blossoms
+
 0.2.1442
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 172 NPCs, 10 objects
 
@@ -42,10 +47,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1433
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 421 NPCs, 7 objects
-
-0.2.1432
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,835 NPCs, 96 objects
-- npc 68985 - Booms - updated
-  - NPC level added (90)
-- npc 69773 - Scarab - updated
-  - NPC level added (90)
