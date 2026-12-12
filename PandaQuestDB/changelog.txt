@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1434
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 422 NPCs, 7 objects
+
 0.2.1433
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 421 NPCs, 7 objects
 
@@ -52,8 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 417 NPCs, 7 objects
 - npc 73648 - Olon - updated
   - NPC title added (The Chuggernaut)
-
-0.2.1423
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,826 NPCs, 96 objects
-- npc 69402 - Tomma - updated
-  - NPC level added (90)
