@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1469
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,862 NPCs, 97 objects
+- npc 72180 - Gordul - updated
+  - NPC title added (Rogue Trainer)
+
 0.2.1468
 - database - rebuilt from Questie 12.20.0+v1.1.14 (was 12.19.1+v1.1.13)
 - database - Classic Era rebuilt from Questie 12.20.0+v1.1.14 (was 12.19.1+v1.1.13)
@@ -85,8 +90,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 433 NPCs, 7 objects
 - npc 69821 - Thunder Lord - updated
   - NPC title added (The Emperor's Shield)
-
-0.2.1458
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,853 NPCs, 97 objects
-- npc 70643 - Big Blossom Digger - updated
-  - NPC level added (90)

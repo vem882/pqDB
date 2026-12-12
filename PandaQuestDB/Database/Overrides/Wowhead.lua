@@ -87238,6 +87238,7 @@ ns.Overrides.wowhead = {
         [72174] = {subName = "Poison Supplies"},
         [72175] = {subName = "Rogue Trainer"},
         [72177] = {subName = "Rogue Trainer"},
+        [72180] = {subName = "Rogue Trainer"},
         [72193] = {subName = "The Gushing Maw"},
         [72249] = {subName = "The Last Brood of Galakrond"},
         [72254] = {maxLevel = 90, minLevel = 90},
