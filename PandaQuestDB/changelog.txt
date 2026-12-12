@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1461
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,856 NPCs, 97 objects
+- npc 69014 - Greater Diffused Lightning - updated
+  - NPC level added (92)
+
 0.2.1460
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,855 NPCs, 97 objects
 - npc 70301 - Softpaws - updated
@@ -57,9 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Townlong Steppes
 - npc 72159 - Muragus - updated
   - NPC title added (Staff Merchant)
-
-0.2.1450
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,844 NPCs, 96 objects
-- npc 68339 - Shan Kien - updated
-  - NPC title added (Korune Warlord)
-  - NPC level added (93)
