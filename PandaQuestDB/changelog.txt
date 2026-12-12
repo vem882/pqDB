@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1450
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,844 NPCs, 96 objects
+- npc 68339 - Shan Kien - updated
+  - NPC title added (Korune Warlord)
+  - NPC level added (93)
+
 0.2.1449
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,843 NPCs, 96 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 431 NPCs, 7 objects
@@ -44,6 +50,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,838 NPCs, 96 objects
 - npc 68983 - Gnomeregan Field Medic - updated
   - NPC level added (90)
-
-0.2.1439
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 425 NPCs, 7 objects
