@@ -86973,6 +86973,7 @@ ns.Overrides.wowhead = {
         [70741] = {subName = "Grizzle's Bodyguard"},
         [70748] = {maxLevel = 92, minLevel = 92, subName = "\"The Lady\""},
         [70749] = {maxLevel = 93, minLevel = 93},
+        [70750] = {maxLevel = 92, minLevel = 92, subName = "\"The Bear\""},
         [70751] = {maxLevel = 90, minLevel = 90},
         [70752] = {maxLevel = 90, minLevel = 90},
         [70762] = {maxLevel = 92, minLevel = 92, subName = "Demolitionist"},

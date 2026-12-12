@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1419
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,824 NPCs, 96 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 414 NPCs, 7 objects
+- npc 70750 - Raaaargh - updated
+  - NPC title added ("The Bear")
+  - NPC level added (92)
+
 0.2.1418
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 169 NPCs, 10 objects
 
@@ -47,9 +54,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (93)
 - npc 71055 - Kor'kron Spotter - updated
   - NPC level added (90)
-
-0.2.1408
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,818 NPCs, 96 objects
-- npc 71328 - Lieutenant Fuseblast - updated
-  - NPC title added (Demolitionist)
-  - NPC level added (92)
