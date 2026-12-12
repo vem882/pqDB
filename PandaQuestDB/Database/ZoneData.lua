@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.19.1+v1.1.13 (MoP database + corrections from QuestieDB 1.1.13). DO NOT EDIT.
--- Built: 2026-12-10T16:10:56Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.20.0+v1.1.14 (MoP database + corrections from QuestieDB 1.1.14). DO NOT EDIT.
+-- Built: 2026-12-12T22:08:33Z. Schema version 1.
 -- Zone tables merged like Questie's ZoneDB.Initialize() (base table + MoP override table).
 -- ns.Data.dungeons[areaId] = { name, alternativeAreaIds|nil, parentAreaId, { {areaId, x, y}, ... } entrances (Alliance),
 --   [5] = Horde entrances when they differ (Alterac Valley, Warsong Gulch) }.

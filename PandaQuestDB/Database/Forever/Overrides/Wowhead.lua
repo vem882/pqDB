@@ -1305,7 +1305,6 @@ ns.Overrides.wowhead = {
                     "would very much like to teach you one of her spells unique to our people.",
             },
         },
-        [5634] = {objectivesText = {"Speak to High Priest Rohan in Ironforge."}},
         [5641] = {
             objectivesText = {
                 "You've got the makings of a great <class>, <name>. Keep up the good work! You've already " ..
@@ -2242,11 +2241,6 @@ ns.Overrides.wowhead = {
                     "Warsong Gulch. As you continue to prove yourself inside the Gulch, you'll find that " ..
                     "these items will become available to you for purchase. Rations become available when " ..
                     "you are Friendly with us, and bandages when you are Honored.",
-            },
-        },
-        [8152] = {
-            objectivesText = {
-                "Travel to Light's Hope Chapel and ask somebody about the waterlogged clues you found.",
             },
         },
         [8193] = {
