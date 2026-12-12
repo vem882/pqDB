@@ -86517,6 +86517,7 @@ ns.Overrides.wowhead = {
         [68326] = {maxLevel = 90, minLevel = 90},
         [68335] = {maxLevel = 90, minLevel = 90},
         [68337] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
+        [68339] = {maxLevel = 93, minLevel = 93, subName = "Korune Warlord"},
         [68340] = {maxLevel = 90, minLevel = 90},
         [68341] = {maxLevel = 92, minLevel = 92},
         [68342] = {maxLevel = 90, minLevel = 90},
