@@ -86095,6 +86095,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 5840,
         },
+        [64183] = {maxLevel = 91, minLevel = 91, rank = 1},
         [64187] = {
             spawns = {
                 [5840] = {
