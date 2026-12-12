@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1426
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,829 NPCs, 96 objects
+- npc 64843 - Stonebark Trickster - updated
+  - coordinates: 40 spawn points added in Vale of Eternal Blossoms
+
 0.2.1425
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,828 NPCs, 96 objects
 - npc 71927 - Chen Stormstout - updated
@@ -50,6 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1416
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 411 NPCs, 7 objects
-
-0.2.1415
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 410 NPCs, 7 objects
