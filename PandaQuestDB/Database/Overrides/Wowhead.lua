@@ -87375,6 +87375,7 @@ ns.Overrides.wowhead = {
         [73819] = {subName = "Hand-Made Kites"},
         [73829] = {maxLevel = 1, minLevel = 1},
         [73837] = {maxLevel = 1, minLevel = 1, subName = "Emily Cole's Companion"},
+        [73859] = {maxLevel = 90, minLevel = 90},
         [73860] = {maxLevel = 90, minLevel = 90},
         [73868] = {maxLevel = 90, minLevel = 90},
         [73887] = {subName = "Darkspear Veteran"},
