@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1455
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,850 NPCs, 96 objects
+- npc 69914 - Toby - updated
+  - NPC title added (The Test Mount)
+- npc 72989 - Hawkmaster Nurong - updated
+  - NPC level added (90)
+
 0.2.1454
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,848 NPCs, 96 objects
 - npc 72161 - Ureda of the Black Flame - updated
@@ -47,6 +54,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1445
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 426 NPCs, 7 objects
-
-0.2.1444
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 173 NPCs, 10 objects
