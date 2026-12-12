@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1460
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,855 NPCs, 97 objects
+- npc 70301 - Softpaws - updated
+  - NPC title added (Riding Trainer)
+
 0.2.1459
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,854 NPCs, 97 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 433 NPCs, 7 objects
@@ -58,9 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68339 - Shan Kien - updated
   - NPC title added (Korune Warlord)
   - NPC level added (93)
-
-0.2.1449
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,843 NPCs, 96 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 431 NPCs, 7 objects
-- npc 73723 - Jun-Wei - updated
-  - NPC title added (The Shadowmancer)
