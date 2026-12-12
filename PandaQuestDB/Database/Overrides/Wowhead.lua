@@ -87130,6 +87130,7 @@ ns.Overrides.wowhead = {
         [71862] = {subName = "Blades of Eternity"},
         [71865] = {subName = "Warchief"},
         [71924] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
+        [71927] = {maxLevel = 90, minLevel = 90},
         [71929] = {subName = "SI:7"},
         [71931] = {subName = "Lord of the Shado-Pan"},
         [71932] = {subName = "Waterspeaker"},
