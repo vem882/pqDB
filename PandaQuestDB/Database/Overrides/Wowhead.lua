@@ -86823,6 +86823,7 @@ ns.Overrides.wowhead = {
         [69803] = {subName = "Lord of the Shado-Pan"},
         [69804] = {maxLevel = 90, minLevel = 90},
         [69811] = {maxLevel = 90, minLevel = 90},
+        [69821] = {subName = "The Emperor's Shield"},
         [69824] = {maxLevel = 91, minLevel = 91},
         [69827] = {maxLevel = 91, minLevel = 91},
         [69833] = {maxLevel = 91, minLevel = 91},
