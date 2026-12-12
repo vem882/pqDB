@@ -43509,6 +43509,7 @@ ns.Overrides.wowhead = {
             zoneID = 3703,
         },
         [178420] = {rank = 0},
+        [185333] = {rank = 0},
         [185335] = {
             rank = 0,
             spawns = {
