@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1441
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,840 NPCs, 96 objects
+- npc 70945 - Jash Fu-Hsing - updated
+  - NPC level added (87)
+- npc 73812 - Brother Noodle - updated
+  - NPC title added (Kun-Lai Style Noodles)
+
 0.2.1440
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,838 NPCs, 96 objects
 - npc 68983 - Gnomeregan Field Medic - updated
@@ -42,10 +49,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1431
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 420 NPCs, 7 objects
-
-0.2.1430
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,833 NPCs, 96 objects
-- npc 68508 - Bloodhilt Earth-Singer - updated
-  - NPC level added (90)
-- npc 69363 - Stolen Soul - updated
-  - NPC level added (90)
