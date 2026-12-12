@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1467
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,858 NPCs, 97 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 174 NPCs, 10 objects
+- npc 72153 - Kurgul - updated
+  - NPC title added (Demon Trainer)
+
 0.2.1466
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 437 NPCs, 7 objects
 
@@ -44,11 +50,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,852 NPCs, 97 objects
 - npc 70322 - Wu Kao Rogue - updated
   - NPC level added (90)
-
-0.2.1456
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,851 NPCs, 97 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 432 NPCs, 7 objects
-- npc 72114 - River - updated
-  - NPC level added (25)
-- object 221003 - Timeless Chest - updated
-  - coordinates: 2 spawn points added in Timeless Isle
