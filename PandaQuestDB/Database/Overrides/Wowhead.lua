@@ -86618,6 +86618,7 @@ ns.Overrides.wowhead = {
         [68596] = {maxLevel = 85, minLevel = 85},
         [68597] = {maxLevel = 85, minLevel = 85},
         [68599] = {maxLevel = 85, minLevel = 85},
+        [68600] = {maxLevel = 90, minLevel = 90},
         [68606] = {subName = "Keith Westin's Companion"},
         [68607] = {subName = "Twix Gearspark's Companion"},
         [68617] = {maxLevel = 90, minLevel = 90},
