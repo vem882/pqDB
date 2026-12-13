@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1475
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,869 NPCs, 97 objects
+- npc 68098 - Ashtongue Worker - updated
+  - NPC level added (90)
+- npc 72130 - Kor'jus - updated
+  - NPC title added (Mushroom Vendor)
+
 0.2.1474
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,867 NPCs, 97 objects
 - npc 73523 - Spirit of Kyo - updated
@@ -90,8 +97,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1465
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 436 NPCs, 7 objects
-
-0.2.1464
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,857 NPCs, 97 objects
-- npc 73462 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
