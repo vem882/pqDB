@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1518
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 474 NPCs, 7 objects
+
 0.2.1517
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 180 NPCs, 10 objects
 
@@ -43,6 +46,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 458 NPCs, 7 objects
 - npc 70074 - Forgemaster Vul'kon - updated
   - NPC level added (9,999)
-
-0.2.1507
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 457 NPCs, 7 objects
