@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1493
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 449 NPCs, 7 objects
+
 0.2.1492
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,887 NPCs, 97 objects
 - npc 70287 - Shaol'mara Alchemist - updated
@@ -55,12 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 69552 - Veteran Wingrider - updated
   - NPC level added (90)
-
-0.2.1482
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,877 NPCs, 97 objects
-- npc 50813 - Fene-mal - updated
-  - coordinates: 5 spawn points added in Eastern Plaguelands
-- npc 68306 - Good Luck Goblin - updated
-  - NPC level added (92)
-- npc 70382 - Hawkmaster Jer - updated
-  - NPC title added (People of the Sky)
