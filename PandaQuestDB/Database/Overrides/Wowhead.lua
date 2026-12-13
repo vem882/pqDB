@@ -86541,6 +86541,7 @@ ns.Overrides.wowhead = {
         [68278] = {maxLevel = 93, minLevel = 93, subName = "Regent Lord of Quel'Thalas"},
         [68284] = {maxLevel = 90, minLevel = 90},
         [68287] = {subName = "High Chieftain"},
+        [68294] = {maxLevel = 90, minLevel = 90},
         [68305] = {maxLevel = 93, minLevel = 93},
         [68306] = {maxLevel = 92, minLevel = 92},
         [68308] = {maxLevel = 90, minLevel = 90, subName = "Reliquary"},
