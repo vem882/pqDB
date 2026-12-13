@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1503
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,893 NPCs, 99 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 452 NPCs, 7 objects
+- npc 68161 - Poison Head - updated
+  - NPC title added (Head of Megaera)
+
 0.2.1502
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 451 NPCs, 7 objects
 
@@ -47,8 +53,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1493
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 449 NPCs, 7 objects
-
-0.2.1492
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,887 NPCs, 97 objects
-- npc 70287 - Shaol'mara Alchemist - updated
-  - NPC level added (90)
