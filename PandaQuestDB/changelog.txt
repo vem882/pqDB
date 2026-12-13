@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1480
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,874 NPCs, 97 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 175 NPCs, 10 objects
+- npc 68882 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+
 0.2.1479
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,873 NPCs, 97 objects
 - npc 68320 - Ubunti the Shade - updated
@@ -55,8 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1470
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 440 NPCs, 7 objects
-
-0.2.1469
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,862 NPCs, 97 objects
-- npc 72180 - Gordul - updated
-  - NPC title added (Rogue Trainer)
