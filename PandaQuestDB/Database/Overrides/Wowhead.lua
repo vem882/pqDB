@@ -86540,6 +86540,7 @@ ns.Overrides.wowhead = {
         [68308] = {maxLevel = 90, minLevel = 90, subName = "Reliquary"},
         [68312] = {subName = "Explorer's League"},
         [68318] = {subName = "Champion of Arms"},
+        [68320] = {subName = "Champion of the Shadows"},
         [68321] = {subName = "Champion of Arms"},
         [68322] = {subName = "Champion of the Light"},
         [68326] = {maxLevel = 90, minLevel = 90},
