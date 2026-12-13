@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1489
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,882 NPCs, 97 objects
+- npc 70474 - Farastu - updated
+  - NPC title added (The Living Ice)
+
 0.2.1488
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,881 NPCs, 97 objects
 - npc 70295 - Wu Kao Ambusher - updated
@@ -52,8 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,873 NPCs, 97 objects
 - npc 68320 - Ubunti the Shade - updated
   - NPC title added (Champion of the Shadows)
-
-0.2.1478
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,872 NPCs, 97 objects
-- npc 73501 - Warden Moro - updated
-  - NPC title added (The Timewalkers)
