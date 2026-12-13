@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1512
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 466 NPCs, 7 objects
+
 0.2.1511
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 179 NPCs, 10 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 465 NPCs, 7 objects
@@ -42,8 +45,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1502
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 451 NPCs, 7 objects
-
-0.2.1501
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,892 NPCs, 99 objects
-- npc 69872 - Crackling Stalker - updated
-  - NPC level added (92)
