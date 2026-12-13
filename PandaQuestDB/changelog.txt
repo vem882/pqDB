@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1482
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,877 NPCs, 97 objects
+- npc 50813 - Fene-mal - updated
+  - coordinates: 5 spawn points added in Eastern Plaguelands
+- npc 68306 - Good Luck Goblin - updated
+  - NPC level added (92)
+- npc 70382 - Hawkmaster Jer - updated
+  - NPC title added (People of the Sky)
+
 0.2.1481
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 442 NPCs, 7 objects
 
@@ -53,11 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 441 NPCs, 7 objects
 - npc 68252 - Proboskus - updated
   - NPC level added (92)
-
-0.2.1471
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,864 NPCs, 97 objects
-- npc 69164 - Gurubashi Venom Priest - updated
-  - NPC level added (92)
-- npc 69982 - Lok'nor Bloodfist - updated
-  - NPC title added (Honor Quartermaster)
-  - NPC level added (91)
