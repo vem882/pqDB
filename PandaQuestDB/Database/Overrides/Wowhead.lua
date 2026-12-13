@@ -86970,6 +86970,7 @@ ns.Overrides.wowhead = {
         [70235] = {subName = "Head of Megaera"},
         [70238] = {maxLevel = 92, minLevel = 92},
         [70240] = {subName = "Hand of Shan Bu"},
+        [70247] = {subName = "Head of Megaera"},
         [70248] = {subName = "Head of Megaera"},
         [70249] = {maxLevel = 92, minLevel = 92},
         [70250] = {subName = "Head of Megaera"},
