@@ -2,6 +2,10 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1484
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 176 NPCs, 10 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 443 NPCs, 7 objects
+
 0.2.1483
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,880 NPCs, 97 objects
 - npc 68496 - Garrosh Hellscream - updated
@@ -61,8 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,867 NPCs, 97 objects
 - npc 73523 - Spirit of Kyo - updated
   - NPC title added (Che Wildwalker's Pet)
-
-0.2.1473
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,866 NPCs, 97 objects
-- npc 69055 - Karandonna - updated
-  - NPC title added (Clothier)
