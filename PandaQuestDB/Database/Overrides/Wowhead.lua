@@ -86694,6 +86694,7 @@ ns.Overrides.wowhead = {
         [68920] = {maxLevel = 93, minLevel = 93, subName = "Warchief"},
         [68922] = {subName = "Leader of the Kirin Tor"},
         [68923] = {subName = "Prince of Stormwind"},
+        [68930] = {subName = "King of Stormwind"},
         [68936] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
         [68939] = {subName = "Prince of Stormwind"},
         [68941] = {maxLevel = 9999, minLevel = 9999, subName = "Warchief"},
