@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1531
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 499 NPCs, 7 objects
+
 0.2.1530
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,902 NPCs, 100 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 496 NPCs, 7 objects
@@ -41,9 +44,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1521
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 479 NPCs, 7 objects
-
-0.2.1520
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,899 NPCs, 99 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 477 NPCs, 7 objects
-- npc 68294 - S.H.A.R.K. Sapper - updated
-  - NPC level added (90)
