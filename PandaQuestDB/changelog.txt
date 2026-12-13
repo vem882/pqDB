@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1499
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,890 NPCs, 99 objects
+- object 221010 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+
 0.2.1498
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,890 NPCs, 98 objects
 - npc 71129 - Molten Elemental - updated
@@ -53,8 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,882 NPCs, 97 objects
 - npc 70474 - Farastu - updated
   - NPC title added (The Living Ice)
-
-0.2.1488
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,881 NPCs, 97 objects
-- npc 70295 - Wu Kao Ambusher - updated
-  - NPC level added (90)
