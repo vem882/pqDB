@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1488
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,881 NPCs, 97 objects
+- npc 70295 - Wu Kao Ambusher - updated
+  - NPC level added (90)
+
 0.2.1487
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 448 NPCs, 7 objects
 
@@ -52,10 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,872 NPCs, 97 objects
 - npc 73501 - Warden Moro - updated
   - NPC title added (The Timewalkers)
-
-0.2.1477
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,871 NPCs, 97 objects
-- npc 69888 - Ra-den - updated
-  - NPC title added (Fallen Keeper of Storms)
-- npc 70944 - Shappu the Wise - updated
-  - NPC level added (87)

@@ -86963,6 +86963,7 @@ ns.Overrides.wowhead = {
         [70274] = {maxLevel = 90, minLevel = 90},
         [70276] = {maxLevel = 92, minLevel = 92, subName = "Lord of Tempest"},
         [70293] = {maxLevel = 90, minLevel = 90},
+        [70295] = {maxLevel = 90, minLevel = 90},
         [70301] = {subName = "Riding Trainer"},
         [70309] = {maxLevel = 89, minLevel = 89},
         [70313] = {maxLevel = 90, minLevel = 90},
