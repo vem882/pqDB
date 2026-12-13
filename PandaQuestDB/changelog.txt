@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1481
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 442 NPCs, 7 objects
+
 0.2.1480
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,874 NPCs, 97 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 175 NPCs, 10 objects
@@ -58,6 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 69982 - Lok'nor Bloodfist - updated
   - NPC title added (Honor Quartermaster)
   - NPC level added (91)
-
-0.2.1470
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 440 NPCs, 7 objects
