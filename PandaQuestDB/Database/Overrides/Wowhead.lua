@@ -86878,6 +86878,7 @@ ns.Overrides.wowhead = {
         [69843] = {maxLevel = 92, minLevel = 92, subName = "The Emperor's Shield"},
         [69869] = {maxLevel = 92, minLevel = 92},
         [69870] = {maxLevel = 92, minLevel = 92},
+        [69872] = {maxLevel = 92, minLevel = 92},
         [69888] = {subName = "Fallen Keeper of Storms"},
         [69904] = {maxLevel = 90, minLevel = 90},
         [69907] = {maxLevel = 90, minLevel = 90},
