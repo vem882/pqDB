@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1477
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,871 NPCs, 97 objects
+- npc 69888 - Ra-den - updated
+  - NPC title added (Fallen Keeper of Storms)
+- npc 70944 - Shappu the Wise - updated
+  - NPC level added (87)
+
 0.2.1476
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 175 NPCs, 10 objects
 
@@ -94,6 +101,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 174 NPCs, 10 objects
 - npc 72153 - Kurgul - updated
   - NPC title added (Demon Trainer)
-
-0.2.1466
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 437 NPCs, 7 objects
