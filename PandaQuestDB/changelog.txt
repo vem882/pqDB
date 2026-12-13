@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1529
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,901 NPCs, 100 objects
+- npc 73279 - Evermaw - updated
+  - NPC title added (Gnawing Hunger of the Deep)
+
 0.2.1528
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,900 NPCs, 100 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 494 NPCs, 7 objects
@@ -43,6 +48,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 72394 - Baine Bloodhoof - updated
   - NPC title added (High Chieftain)
   - NPC level added (9,999)
-
-0.2.1518
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 474 NPCs, 7 objects
