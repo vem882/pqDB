@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1479
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,873 NPCs, 97 objects
+- npc 68320 - Ubunti the Shade - updated
+  - NPC title added (Champion of the Shadows)
+
 0.2.1478
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,872 NPCs, 97 objects
 - npc 73501 - Warden Moro - updated
@@ -55,48 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,862 NPCs, 97 objects
 - npc 72180 - Gordul - updated
   - NPC title added (Rogue Trainer)
-
-0.2.1468
-- database - rebuilt from Questie 12.20.0+v1.1.14 (was 12.19.1+v1.1.13)
-- database - Classic Era rebuilt from Questie 12.20.0+v1.1.14 (was 12.19.1+v1.1.13)
-- database - TBC Anniversary rebuilt from Questie 12.20.0+v1.1.14 (was 12.19.1+v1.1.13)
-- database - WoW Forever rebuilt from Questie 12.20.0+v1.1.14 (was 12.19.1+v1.1.13)
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,861 NPCs, 97 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 438 NPCs, 7 objects
-- database - WoW Forever: data from the PandaQuest portal: 478 quests
-- quest 364 - The Mindless Ones - updated
-  - next quest in the chain added
-- quest 379 - Slake That Thirst - updated
-  - next quest in the chain added
-- quest 841 - Another Power Source? - updated
-  - exclusive quests: -1
-  - availability added
-- quest 1521 - Call of Earth - updated
-  - child quests: -1
-- quest 6022 - To Kill With Purpose - updated
-  - disabled by quest added
-- quest 6042 - Un-Life's Little Annoyances - updated
-  - disabled by quest added
-- quest 6133 - The Ranger Lord's Behest - updated
-  - disabled by quest added
-- npc 4606 - Aelthalyste - updated
-  - coordinates: 1 spawn point refined in Undercity (moved up to 1.2% of the map)
-- npc 4607 - Father Lankester - updated
-  - coordinates: 1 spawn point refined in Undercity (moved up to 1.3% of the map)
-- npc 9136 - Sha'ni Proudtusk - updated
-  - data rewritten, nothing a player sees changed
-- npc 14842 - Melnan Darkstone - updated
-  - coordinates in Ironforge: 40 spawn points added, 1 removed
-  - patrol path removed
-- npc 14843 - Kruban Darkblade - updated
-  - coordinates in Orgrimmar: 39 spawn points added, 1 refined
-  - patrol path removed
-- npc 71087 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
-- quest 6622 - Triage - fixed
-  - objectives added
-  - coordinates: 1 exploration point removed in Dustwallow Marsh
-- quest 6624 - Triage - fixed
-  - objectives added
-  - coordinates: 1 exploration point removed in Dustwallow Marsh
