@@ -86775,6 +86775,7 @@ ns.Overrides.wowhead = {
         [69318] = {subName = "Legacy Arena Armor"},
         [69322] = {subName = "Legacy Arena Armor"},
         [69323] = {subName = "Legacy Arena Weapons"},
+        [69333] = {subName = "Huojin Quartermaster"},
         [69334] = {subName = "Tushui Quartermaster"},
         [69339] = {maxLevel = 92, minLevel = 92},
         [69347] = {maxLevel = 92, minLevel = 92},
@@ -87192,6 +87193,13 @@ ns.Overrides.wowhead = {
             spawns = {[5805] = {{12, 34}}},
             subName = "Conquest Quartermaster",
             zoneID = 5805,
+        },
+        [71621] = {
+            maxLevel = 91,
+            minLevel = 91,
+            spawns = {[5841] = {{35.4, 83.4}, {35.6, 83.4}}},
+            subName = "Honor Quartermaster",
+            zoneID = 5841,
         },
         [71622] = {
             maxLevel = 91,
