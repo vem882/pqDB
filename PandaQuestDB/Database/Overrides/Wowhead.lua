@@ -87222,6 +87222,7 @@ ns.Overrides.wowhead = {
         [71836] = {maxLevel = 92, minLevel = 92},
         [71839] = {maxLevel = 92, minLevel = 92},
         [71843] = {subName = "The Timewalkers"},
+        [71852] = {subName = "Blades of Eternity"},
         [71854] = {subName = "Blades of Eternity"},
         [71862] = {subName = "Blades of Eternity"},
         [71865] = {subName = "Warchief"},
@@ -87317,6 +87318,7 @@ ns.Overrides.wowhead = {
             },
             zoneID = 6757,
         },
+        [72779] = {subName = "Lord of the Shado-Pan"},
         [72794] = {
             maxLevel = 90,
             minLevel = 90,
