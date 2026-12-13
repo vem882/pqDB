@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1500
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,891 NPCs, 99 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 177 NPCs, 10 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 450 NPCs, 7 objects
+- npc 68600 - Korune Tomb-Guardian - updated
+  - NPC level added (90)
+
 0.2.1499
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,890 NPCs, 99 objects
 - object 221010 - Timeless Chest - updated
@@ -53,8 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Honor Quartermaster)
   - NPC level added (91)
   - coordinates: 2 spawn points added in Kun-Lai Summit
-
-0.2.1489
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,882 NPCs, 97 objects
-- npc 70474 - Farastu - updated
-  - NPC title added (The Living Ice)
