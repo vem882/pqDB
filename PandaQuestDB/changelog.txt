@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1507
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 457 NPCs, 7 objects
+
 0.2.1506
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 456 NPCs, 7 objects
 
@@ -47,8 +50,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,889 NPCs, 98 objects
 - npc 68930 - King Varian Wrynn - updated
   - NPC title added (King of Stormwind)
-
-0.2.1496
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,888 NPCs, 98 objects
-- npc 69973 - Zom Bocom - updated
-  - NPC title added (Honor Quartermaster)
