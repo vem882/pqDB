@@ -84814,6 +84814,10 @@ ns.Overrides.wowhead = {
             zoneID = 5805,
         },
         [50812] = {spawns = {[406] = {{49.2, 65.6}}}, zoneID = 406},
+        [50813] = {
+            spawns = {[139] = {{48.8, 42.4}, {48.8, 43.2}, {49, 44.2}, {49.8, 43}, {49.8, 43.6}}},
+            zoneID = 139,
+        },
         [50814] = {
             spawns = {[130] = {{48.4, 68.4}, {49.2, 68.2}, {49.2, 68.6}, {49.6, 67.2}, {49.6, 67.8}}},
             zoneID = 130,
@@ -86537,6 +86541,7 @@ ns.Overrides.wowhead = {
         [68284] = {maxLevel = 90, minLevel = 90},
         [68287] = {subName = "High Chieftain"},
         [68305] = {maxLevel = 93, minLevel = 93},
+        [68306] = {maxLevel = 92, minLevel = 92},
         [68308] = {maxLevel = 90, minLevel = 90, subName = "Reliquary"},
         [68312] = {subName = "Explorer's League"},
         [68318] = {subName = "Champion of Arms"},
@@ -86979,6 +86984,7 @@ ns.Overrides.wowhead = {
         [70378] = {maxLevel = 90, minLevel = 90},
         [70379] = {maxLevel = 90, minLevel = 90},
         [70380] = {maxLevel = 90, minLevel = 90, subName = "People of the Sky"},
+        [70382] = {subName = "People of the Sky"},
         [70383] = {maxLevel = 90, minLevel = 90},
         [70385] = {maxLevel = 90, minLevel = 90},
         [70387] = {maxLevel = 90, minLevel = 90},
