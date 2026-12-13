@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1521
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 479 NPCs, 7 objects
+
 0.2.1520
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,899 NPCs, 99 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 477 NPCs, 7 objects
@@ -44,9 +47,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1511
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 179 NPCs, 10 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 465 NPCs, 7 objects
-
-0.2.1510
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,895 NPCs, 99 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 463 NPCs, 7 objects
-- npc 73591 - Thrall - updated
-  - NPC title added (The Earthen Ring)
