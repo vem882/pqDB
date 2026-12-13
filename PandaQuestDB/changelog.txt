@@ -2,6 +2,10 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1511
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 179 NPCs, 10 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 465 NPCs, 7 objects
+
 0.2.1510
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,895 NPCs, 99 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 463 NPCs, 7 objects
@@ -43,10 +47,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,892 NPCs, 99 objects
 - npc 69872 - Crackling Stalker - updated
   - NPC level added (92)
-
-0.2.1500
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,891 NPCs, 99 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 177 NPCs, 10 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 450 NPCs, 7 objects
-- npc 68600 - Korune Tomb-Guardian - updated
-  - NPC level added (90)
