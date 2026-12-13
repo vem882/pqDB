@@ -86730,6 +86730,7 @@ ns.Overrides.wowhead = {
         [69051] = {maxLevel = 93, minLevel = 93},
         [69052] = {maxLevel = 93, minLevel = 93},
         [69054] = {maxLevel = 90, minLevel = 90},
+        [69055] = {subName = "Clothier"},
         [69057] = {subName = "Mail Armor Merchant"},
         [69060] = {subName = "Dominance Offensive Quartermaster"},
         [69062] = {subName = "Trade Supplies"},
