@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1478
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,872 NPCs, 97 objects
+- npc 73501 - Warden Moro - updated
+  - NPC title added (The Timewalkers)
+
 0.2.1477
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,871 NPCs, 97 objects
 - npc 69888 - Ra-den - updated
@@ -95,9 +100,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - quest 6624 - Triage - fixed
   - objectives added
   - coordinates: 1 exploration point removed in Dustwallow Marsh
-
-0.2.1467
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,858 NPCs, 97 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 174 NPCs, 10 objects
-- npc 72153 - Kurgul - updated
-  - NPC title added (Demon Trainer)
