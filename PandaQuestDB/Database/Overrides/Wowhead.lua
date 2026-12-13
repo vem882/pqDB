@@ -87013,6 +87013,7 @@ ns.Overrides.wowhead = {
         [70450] = {maxLevel = 90, minLevel = 90},
         [70461] = {subName = "Assistant Seed Counter"},
         [70470] = {subName = "The Acrobat"},
+        [70474] = {subName = "The Living Ice"},
         [70475] = {subName = "The Biting Wind"},
         [70476] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [70478] = {maxLevel = 90, minLevel = 90},
