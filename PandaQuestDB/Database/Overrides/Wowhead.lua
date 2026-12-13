@@ -87441,6 +87441,7 @@ ns.Overrides.wowhead = {
         [73585] = {subName = "Combat Reagents"},
         [73586] = {subName = "SI:7"},
         [73588] = {maxLevel = 91, minLevel = 91},
+        [73591] = {subName = "The Earthen Ring"},
         [73592] = {subName = "King of Stormwind"},
         [73593] = {subName = "Lord of the Shado-Pan"},
         [73604] = {subName = "Leader of the Bilgewater Cartel"},
