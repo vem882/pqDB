@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1487
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 448 NPCs, 7 objects
+
 0.2.1486
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 447 NPCs, 7 objects
 
@@ -56,6 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Fallen Keeper of Storms)
 - npc 70944 - Shappu the Wise - updated
   - NPC level added (87)
-
-0.2.1476
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 175 NPCs, 10 objects
