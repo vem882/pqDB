@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1491
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,886 NPCs, 97 objects
+- npc 71852 - Eternal Mage Boss - updated
+  - NPC title added (Blades of Eternity)
+- npc 72779 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+
 0.2.1490
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,884 NPCs, 97 objects
 - npc 69333 - Disciple Jusi - updated
@@ -55,9 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1481
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 442 NPCs, 7 objects
-
-0.2.1480
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,874 NPCs, 97 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 175 NPCs, 10 objects
-- npc 68882 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
