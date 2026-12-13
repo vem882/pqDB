@@ -87384,6 +87384,7 @@ ns.Overrides.wowhead = {
         [73513] = {subName = "The Timewalkers"},
         [73516] = {subName = "Guard Cat"},
         [73522] = {maxLevel = 92, minLevel = 92},
+        [73523] = {subName = "Che Wildwalker's Pet"},
         [73526] = {maxLevel = 92, minLevel = 92},
         [73527] = {maxLevel = 90, minLevel = 90},
         [73556] = {
