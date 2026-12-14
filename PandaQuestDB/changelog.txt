@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1556
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 548 NPCs, 7 objects
+
 0.2.1555
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,910 NPCs, 100 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 547 NPCs, 7 objects
@@ -40,11 +43,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1546
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,908 NPCs, 100 objects
 - npc 71720 - Ice Tomb - updated
-  - NPC level added (90)
-
-0.2.1545
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,907 NPCs, 100 objects
-- npc 69783 - Depleted Animus Golem - updated
-  - NPC level added (90)
-- npc 70141 - Tamed Pterrorwing - updated
   - NPC level added (90)
