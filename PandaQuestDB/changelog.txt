@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1583
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 562 NPCs, 7 objects
+
 0.2.1582
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 190 NPCs, 10 objects
 
@@ -45,8 +48,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 73554 - Lady Jaina Proudmoore - updated
   - NPC title added (Leader of the Kirin Tor)
   - NPC level added (9,999)
-
-0.2.1572
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,922 NPCs, 101 objects
-- npc 70515 - Isirami Fairwind - updated
-  - NPC level added (90)
