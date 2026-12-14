@@ -87053,6 +87053,7 @@ ns.Overrides.wowhead = {
         [70499] = {subName = "Purveyor of PvP Pieces"},
         [70501] = {maxLevel = 90, minLevel = 90},
         [70509] = {maxLevel = 90, minLevel = 90},
+        [70515] = {maxLevel = 90, minLevel = 90},
         [70516] = {maxLevel = 90, minLevel = 90, subName = "The Black Prince"},
         [70522] = {maxLevel = 90, minLevel = 90},
         [70531] = {maxLevel = 90, minLevel = 90, subName = "Lady Jaina Proudmoore's Guardian"},
