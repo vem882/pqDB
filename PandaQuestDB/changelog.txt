@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1563
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,915 NPCs, 100 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 184 NPCs, 10 objects
+- npc 71326 - Lieutenant Parker - updated
+  - NPC level added (92)
+
 0.2.1562
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 557 NPCs, 7 objects
 
@@ -49,7 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 540 NPCs, 7 objects
 - npc 73100 - Skeleton - updated
   - NPC level added (90)
-
-0.2.1552
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 182 NPCs, 10 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 536 NPCs, 7 objects
