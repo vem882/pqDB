@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1570
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,920 NPCs, 101 objects
+- npc 69739 - Essence of Storms - updated
+  - NPC level added (92)
+- object 221009 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+
 0.2.1569
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,919 NPCs, 100 objects
 - npc 72964 - Goro'dan - updated
@@ -51,9 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 71976 - Essence of Corruption - updated
   - NPC level added (92)
-
-0.2.1558
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,911 NPCs, 100 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 551 NPCs, 7 objects
-- npc 73509 - Warden Takara - updated
-  - NPC title added (The Timewalkers)
