@@ -87366,6 +87366,7 @@ ns.Overrides.wowhead = {
         },
         [72819] = {subName = "Siege of Orgrimmar Quartermaster"},
         [72939] = {maxLevel = 90, minLevel = 90, subName = "Shaman Trainer"},
+        [72964] = {subName = "Blackfuse Company"},
         [72981] = {subName = "Blackfuse Company"},
         [72988] = {maxLevel = 90, minLevel = 90},
         [72989] = {maxLevel = 90, minLevel = 90},
