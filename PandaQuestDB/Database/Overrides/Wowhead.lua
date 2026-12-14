@@ -86937,6 +86937,7 @@ ns.Overrides.wowhead = {
         [70073] = {maxLevel = 92, minLevel = 92},
         [70074] = {maxLevel = 9999, minLevel = 9999},
         [70075] = {maxLevel = 91, minLevel = 91},
+        [70085] = {maxLevel = 90, minLevel = 90, subName = "Holographic Projection"},
         [70086] = {maxLevel = 90, minLevel = 90, subName = "Holographic Projection"},
         [70087] = {maxLevel = 90, minLevel = 35, subName = "Holographic Projection"},
         [70090] = {maxLevel = 90, minLevel = 90},
