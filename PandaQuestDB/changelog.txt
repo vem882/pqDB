@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1587
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,931 NPCs, 101 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 565 NPCs, 7 objects
+- npc 71749 - Waterspeaker Gorai - updated
+  - NPC level added (9,999)
+
 0.2.1586
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 191 NPCs, 10 objects
 
@@ -45,6 +51,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,926 NPCs, 101 objects
 - npc 73019 - Ken-Ken - updated
   - NPC level added (85)
-
-0.2.1576
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 185 NPCs, 10 objects
