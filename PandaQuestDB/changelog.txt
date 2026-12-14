@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1576
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 185 NPCs, 10 objects
+
 0.2.1575
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,925 NPCs, 101 objects
 - npc 74022 - Thelett Shaleheart - updated
@@ -55,6 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 73009 - Brother Yakshoe - updated
   - NPC title added (Food and Drink)
   - NPC level added (88)
-
-0.2.1564
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 558 NPCs, 7 objects
