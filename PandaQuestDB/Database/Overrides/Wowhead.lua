@@ -87497,6 +87497,7 @@ ns.Overrides.wowhead = {
         [73725] = {subName = "The Jade Shaper"},
         [73728] = {maxLevel = 89, minLevel = 89},
         [73812] = {subName = "Kun-Lai Style Noodles"},
+        [73813] = {subName = "River Style Noodles"},
         [73814] = {subName = "Jungle Style Noodles"},
         [73816] = {subName = "Golden Dragon Noodles"},
         [73817] = {subName = "Double Lucky Noodles"},
