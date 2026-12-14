@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1558
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,911 NPCs, 100 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 551 NPCs, 7 objects
+- npc 73509 - Warden Takara - updated
+  - NPC title added (The Timewalkers)
+
 0.2.1557
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 549 NPCs, 7 objects
 
@@ -39,6 +45,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1548
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 528 NPCs, 7 objects
-
-0.2.1547
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 525 NPCs, 7 objects
