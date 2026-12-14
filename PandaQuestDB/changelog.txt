@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1579
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 187 NPCs, 10 objects
+
 0.2.1578
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,927 NPCs, 101 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 186 NPCs, 10 objects
@@ -54,8 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,919 NPCs, 100 objects
 - npc 72964 - Goro'dan - updated
   - NPC title added (Blackfuse Company)
-
-0.2.1568
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,918 NPCs, 100 objects
-- npc 73813 - Galu Wellspring - updated
-  - NPC title added (River Style Noodles)
