@@ -87374,6 +87374,7 @@ ns.Overrides.wowhead = {
         [73001] = {maxLevel = 92, minLevel = 92},
         [73003] = {subName = "Brews"},
         [73004] = {subName = "Brews"},
+        [73009] = {maxLevel = 88, minLevel = 88, subName = "Food and Drink"},
         [73015] = {maxLevel = 90, minLevel = 90},
         [73017] = {maxLevel = 85, minLevel = 85},
         [73023] = {maxLevel = 86, minLevel = 86, subName = "Lyalia's Pet"},

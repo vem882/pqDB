@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1565
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,916 NPCs, 100 objects
+- npc 73009 - Brother Yakshoe - updated
+  - NPC title added (Food and Drink)
+  - NPC level added (88)
+
 0.2.1564
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 558 NPCs, 7 objects
 
@@ -49,6 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70085 - Voidbinder Zorlan - updated
   - NPC title added (Holographic Projection)
   - NPC level added (90)
-
-0.2.1554
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 544 NPCs, 7 objects
