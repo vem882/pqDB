@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1580
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 559 NPCs, 7 objects
+
 0.2.1579
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 187 NPCs, 10 objects
 
@@ -52,8 +55,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - object 221009 - Timeless Chest - updated
   - coordinates: 2 spawn points added in Timeless Isle
-
-0.2.1569
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,919 NPCs, 100 objects
-- npc 72964 - Goro'dan - updated
-  - NPC title added (Blackfuse Company)
