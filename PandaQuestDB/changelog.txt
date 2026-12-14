@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1571
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,921 NPCs, 101 objects
+- npc 68789 - Kor'kron Bloodmane - updated
+  - NPC level added (90)
+
 0.2.1570
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,920 NPCs, 101 objects
 - npc 69739 - Essence of Storms - updated
@@ -51,10 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1560
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 553 NPCs, 7 objects
-
-0.2.1559
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,913 NPCs, 100 objects
-- npc 69480 - Blessed Loa Spirit - updated
-  - NPC level added (92)
-- npc 71976 - Essence of Corruption - updated
-  - NPC level added (92)
