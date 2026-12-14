@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1540
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 515 NPCs, 7 objects
+
 0.2.1539
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 513 NPCs, 7 objects
 
@@ -40,8 +43,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 496 NPCs, 7 objects
 - npc 70247 - Venomous Head - updated
   - NPC title added (Head of Megaera)
-
-0.2.1529
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,901 NPCs, 100 objects
-- npc 73279 - Evermaw - updated
-  - NPC title added (Gnawing Hunger of the Deep)
