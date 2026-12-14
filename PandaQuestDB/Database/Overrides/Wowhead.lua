@@ -86815,6 +86815,7 @@ ns.Overrides.wowhead = {
         [69391] = {maxLevel = 90, minLevel = 90},
         [69402] = {maxLevel = 90, minLevel = 90},
         [69411] = {maxLevel = 90, minLevel = 90},
+        [69412] = {maxLevel = 90, minLevel = 90},
         [69430] = {maxLevel = 1, minLevel = 1},
         [69433] = {subName = "Illusions and Transformations"},
         [69436] = {maxLevel = 90, minLevel = 90},

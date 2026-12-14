@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1590
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,933 NPCs, 101 objects
+- npc 69412 - Zandalari Beastcaller - updated
+  - NPC level added (90)
+
 0.2.1589
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,932 NPCs, 101 objects
 - npc 72501 - Kor'kron Guard - updated
@@ -44,6 +49,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1580
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 559 NPCs, 7 objects
-
-0.2.1579
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 187 NPCs, 10 objects
