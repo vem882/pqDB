@@ -87457,6 +87457,7 @@ ns.Overrides.wowhead = {
         [73523] = {subName = "Che Wildwalker's Pet"},
         [73526] = {maxLevel = 92, minLevel = 92},
         [73527] = {maxLevel = 90, minLevel = 90},
+        [73554] = {maxLevel = 9999, minLevel = 9999, subName = "Leader of the Kirin Tor"},
         [73556] = {
             maxLevel = 1,
             minLevel = 1,
