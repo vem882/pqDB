@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1560
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 553 NPCs, 7 objects
+
 0.2.1559
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,913 NPCs, 100 objects
 - npc 69480 - Blessed Loa Spirit - updated
@@ -46,6 +49,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1550
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 531 NPCs, 7 objects
-
-0.2.1549
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 529 NPCs, 7 objects
