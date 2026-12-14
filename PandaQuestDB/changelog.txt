@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1577
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,926 NPCs, 101 objects
+- npc 73019 - Ken-Ken - updated
+  - NPC level added (85)
+
 0.2.1576
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 185 NPCs, 10 objects
 
@@ -52,9 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,917 NPCs, 100 objects
 - npc 68156 - Lost Soul - updated
   - NPC level added (90)
-
-0.2.1565
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,916 NPCs, 100 objects
-- npc 73009 - Brother Yakshoe - updated
-  - NPC title added (Food and Drink)
-  - NPC level added (88)
