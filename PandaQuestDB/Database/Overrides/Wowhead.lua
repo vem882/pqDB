@@ -86505,6 +86505,7 @@ ns.Overrides.wowhead = {
         [68108] = {subName = "Leader of the Kirin Tor"},
         [68115] = {maxLevel = 90, minLevel = 90},
         [68118] = {maxLevel = 90, minLevel = 90},
+        [68122] = {subName = "Head of Megaera"},
         [68123] = {subName = "Head of Megaera"},
         [68124] = {subName = "Head of Megaera"},
         [68125] = {subName = "Head of Megaera"},
