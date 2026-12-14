@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1586
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 191 NPCs, 10 objects
+
 0.2.1585
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,930 NPCs, 101 objects
 - npc 68551 - Dreadweaver Avartu - updated
@@ -45,8 +48,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1576
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 185 NPCs, 10 objects
-
-0.2.1575
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,925 NPCs, 101 objects
-- npc 74022 - Thelett Shaleheart - updated
-  - NPC title added (Flexible Vendor)
