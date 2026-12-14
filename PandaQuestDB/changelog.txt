@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1551
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 534 NPCs, 7 objects
+
 0.2.1550
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 531 NPCs, 7 objects
 
@@ -39,6 +42,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1541
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 516 NPCs, 7 objects
-
-0.2.1540
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 515 NPCs, 7 objects
