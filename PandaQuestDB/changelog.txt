@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1544
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,905 NPCs, 100 objects
+- npc 68285 - Melia Sunsoar - updated
+  - NPC level added (90)
+
 0.2.1543
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 524 NPCs, 7 objects
 
@@ -37,6 +42,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68198 - Field Merchant Skevin - updated
   - NPC title added (Collector of Commissions)
   - NPC level added (90)
-
-0.2.1533
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 504 NPCs, 7 objects
