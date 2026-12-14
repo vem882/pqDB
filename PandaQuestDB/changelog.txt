@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1572
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,922 NPCs, 101 objects
+- npc 70515 - Isirami Fairwind - updated
+  - NPC level added (90)
+
 0.2.1571
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,921 NPCs, 101 objects
 - npc 68789 - Kor'kron Bloodmane - updated
@@ -53,6 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 556 NPCs, 7 objects
 - npc 71223 - Shadow Step-o-matic 5000 - updated
   - NPC title added (SI:7 Spygear)
-
-0.2.1560
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 553 NPCs, 7 objects
