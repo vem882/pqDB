@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1629
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,970 NPCs, 101 objects
+- npc 69079 - Spirit Wolf - updated
+  - NPC level added (93)
+
 0.2.1628
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,969 NPCs, 101 objects
 - npc 68304 - Ky-Le the Traveller - updated
@@ -57,8 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Captain)
 - npc 69976 - Lieutenant Tristia - updated
   - NPC title added (Glorious Conquest Quartermaster)
-
-0.2.1618
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,957 NPCs, 101 objects
-- npc 73435 - Grimthorn Redbeard - updated
-  - NPC title added (Fusion Food & Brews)
