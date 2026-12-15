@@ -87110,6 +87110,7 @@ ns.Overrides.wowhead = {
         [70727] = {maxLevel = 92, minLevel = 92},
         [70728] = {maxLevel = 92, minLevel = 92},
         [70729] = {maxLevel = 92, minLevel = 92},
+        [70731] = {maxLevel = 93, minLevel = 93},
         [70732] = {maxLevel = 93, minLevel = 93},
         [70733] = {maxLevel = 93, minLevel = 93, subName = "Purveyor of Ill-Tempered Fowl"},
         [70736] = {maxLevel = 93, minLevel = 93},
