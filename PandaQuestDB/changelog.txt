@@ -2,6 +2,10 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1615
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 197 NPCs, 10 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 573 NPCs, 7 objects
+
 0.2.1614
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,953 NPCs, 101 objects
 - npc 70731 - Electrochicken - updated
@@ -49,10 +53,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70605 - Grit - updated
   - NPC title added (Gob Squad)
   - NPC level added (90)
-
-0.2.1604
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,945 NPCs, 101 objects
-- npc 70620 - The Obsidian Peregrine - updated
-  - NPC level added (93)
-- npc 74159 - Swifty - updated
-  - NPC level added (20)
