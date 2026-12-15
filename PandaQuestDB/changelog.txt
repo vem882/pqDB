@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1608
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 571 NPCs, 7 objects
+
 0.2.1607
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,948 NPCs, 101 objects
 - npc 69492 - Blessed Loa Spirit - updated
@@ -62,6 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (9,999)
 - npc 70975 - Sesebi - updated
   - NPC title added (Druid Trainer)
-
-0.2.1597
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 193 NPCs, 10 objects
