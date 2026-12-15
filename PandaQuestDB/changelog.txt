@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1623
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,964 NPCs, 101 objects
+- npc 69491 - Blessed Loa Spirit - updated
+  - NPC level added (92)
+
 0.2.1622
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,963 NPCs, 101 objects
 - npc 73378 - Scholar - updated
@@ -57,9 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1613
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 572 NPCs, 7 objects
-
-0.2.1612
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,952 NPCs, 101 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 196 NPCs, 10 objects
-- npc 68640 - Bloodhilt Lightsworn - updated
-  - NPC level added (90)
