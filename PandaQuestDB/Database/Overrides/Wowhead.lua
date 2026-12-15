@@ -87463,6 +87463,7 @@ ns.Overrides.wowhead = {
         [73403] = {subName = "Blacksmithing Supplies"},
         [73422] = {subName = "Jewelcrafting Supplies"},
         [73433] = {maxLevel = 90, minLevel = 90},
+        [73435] = {subName = "Fusion Food & Brews"},
         [73462] = {subName = "Warchief"},
         [73476] = {
             maxLevel = 90,
