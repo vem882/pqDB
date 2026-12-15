@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1621
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,962 NPCs, 101 objects
+- npc 73211 - Baine Bloodhoof - updated
+  - NPC title added (High Chieftain)
+
 0.2.1620
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,961 NPCs, 101 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 198 NPCs, 10 objects
@@ -58,8 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,951 NPCs, 101 objects
 - npc 73651 - Big Dan Stormstout - updated
   - NPC title added (Stormstout Brews)
-
-0.2.1610
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,950 NPCs, 101 objects
-- npc 68997 - General Nazgrim - updated
-  - NPC level added (90)
