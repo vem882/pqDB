@@ -87524,6 +87524,7 @@ ns.Overrides.wowhead = {
         [73648] = {subName = "The Chuggernaut"},
         [73649] = {subName = "Food & Drink"},
         [73650] = {maxLevel = 90, minLevel = 90},
+        [73651] = {subName = "Stormstout Brews"},
         [73656] = {subName = "Arms & Armor Repairs"},
         [73657] = {subName = "Food & Drink"},
         [73666] = {maxLevel = 93, minLevel = 93},
