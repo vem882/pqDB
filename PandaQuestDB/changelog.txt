@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1606
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,947 NPCs, 101 objects
+- npc 68319 - Disha Fearwarden - updated
+  - NPC title added (Champion of the Light)
+
 0.2.1605
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,946 NPCs, 101 objects
 - npc 70605 - Grit - updated
@@ -60,6 +65,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,936 NPCs, 101 objects
 - npc 68122 - Fire Head - updated
   - NPC title added (Head of Megaera)
-
-0.2.1595
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 568 NPCs, 7 objects
