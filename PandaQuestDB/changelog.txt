@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1631
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,972 NPCs, 101 objects
+- npc 72808 - Tsavo'ka - updated
+  - NPC title added (Ghost in the Darkness)
+
 0.2.1630
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,971 NPCs, 101 objects
 - npc 68698 - Bouncing Bolt Conduit - updated
@@ -51,10 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,962 NPCs, 101 objects
 - npc 73211 - Baine Bloodhoof - updated
   - NPC title added (High Chieftain)
-
-0.2.1620
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,961 NPCs, 101 objects
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 198 NPCs, 10 objects
-- npc 70606 - Newt - updated
-  - NPC title added (Gob Squad)
-  - NPC level added (90)
