@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1619
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,960 NPCs, 101 objects
+- npc 69167 - Gurubashi Bloodlord - updated
+  - NPC level added (92)
+- npc 69201 - Beastcaller Tuk'wa - updated
+  - NPC title added (Captain)
+- npc 69976 - Lieutenant Tristia - updated
+  - NPC title added (Glorious Conquest Quartermaster)
+
 0.2.1618
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,957 NPCs, 101 objects
 - npc 73435 - Grimthorn Redbeard - updated
@@ -52,6 +61,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,949 NPCs, 101 objects
 - npc 69063 - Debbi Moore - updated
   - NPC title added (Trinkets & Charms)
-
-0.2.1608
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 571 NPCs, 7 objects
