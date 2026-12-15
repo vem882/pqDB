@@ -87113,6 +87113,7 @@ ns.Overrides.wowhead = {
         [70706] = {maxLevel = 90, minLevel = 90},
         [70713] = {maxLevel = 90, minLevel = 90, subName = "Rare and Luxury Drink Vendor"},
         [70720] = {maxLevel = 90, minLevel = 90},
+        [70722] = {maxLevel = 90, minLevel = 90},
         [70723] = {subName = "Luxury Food Vendor"},
         [70726] = {maxLevel = 90, minLevel = 90},
         [70727] = {maxLevel = 92, minLevel = 92},
