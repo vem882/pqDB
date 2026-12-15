@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1630
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,971 NPCs, 101 objects
+- npc 68698 - Bouncing Bolt Conduit - updated
+  - NPC level added (92)
+
 0.2.1629
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,970 NPCs, 101 objects
 - npc 69079 - Spirit Wolf - updated
@@ -53,12 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70606 - Newt - updated
   - NPC title added (Gob Squad)
   - NPC level added (90)
-
-0.2.1619
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,960 NPCs, 101 objects
-- npc 69167 - Gurubashi Bloodlord - updated
-  - NPC level added (92)
-- npc 69201 - Beastcaller Tuk'wa - updated
-  - NPC title added (Captain)
-- npc 69976 - Lieutenant Tristia - updated
-  - NPC title added (Glorious Conquest Quartermaster)
