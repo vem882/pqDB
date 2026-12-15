@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1612
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,952 NPCs, 101 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 196 NPCs, 10 objects
+- npc 68640 - Bloodhilt Lightsworn - updated
+  - NPC level added (90)
+
 0.2.1611
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,951 NPCs, 101 objects
 - npc 73651 - Big Dan Stormstout - updated
@@ -53,8 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1602
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 195 NPCs, 10 objects
-
-0.2.1601
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,942 NPCs, 101 objects
-- npc 70399 - Brother Shallowpond - updated
-  - NPC level added (90)
