@@ -86780,6 +86780,7 @@ ns.Overrides.wowhead = {
         [69055] = {subName = "Clothier"},
         [69057] = {subName = "Mail Armor Merchant"},
         [69060] = {subName = "Dominance Offensive Quartermaster"},
+        [69061] = {subName = "Bread & Cheese Vendor"},
         [69062] = {subName = "Trade Supplies"},
         [69063] = {subName = "Trinkets & Charms"},
         [69064] = {subName = "Wands"},
