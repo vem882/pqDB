@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1611
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,951 NPCs, 101 objects
+- npc 73651 - Big Dan Stormstout - updated
+  - NPC title added (Stormstout Brews)
+
 0.2.1610
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,950 NPCs, 101 objects
 - npc 68997 - General Nazgrim - updated
@@ -52,11 +57,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1601
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,942 NPCs, 101 objects
 - npc 70399 - Brother Shallowpond - updated
-  - NPC level added (90)
-
-0.2.1600
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,941 NPCs, 101 objects
-- npc 68404 - Brawl Enthusiast - updated
-  - NPC level added (90)
-- npc 68648 - Sarannha Skyglaive - updated
   - NPC level added (90)
