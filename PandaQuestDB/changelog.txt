@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1599
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,939 NPCs, 101 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 194 NPCs, 10 objects
+- npc 68328 - Explorer's League Surveyor - updated
+  - NPC title added (Explorer's League)
+
 0.2.1598
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,938 NPCs, 101 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 569 NPCs, 7 objects
@@ -47,6 +53,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,932 NPCs, 101 objects
 - npc 72501 - Kor'kron Guard - updated
   - NPC level added (90)
-
-0.2.1588
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 192 NPCs, 10 objects
