@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1620
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,961 NPCs, 101 objects
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 198 NPCs, 10 objects
+- npc 70606 - Newt - updated
+  - NPC title added (Gob Squad)
+  - NPC level added (90)
+
 0.2.1619
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,960 NPCs, 101 objects
 - npc 69167 - Gurubashi Bloodlord - updated
@@ -56,8 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,950 NPCs, 101 objects
 - npc 68997 - General Nazgrim - updated
   - NPC level added (90)
-
-0.2.1609
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,949 NPCs, 101 objects
-- npc 69063 - Debbi Moore - updated
-  - NPC title added (Trinkets & Charms)

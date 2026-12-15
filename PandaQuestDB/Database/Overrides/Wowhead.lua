@@ -87089,6 +87089,7 @@ ns.Overrides.wowhead = {
         [70544] = {subName = "Herald of Rastakhan"},
         [70566] = {maxLevel = 90, minLevel = 90},
         [70605] = {maxLevel = 90, minLevel = 90, subName = "Gob Squad"},
+        [70606] = {maxLevel = 90, minLevel = 90, subName = "Gob Squad"},
         [70609] = {maxLevel = 90, minLevel = 90, subName = "Gob Squad"},
         [70616] = {maxLevel = 93, minLevel = 93},
         [70617] = {maxLevel = 93, minLevel = 93},
