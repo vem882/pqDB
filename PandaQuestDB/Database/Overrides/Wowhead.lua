@@ -86661,6 +86661,7 @@ ns.Overrides.wowhead = {
         [68651] = {subName = "Leader of the Kirin Tor"},
         [68652] = {subName = "Leader of the Kirin Tor"},
         [68653] = {maxLevel = 90, minLevel = 90},
+        [68668] = {maxLevel = 90, minLevel = 90},
         [68669] = {maxLevel = 90, minLevel = 90},
         [68677] = {subName = "Leader of the Kirin Tor"},
         [68678] = {subName = "Jaina's Minion"},
