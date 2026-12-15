@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1633
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,975 NPCs, 101 objects
+- npc 69321 - Herwin Steampop - updated
+  - NPC title added (Legacy Arena Weapons)
+
 0.2.1632
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,974 NPCs, 101 objects
 - npc 68323 - Bizmo - updated
@@ -53,8 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,964 NPCs, 101 objects
 - npc 69491 - Blessed Loa Spirit - updated
   - NPC level added (92)
-
-0.2.1622
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,963 NPCs, 101 objects
-- npc 73378 - Scholar - updated
-  - NPC level added (90)
