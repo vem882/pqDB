@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1604
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,945 NPCs, 101 objects
+- npc 70620 - The Obsidian Peregrine - updated
+  - NPC level added (93)
+- npc 74159 - Swifty - updated
+  - NPC level added (20)
+
 0.2.1603
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,943 NPCs, 101 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 570 NPCs, 7 objects
@@ -55,6 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,935 NPCs, 101 objects
 - npc 68257 - Goredome - updated
   - NPC level added (92)
-
-0.2.1593
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 567 NPCs, 7 objects
