@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1613
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 572 NPCs, 7 objects
+
 0.2.1612
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,952 NPCs, 101 objects
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 196 NPCs, 10 objects
@@ -56,6 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 6 spawn points added in Dustwallow Marsh
   - coordinates: 4 spawn points added in Wetlands
   - coordinates: 2 spawn points added in Dustwallow Marsh
-
-0.2.1602
-- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 195 NPCs, 10 objects
