@@ -86950,6 +86950,7 @@ ns.Overrides.wowhead = {
         [69982] = {maxLevel = 91, minLevel = 91, subName = "Honor Quartermaster"},
         [69996] = {subName = "Ward of Beasts"},
         [69997] = {subName = "The Firstborn"},
+        [70002] = {subName = "The War Crafter"},
         [70003] = {subName = "The Gatekeeper"},
         [70022] = {subName = "The Bone Collector"},
         [70030] = {subName = "Jurassic Expedition"},
