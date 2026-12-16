@@ -2,6 +2,33 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1644
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,012 NPCs, 102 objects
+- npc 68521 - Reckless Millie - updated
+  - NPC level added (90)
+- npc 68536 - Ja'Huk - updated
+  - NPC level added (90)
+- npc 68542 - Shan Kien - updated
+  - NPC title added (Korune Warlord)
+  - NPC level added (90)
+- npc 68598 - Night Elf Laborer - updated
+  - NPC level added (85)
+- npc 68602 - Segacedi - updated
+  - NPC title added (Sewer Shark)
+- npc 68609 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+  - NPC level added (9,999)
+- npc 68616 - Silver Covenant Jailer - updated
+  - NPC level added (90)
+- npc 68639 - Bloodhilt Battlemage - updated
+  - NPC level added (90)
+- npc 68644 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+- npc 68645 - Halduron Brightwing - updated
+  - NPC title added (Ranger General)
+- npc 68667 - Twinbraid's Bodyguard - updated
+  - NPC level added (91)
+
 0.2.1643
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,001 NPCs, 102 objects
 - npc 68352 - Nove Rainpaw - updated
@@ -89,8 +116,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,976 NPCs, 101 objects
 - npc 68394 - Rebellious Darkspear Watcher - updated
   - NPC level added (90)
-
-0.2.1633
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,975 NPCs, 101 objects
-- npc 69321 - Herwin Steampop - updated
-  - NPC title added (Legacy Arena Weapons)
