@@ -2,6 +2,26 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1655
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,117 NPCs, 103 objects
+- npc 70462 - Debilitating Sha - updated
+  - NPC level added (90)
+- npc 70482 - Vereesa Windrunner - updated
+  - NPC title added (Ranger General of the Silver...)
+  - NPC level added (9,999)
+- npc 70503 - Silver Covenant Hippogryph - updated
+  - NPC level added (90)
+- npc 70530 - Ra'sha - updated
+  - NPC title added (Tender of Sacrifices)
+- npc 70581 - Chains - updated
+  - NPC level added (90)
+- npc 70607 - Patch - updated
+  - NPC title added (Gob Squad)
+  - NPC level added (90)
+- npc 70608 - Volt - updated
+  - NPC title added (Gob Squad)
+  - NPC level added (90)
+
 0.2.1654
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,110 NPCs, 103 objects
 - npc 70337 - Kirin Tor Defender - updated
@@ -250,30 +270,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 68823 - Devious Shadowfiend - updated
   - NPC level added (92)
-
-0.2.1644
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,012 NPCs, 102 objects
-- npc 68521 - Reckless Millie - updated
-  - NPC level added (90)
-- npc 68536 - Ja'Huk - updated
-  - NPC level added (90)
-- npc 68542 - Shan Kien - updated
-  - NPC title added (Korune Warlord)
-  - NPC level added (90)
-- npc 68598 - Night Elf Laborer - updated
-  - NPC level added (85)
-- npc 68602 - Segacedi - updated
-  - NPC title added (Sewer Shark)
-- npc 68609 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-  - NPC level added (9,999)
-- npc 68616 - Silver Covenant Jailer - updated
-  - NPC level added (90)
-- npc 68639 - Bloodhilt Battlemage - updated
-  - NPC level added (90)
-- npc 68644 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
-- npc 68645 - Halduron Brightwing - updated
-  - NPC title added (Ranger General)
-- npc 68667 - Twinbraid's Bodyguard - updated
-  - NPC level added (91)
