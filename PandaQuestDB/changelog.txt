@@ -2,6 +2,25 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1657
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,136 NPCs, 103 objects
+- npc 70948 - Jonathan Chen - updated
+  - NPC level added (87)
+- npc 70950 - Hilda - updated
+  - NPC level added (8)
+- npc 70951 - Tom Wat - updated
+  - NPC level added (8)
+- npc 70987 - Solid Ice - updated
+  - NPC level added (90)
+- npc 70989 - Yu'lon - updated
+  - NPC title added (The Jade Serpent)
+  - NPC level added (100)
+- npc 71037 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+- npc 71041 - Neltharion's Tears - updated
+  - NPC level added (90)
+
 0.2.1656
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,129 NPCs, 103 objects
 - npc 70663 - Embercore - updated
@@ -245,39 +264,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 69342 - Risen Ancestor - updated
   - NPC level added (90)
-
-0.2.1646
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,033 NPCs, 102 objects
-- npc 68831 - Nalley - updated
-  - NPC title added (Galley Chef)
-  - NPC level added (90)
-- npc 68832 - Tinkmaster Overspark - updated
-  - NPC title added (Chief Architect of Gnomish En...)
-  - NPC level added (90)
-- npc 68840 - Kor'kron Reaver - updated
-  - NPC level added (90)
-- npc 68844 - Shieldwall Footman - updated
-  - NPC level added (90)
-- npc 68851 - High Marshal Twinbraid - updated
-  - NPC level added (93)
-- npc 68864 - Kor'kron Fire Brigade - updated
-  - NPC level added (90)
-- npc 68883 - Sully "The Pickle" McLeary - updated
-  - NPC level added (90)
-- npc 68904 - Suen - updated
-  - NPC title added (Mistress of Anger)
-- npc 68921 - King Varian Wrynn - updated
-  - NPC title added (King of Stormwind)
-- npc 68926 - Tong the Fixer - updated
-  - NPC title added (Innkeeper)
-  - NPC level added (90)
-- npc 68927 - Tong the Fixer - updated
-  - NPC title added (Innkeeper)
-  - NPC level added (90)
-- npc 68940 - Kor'kron Reaver - updated
-  - NPC level added (90)
-- npc 68945 - Hilda Hornswaggle - updated
-  - NPC title added (Explorer's League)
-- npc 68955 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
-  - NPC level added (9,999)
