@@ -87849,6 +87849,7 @@ ns.Overrides.wowhead = {
         [74070] = {maxLevel = 92, minLevel = 92},
         [74095] = {maxLevel = 92, minLevel = 92},
         [74159] = {maxLevel = 20, minLevel = 20},
+        [74216] = {subName = "High Priestess of Elune"},
         [76357] = {maxLevel = 83, minLevel = 81},
         [178420] = {rank = 0},
         [185333] = {rank = 0},
