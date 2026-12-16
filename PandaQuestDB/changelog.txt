@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1675
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 582 NPCs, 7 objects
+
 0.2.1674
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 581 NPCs, 7 objects
 
@@ -93,16 +96,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (85)
 - npc 73083 - Fledgling Chick - updated
   - NPC level added (1)
-
-0.2.1664
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,181 NPCs, 103 objects
-- npc 72560 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
-- npc 72564 - Doomlord - updated
-  - NPC title added (Grol'dar's Minion)
-- npc 72593 - Troll Worker - updated
-  - NPC level added (1)
-- npc 72649 - Darkspear Headhunter - updated
-  - NPC level added (90)
-- npc 72832 - Overcharged Shockwave Missile - updated
-  - NPC level added (91)
