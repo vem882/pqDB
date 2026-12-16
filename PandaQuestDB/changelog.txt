@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1634
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,976 NPCs, 101 objects
+- npc 68394 - Rebellious Darkspear Watcher - updated
+  - NPC level added (90)
+
 0.2.1633
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,975 NPCs, 101 objects
 - npc 69321 - Herwin Steampop - updated
@@ -53,8 +58,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,965 NPCs, 101 objects
 - npc 68668 - S.H.A.R.K. Medic - updated
   - NPC level added (90)
-
-0.2.1623
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,964 NPCs, 101 objects
-- npc 69491 - Blessed Loa Spirit - updated
-  - NPC level added (92)
