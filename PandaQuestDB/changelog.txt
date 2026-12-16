@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1665
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,186 NPCs, 103 objects
+- npc 73007 - Uncle Gao - updated
+  - NPC title added (Brews)
+- npc 73008 - Sam the Wise - updated
+  - NPC title added (The Metal Brewmaster)
+- npc 73022 - Lyalia - updated
+  - NPC title added (Sentinel Commander)
+- npc 73027 - Chief Kah Kah - updated
+  - NPC level added (85)
+- npc 73083 - Fledgling Chick - updated
+  - NPC level added (1)
+
 0.2.1664
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,181 NPCs, 103 objects
 - npc 72560 - Lor'themar Theron - updated
@@ -187,33 +200,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 70608 - Volt - updated
   - NPC title added (Gob Squad)
   - NPC level added (90)
-
-0.2.1654
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,110 NPCs, 103 objects
-- npc 70337 - Kirin Tor Defender - updated
-  - NPC level added (89)
-- npc 70369 - Silver Covenant Hippogryph - updated
-  - NPC level added (90)
-- npc 70370 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-- npc 70381 - Golden Lotus Defender - updated
-  - NPC level added (90)
-- npc 70384 - Lil' Griffin - updated
-  - NPC level added (90)
-- npc 70386 - Hoggle - updated
-  - NPC level added (90)
-- npc 70411 - Fisherman Crow - updated
-  - NPC level added (90)
-- npc 70416 - Fishbreath - updated
-  - NPC title added (Brother Shallowpond's Companion)
-  - NPC level added (90)
-- npc 70417 - Lulu - updated
-  - NPC title added (Lin's Companion)
-  - NPC level added (5)
-- npc 70418 - Blastbait Cronie - updated
-  - NPC level added (90)
-- npc 70424 - Mad Qao-Pao - updated
-  - NPC level added (90)
-  - coordinates: 2 spawn points added in Vale of Eternal Blossoms
-- npc 71303 - Whale Shark - updated
-  - NPC title added (Son of Whale Shark)
