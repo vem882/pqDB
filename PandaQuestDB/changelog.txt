@@ -2,6 +2,35 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1647
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,046 NPCs, 102 objects
+- npc 68982 - Voidbinder Lunshur - updated
+  - NPC title added (Item Upgrade)
+- npc 68984 - Ruben Holen - updated
+  - NPC title added (The Bookworm)
+- npc 68993 - Fenegan Cobbler - updated
+  - NPC title added (Stable Master)
+- npc 68994 - Brawl Enthusiast - updated
+  - NPC level added (90)
+- npc 68998 - Kromthar - updated
+  - NPC level added (90)
+- npc 69003 - Lion's Mooncaller - updated
+  - NPC level added (90)
+- npc 69005 - Lion's Arcanist - updated
+  - NPC level added (90)
+- npc 69020 - Stonebeak Foulmouth - updated
+  - NPC level added (90)
+- npc 69074 - Kor'kron Bodyguard - updated
+  - NPC level added (90)
+- npc 69095 - Test Subject - updated
+  - NPC title added (The Adored)
+- npc 69178 - Drakkari Frozen Warlord - updated
+  - NPC level added (92)
+- npc 69266 - Beastcaller Aht'lutal - updated
+  - NPC level added (90)
+- npc 69342 - Risen Ancestor - updated
+  - NPC level added (90)
+
 0.2.1646
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,033 NPCs, 102 objects
 - npc 68831 - Nalley - updated
@@ -152,12 +181,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 72376 - Thunder Bluff Warrior - updated
   - NPC level added (90)
-
-0.2.1636
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,978 NPCs, 102 objects
-- npc 72314 - Navigator Brynn Fuchs - updated
-  - NPC title added (Turalyon's Might)
-- npc 72568 - Kor'kron Overseer - updated
-  - NPC level added (91)
-- object 223193 - Giant Clam - updated
-  - coordinates: 5 spawn points added in Timeless Isle
