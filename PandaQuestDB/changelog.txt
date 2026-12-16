@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1640
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,984 NPCs, 102 objects
+- npc 68595 - Night Elf Laborer - updated
+  - NPC level added (85)
+
 0.2.1639
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,983 NPCs, 102 objects
 - npc 68051 - Sunreaver Aegis - updated
@@ -59,8 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,971 NPCs, 101 objects
 - npc 68698 - Bouncing Bolt Conduit - updated
   - NPC level added (92)
-
-0.2.1629
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,970 NPCs, 101 objects
-- npc 69079 - Spirit Wolf - updated
-  - NPC level added (93)
