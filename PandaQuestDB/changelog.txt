@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1662
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,171 NPCs, 103 objects
+- npc 71996 - Rook Stonetoe - updated
+  - NPC level added (90)
+- npc 72000 - Sun Tenderheart - updated
+  - NPC level added (90)
+- npc 72057 - Ordos - updated
+  - NPC title added (Fire-God of the Yaungol)
+- npc 72158 - Katis - updated
+  - NPC title added (Wand Merchant)
+- npc 72172 - Reflection - updated
+  - NPC level added (91)
+
 0.2.1661
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,166 NPCs, 103 objects
 - npc 68081 - Dam'ren - updated
@@ -237,40 +250,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Leader of the Kirin Tor)
   - NPC level added (93)
 - npc 70146 - Thunderwing - updated
-  - NPC level added (90)
-
-0.2.1651
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,075 NPCs, 102 objects
-- npc 65183 - Spirit Healer - updated
-  - coordinates: 6 spawn points added in Isle of Thunder
-  - coordinates: 1 spawn point added in A Brewing Storm
-  - coordinates: 1 spawn point added in Greenstone Village
-  - coordinates: 1 spawn point added in Unga Ingoo
-  - coordinates: also changed in 3 more zones
-- npc 69780 - Zandalari Beastcaller - updated
-  - NPC level added (90)
-- npc 69799 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
-  - NPC level added (93)
-- npc 69800 - Haqin of the Hundred Spears - updated
-  - NPC level added (90)
-- npc 69808 - Sunreaver Construct - updated
-  - NPC level added (90)
-- npc 69809 - Forgemaster Deng - updated
-  - NPC level added (90)
-- npc 69828 - Celestial Blacksmith - updated
-  - NPC level added (9,999)
-- npc 69834 - Lightning Guardian - updated
-  - NPC title added (The Emperor's Shield)
-- npc 69948 - Gorishi Grub - updated
-  - NPC level added (48)
-- npc 69969 - Argex Irongut - updated
-  - NPC title added (Glorious Conquest Quartermaster)
-- npc 69970 - Doris Volanthius - updated
-  - NPC title added (Glorious Conquest Quartermaster)
-- npc 69974 - Knight-Lieutenant T'Maire Sydes - updated
-  - NPC title added (Honor Quartermaster)
-- npc 69975 - Captain Dirgehammer - updated
-  - NPC title added (Conquest Quartermaster)
-- npc 69995 - Silver Covenant Spellblade - updated
   - NPC level added (90)
