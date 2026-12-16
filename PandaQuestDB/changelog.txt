@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1684
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 600 NPCs, 7 objects
+
 0.2.1683
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 599 NPCs, 7 objects
 
@@ -121,9 +124,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1674
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 581 NPCs, 7 objects
-
-0.2.1673
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,207 NPCs, 105 objects
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 579 NPCs, 7 objects
-- object 221538 - Ghost Iron Deposit - updated
-  - coordinates: 40 spawn points added in Timeless Isle
