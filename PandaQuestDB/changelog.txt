@@ -2,6 +2,42 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1652
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,089 NPCs, 102 objects
+- npc 70031 - Nellie Sattler - updated
+  - NPC title added (Jurassic Expedition)
+  - NPC level added (90)
+- npc 70032 - Dr. Ion Goldbloom - updated
+  - NPC title added (Jurassic Expedition)
+- npc 70035 - Atten Hamlock - updated
+  - NPC title added (Jurassic Expedition)
+  - NPC level added (90)
+- npc 70046 - Sunreaver Captain - updated
+  - NPC level added (90)
+- npc 70052 - Demonic Soulwell - updated
+  - NPC level added (90)
+- npc 70070 - Shan'ze Electrocutioner - updated
+  - NPC level added (92)
+- npc 70081 - Avenging Angel - updated
+  - NPC level added (93)
+- npc 70096 - War-God Dokah - updated
+  - NPC title added (Ward of Beasts)
+- npc 70099 - Shado-Pan Defender - updated
+  - NPC level added (91)
+- npc 70108 - Roo Desvin - updated
+  - NPC title added (Conquest Quartermaster)
+  - NPC level added (91)
+- npc 70121 - Zandalari Spirit-Twister - updated
+  - NPC level added (90)
+- npc 70131 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+  - NPC level added (9,999)
+- npc 70132 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+  - NPC level added (93)
+- npc 70146 - Thunderwing - updated
+  - NPC level added (90)
+
 0.2.1651
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,075 NPCs, 102 objects
 - npc 65183 - Spirit Healer - updated
@@ -227,10 +263,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 71317 - Wrathion - updated
   - NPC title added (The Black Prince)
   - NPC level added (90)
-
-0.2.1641
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,986 NPCs, 102 objects
-- npc 70966 - H2-0 - updated
-  - NPC level added (92)
-- npc 73647 - Sapmaster Vu - updated
-  - NPC title added (Strange Brews)
