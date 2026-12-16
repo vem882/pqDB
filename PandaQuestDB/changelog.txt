@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1671
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,206 NPCs, 104 objects
+- npc 68160 - Frost Head - updated
+  - NPC title added (Head of Megaera)
+
 0.2.1670
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 577 NPCs, 7 objects
 
@@ -131,16 +136,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (The Timewalkers)
 - npc 71961 - Isirami Fairwind - updated
   - NPC level added (90)
-
-0.2.1660
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,158 NPCs, 103 objects
-- npc 71623 - Lucan Malory - updated
-  - NPC title added (Conquest Quartermaster)
-  - NPC level added (91)
-  - coordinates: 1 spawn point added in Valley of the Four Winds
-- npc 71624 - Hayden Christophen - updated
-  - NPC title added (Honor Quartermaster)
-  - NPC level added (91)
-  - coordinates: 1 spawn point added in Valley of the Four Winds
-- npc 71626 - Kor'kron Banner - updated
-  - NPC level added (92)
