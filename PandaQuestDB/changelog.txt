@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1670
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 577 NPCs, 7 objects
+
 0.2.1669
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 576 NPCs, 7 objects
 
@@ -141,39 +144,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in Valley of the Four Winds
 - npc 71626 - Kor'kron Banner - updated
   - NPC level added (92)
-
-0.2.1659
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,155 NPCs, 103 objects
-- npc 71244 - Kor'kron Shadowblade - updated
-  - NPC level added (90)
-- npc 71278 - Boots - updated
-  - NPC title added (Project C4T)
-- npc 71284 - Boots - updated
-  - NPC title added (Project C4T)
-- npc 71316 - Niuzao - updated
-  - NPC level added (90)
-  - coordinates: 1 spawn point added in Townlong Steppes
-- npc 71327 - Admiral Hodgson - updated
-  - NPC level added (92)
-- npc 71329 - Lieutenant Boltblaster - updated
-  - NPC title added (Demolitionist)
-  - NPC level added (92)
-- npc 71334 - Poison Bolt Totem - updated
-  - NPC level added (90)
-- npc 71357 - Wrathion - updated
-  - NPC title added (The Black Prince)
-- npc 71369 - Builder Dumont - updated
-  - NPC title added (Lead Digger, Big Blossom Mine)
-- npc 71387 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
-- npc 71401 - Proto-Drake Whelp - updated
-  - NPC level added (90)
-- npc 71464 - Charles Quall - updated
-  - NPC title added (Eternal Cowhand)
-- npc 71517 - Kor'kron Arcweaver - updated
-  - NPC level added (92)
-- npc 71520 - Siege Engineer Helper Bunny - updated
-  - NPC title added (Engineer of Sieges)
-- npc 71527 - Melody - updated
-  - NPC level added (90)
