@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1676
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 586 NPCs, 7 objects
+
 0.2.1675
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 582 NPCs, 7 objects
 
@@ -83,16 +86,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 73327 - Furnisher Echoroot - updated
   - NPC title added (Training Supplies)
-
-0.2.1665
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,186 NPCs, 103 objects
-- npc 73007 - Uncle Gao - updated
-  - NPC title added (Brews)
-- npc 73008 - Sam the Wise - updated
-  - NPC title added (The Metal Brewmaster)
-- npc 73022 - Lyalia - updated
-  - NPC title added (Sentinel Commander)
-- npc 73027 - Chief Kah Kah - updated
-  - NPC level added (85)
-- npc 73083 - Fledgling Chick - updated
-  - NPC level added (1)
