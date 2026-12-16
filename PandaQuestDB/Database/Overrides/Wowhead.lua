@@ -87365,6 +87365,7 @@ ns.Overrides.wowhead = {
         [72302] = {subName = "Leader of the Kirin Tor"},
         [72312] = {subName = "The King's Royal Guard"},
         [72313] = {maxLevel = 89, minLevel = 89, subName = "The King's Royal Guard"},
+        [72314] = {subName = "Turalyon's Might"},
         [72315] = {subName = "Turalyon's Might"},
         [72316] = {subName = "The Lion's Eye"},
         [72317] = {maxLevel = 90, minLevel = 90},
@@ -87390,6 +87391,7 @@ ns.Overrides.wowhead = {
         [72553] = {maxLevel = 92, minLevel = 92, subName = "Shadowmage Lord"},
         [72554] = {subName = "Banker"},
         [72561] = {subName = "Banshee Queen"},
+        [72568] = {maxLevel = 91, minLevel = 91},
         [72569] = {maxLevel = 90, minLevel = 90},
         [72570] = {maxLevel = 90, minLevel = 90},
         [72572] = {maxLevel = 90, minLevel = 90},
@@ -88595,6 +88597,10 @@ ns.Overrides.wowhead = {
         [223106] = {spawns = {[6757] = {{65, 75.4}, {65, 75.5}}}, zoneID = 6757},
         [223112] = {spawns = {[6757] = {{26, 61.4}, {26, 61.5}}}, zoneID = 6757},
         [223116] = {spawns = {[6757] = {{26.6, 64.9}}}, zoneID = 6757},
+        [223193] = {
+            spawns = {[6757] = {{16.5, 62.4}, {16.9, 62.6}, {18.4, 53.7}, {18.6, 53.8}, {47.9, 87.7}}},
+            zoneID = 6757,
+        },
     },
     items = {},
 }
