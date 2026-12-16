@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1673
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,207 NPCs, 105 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 579 NPCs, 7 objects
+- object 221538 - Ghost Iron Deposit - updated
+  - coordinates: 40 spawn points added in Timeless Isle
+
 0.2.1672
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,207 NPCs, 104 objects
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 578 NPCs, 7 objects
@@ -110,16 +116,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Reagents)
 - npc 72492 - Shimra - updated
   - NPC title added (Trade Supplies)
-
-0.2.1662
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,171 NPCs, 103 objects
-- npc 71996 - Rook Stonetoe - updated
-  - NPC level added (90)
-- npc 72000 - Sun Tenderheart - updated
-  - NPC level added (90)
-- npc 72057 - Ordos - updated
-  - NPC title added (Fire-God of the Yaungol)
-- npc 72158 - Katis - updated
-  - NPC title added (Wand Merchant)
-- npc 72172 - Reflection - updated
-  - NPC level added (91)
