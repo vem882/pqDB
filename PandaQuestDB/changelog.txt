@@ -2,6 +2,15 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1636
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,978 NPCs, 102 objects
+- npc 72314 - Navigator Brynn Fuchs - updated
+  - NPC title added (Turalyon's Might)
+- npc 72568 - Kor'kron Overseer - updated
+  - NPC level added (91)
+- object 223193 - Giant Clam - updated
+  - coordinates: 5 spawn points added in Timeless Isle
+
 0.2.1635
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 575 NPCs, 7 objects
 
@@ -51,8 +60,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,967 NPCs, 101 objects
 - npc 70722 - Grant Lazarby - updated
   - NPC level added (90)
-
-0.2.1625
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,966 NPCs, 101 objects
-- npc 70002 - Lu-Ban - updated
-  - NPC title added (The War Crafter)
