@@ -2,6 +2,25 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1649
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,060 NPCs, 102 objects
+- npc 69501 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+  - NPC level added (90)
+- npc 69533 - Krasarang Wilds Flame Guardian - updated
+  - NPC level added (86)
+- npc 69536 - Townlong Steppes Flame Guardian - updated
+  - NPC level added (88)
+- npc 69553 - Shadowed Loa Spirit - updated
+  - NPC level added (92)
+- npc 69596 - Ice Comet - updated
+  - NPC level added (92)
+- npc 69598 - Dead Saurid - updated
+  - NPC level added (90)
+- npc 69620 - Scout Captain Elsia - updated
+  - NPC title added (Horde Assault Leader)
+  - NPC level added (90)
+
 0.2.1648
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,053 NPCs, 102 objects
 - npc 69364 - Spirit Link Idol - updated
@@ -184,10 +203,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,983 NPCs, 102 objects
 - npc 68051 - Sunreaver Aegis - updated
   - NPC level added (90)
-
-0.2.1638
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,982 NPCs, 102 objects
-- npc 69654 - Lei Shen - updated
-  - NPC title added (The Thunder King)
-- npc 71842 - Small Illusionary Conqueror - updated
-  - NPC level added (93)
