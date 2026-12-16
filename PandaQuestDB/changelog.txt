@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1677
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 587 NPCs, 7 objects
+
 0.2.1676
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 586 NPCs, 7 objects
 
@@ -43,46 +46,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,205 NPCs, 103 objects
 - npc 68291 - Ice Wall - updated
   - NPC level added (92)
-
-0.2.1666
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,204 NPCs, 103 objects
-- npc 72944 - Mok - updated
-  - NPC title added (Shaman Trainer)
-- npc 72957 - Galakras - updated
-  - NPC title added (The Last Blood of Galakrond)
-  - NPC level added (9,999)
-- npc 72986 - Shanna Sparkfizz - updated
-  - NPC title added (Blackfuse Company)
-- npc 72990 - Whitefeather - updated
-  - NPC title added (Hawkmaster Nurong's Pet)
-  - NPC level added (90)
-- npc 72993 - Lao-Chin the Iron Belly - updated
-  - NPC title added (Brews)
-- npc 72995 - Chao the Voice - updated
-  - NPC level added (90)
-- npc 73127 - Chi-Ji - updated
-  - NPC title added (The Red Crane)
-- npc 73128 - Yu'lon - updated
-  - NPC title added (The Jade Serpent)
-- npc 73135 - Fo Sho Knucklebump - updated
-  - NPC title added (Shado-Pan)
-- npc 73141 - Doris Chiltonius - updated
-  - NPC title added (Conquest Quartermaster)
-- npc 73146 - Lok'nor Bloodfist - updated
-  - NPC title added (Honor Quartermaster)
-- npc 73151 - Deathguard Netharian - updated
-  - NPC title added (Combatant Mount Quartermaster)
-- npc 73155 - Brute Reinforcements - updated
-  - NPC level added (91)
-- npc 73214 - Taran Zhu - updated
-  - NPC title added (Lord of the Shado-Pan)
-- npc 73271 - Weaver Lyra - updated
-  - NPC title added (The Timewalkers)
-  - NPC level added (90)
-- npc 73293 - Whizzig - updated
-  - NPC title added (Merchant of Time)
-- npc 73319 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
-- npc 73327 - Furnisher Echoroot - updated
-  - NPC title added (Training Supplies)
