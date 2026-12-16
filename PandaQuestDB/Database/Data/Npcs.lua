@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.20.0+v1.1.14 (MoP database + corrections from QuestieDB 1.1.14). DO NOT EDIT.
--- Built: 2026-12-12T22:08:33Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.21.0+v1.1.15 (MoP database + corrections from QuestieDB 1.1.15). DO NOT EDIT.
+-- Built: 2026-12-16T22:11:48Z. Schema version 1.
 -- Format: ns.Data.npcs is a Lua long-bracket string "return { [id] = {...}, ... }" using Questie's positional
 -- npcKeys schema (15 fields; waypoints = {[areaId] = { {{x,y},...} polylines }}). Load with loadstring(ns.Data.npcs)(). Ids ascending, one entry per line,
 -- trailing nils trimmed, nested tuples positional, spawn tables keyed by areaId.
@@ -8335,8 +8335,8 @@ ns.Data.npcs = [=[return {
 [13428] = {"Champion Warrior",3676,3676,58,58,0,nil,nil,0,nil,nil,29,"H",nil,0},
 [13429] = {"Nardstrum Copperpinch",1003,1003,30,30,0,{[1497]={{68.24,38.86}}},nil,1497,{7024},{29383},35,"AH","Smokywood Pastures",0},
 [13430] = {"Jaycrue Copperpinch",1003,1003,30,30,0,{[1497]={{68.15,38.6}},[1637]={{52.38,74.23}}},nil,1637,nil,nil,35,"AH","Smokywood Pastures",129},
-[13431] = {"Whulwert Copperpinch",1003,1003,30,30,0,{[1638]={{42.46,55.28}}},nil,1638,{7021},{29383},35,"AH","Smokywood Pastures",131},
-[13432] = {"Seersa Copperpinch",1003,1003,30,30,0,{[1638]={{42.28,54.95}}},nil,1638,nil,nil,35,"AH","Smokywood Pastures",129},
+[13431] = {"Whulwert Copperpinch",1003,1003,30,30,0,{[1638]={{43.79,58.83}}},nil,1638,{7021},{29383},35,"AH","Smokywood Pastures",131},
+[13432] = {"Seersa Copperpinch",1003,1003,30,30,0,{[1638]={{43.69,59.19}}},nil,1638,nil,nil,35,"AH","Smokywood Pastures",129},
 [13433] = {"Wulmort Jinglepocket",1003,1003,30,30,0,{[1537]={{33.59,67.93}}},nil,1537,{7022,7042,7043,7045,8763},{7043,8762,29382},35,"AH","Smokywood Pastures",0},
 [13434] = {"Macey Jinglepocket",1003,1003,30,30,0,{[1537]={{33.66,67.26}}},nil,1537,{},nil,35,"AH","Smokywood Pastures",131},
 [13435] = {"Khole Jinglepocket",1003,1003,30,30,0,{[1519]={{62.8,70.04}}},nil,1519,{7023},{29382},35,"AH","Smokywood Pastures",0},
