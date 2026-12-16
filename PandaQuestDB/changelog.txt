@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1667
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,205 NPCs, 103 objects
+- npc 68291 - Ice Wall - updated
+  - NPC level added (92)
+
 0.2.1666
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,204 NPCs, 103 objects
 - npc 72944 - Mok - updated
@@ -195,31 +200,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 71041 - Neltharion's Tears - updated
   - NPC level added (90)
-
-0.2.1656
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,129 NPCs, 103 objects
-- npc 70663 - Embercore - updated
-  - NPC level added (90)
-- npc 70679 - Master Boom Boom's Boom Box - updated
-  - NPC level added (90)
-- npc 70683 - Dark Shaman Xorenth - updated
-  - NPC level added (92)
-- npc 70703 - Core Spider - updated
-  - NPC level added (90)
-- npc 70714 - Harr Grayhide - updated
-  - NPC title added (Luxury Food Vendor)
-  - NPC level added (90)
-- npc 70716 - Libbiara Blightrunner - updated
-  - NPC level added (90)
-- npc 70718 - Helga Bonehewer - updated
-  - NPC level added (90)
-- npc 70719 - Mozzle Gearbeer - updated
-  - NPC title added (Rare and Luxury Drink Vendor)
-- npc 70739 - Doctor FIST - updated
-  - NPC level added (93)
-- npc 70742 - Assistron - updated
-  - NPC title added (Killer Robot)
-- npc 70798 - Kor'kron Emberguard - updated
-  - NPC level added (90)
-- npc 70824 - Fiery Anger - updated
-  - NPC title added (Servant of Y'Shaarj)
