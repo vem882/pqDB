@@ -2,6 +2,12 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1672
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,207 NPCs, 104 objects
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 578 NPCs, 7 objects
+- npc 74216 - Tyrande Whisperwind - updated
+  - NPC title added (High Priestess of Elune)
+
 0.2.1671
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,206 NPCs, 104 objects
 - npc 68160 - Frost Head - updated
@@ -117,22 +123,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Wand Merchant)
 - npc 72172 - Reflection - updated
   - NPC level added (91)
-
-0.2.1661
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,166 NPCs, 103 objects
-- npc 68081 - Dam'ren - updated
-  - NPC title added (The Frozen Sage)
-- npc 71790 - Disassembled Crawler Mines - updated
-  - NPC level added (91)
-- npc 71833 - Large Illusionary Wind-Guard - updated
-  - NPC level added (92)
-- npc 71838 - Large Illusionary Ambusher - updated
-  - NPC level added (92)
-- npc 71840 - Timewalker Priest - updated
-  - NPC title added (The Timewalkers)
-- npc 71841 - Large Illusionary Conqueror - updated
-  - NPC level added (93)
-- npc 71847 - Timewalker Mage - updated
-  - NPC title added (The Timewalkers)
-- npc 71961 - Isirami Fairwind - updated
-  - NPC level added (90)
