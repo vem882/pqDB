@@ -2,6 +2,36 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1654
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,110 NPCs, 103 objects
+- npc 70337 - Kirin Tor Defender - updated
+  - NPC level added (89)
+- npc 70369 - Silver Covenant Hippogryph - updated
+  - NPC level added (90)
+- npc 70370 - Lady Jaina Proudmoore - updated
+  - NPC title added (Leader of the Kirin Tor)
+- npc 70381 - Golden Lotus Defender - updated
+  - NPC level added (90)
+- npc 70384 - Lil' Griffin - updated
+  - NPC level added (90)
+- npc 70386 - Hoggle - updated
+  - NPC level added (90)
+- npc 70411 - Fisherman Crow - updated
+  - NPC level added (90)
+- npc 70416 - Fishbreath - updated
+  - NPC title added (Brother Shallowpond's Companion)
+  - NPC level added (90)
+- npc 70417 - Lulu - updated
+  - NPC title added (Lin's Companion)
+  - NPC level added (5)
+- npc 70418 - Blastbait Cronie - updated
+  - NPC level added (90)
+- npc 70424 - Mad Qao-Pao - updated
+  - NPC level added (90)
+  - coordinates: 2 spawn points added in Vale of Eternal Blossoms
+- npc 71303 - Whale Shark - updated
+  - NPC title added (Son of Whale Shark)
+
 0.2.1653
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,098 NPCs, 103 objects
 - npc 70194 - Sunreaver Ranger - updated
@@ -247,29 +277,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Ranger General)
 - npc 68667 - Twinbraid's Bodyguard - updated
   - NPC level added (91)
-
-0.2.1643
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,001 NPCs, 102 objects
-- npc 68352 - Nove Rainpaw - updated
-  - NPC level added (90)
-- npc 68361 - Dizzy - updated
-  - NPC level added (90)
-- npc 68364 - Paul North - updated
-  - NPC title added (Brawl'gar Arena Quartermaster)
-- npc 68383 - Earthliving Sprout - updated
-  - NPC level added (91)
-- npc 68397 - Lei Shen - updated
-  - NPC title added (The Thunder King)
-- npc 68403 - Brawl Enthusiast - updated
-  - NPC level added (90)
-- npc 68421 - Nero - updated
-  - NPC level added (90)
-- npc 68429 - Garrosh Hellscream - updated
-  - NPC title added (Warchief)
-  - NPC level added (9,999)
-- npc 68432 - Farstrider - updated
-  - NPC level added (90)
-- npc 68474 - Commander Scargash - updated
-  - NPC level added (92)
-- npc 73962 - Tyrande Whisperwind - updated
-  - NPC title added (High Priestess of Elune)
