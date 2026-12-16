@@ -2,6 +2,42 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1651
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,075 NPCs, 102 objects
+- npc 65183 - Spirit Healer - updated
+  - coordinates: 6 spawn points added in Isle of Thunder
+  - coordinates: 1 spawn point added in A Brewing Storm
+  - coordinates: 1 spawn point added in Greenstone Village
+  - coordinates: 1 spawn point added in Unga Ingoo
+  - coordinates: also changed in 3 more zones
+- npc 69780 - Zandalari Beastcaller - updated
+  - NPC level added (90)
+- npc 69799 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+  - NPC level added (93)
+- npc 69800 - Haqin of the Hundred Spears - updated
+  - NPC level added (90)
+- npc 69808 - Sunreaver Construct - updated
+  - NPC level added (90)
+- npc 69809 - Forgemaster Deng - updated
+  - NPC level added (90)
+- npc 69828 - Celestial Blacksmith - updated
+  - NPC level added (9,999)
+- npc 69834 - Lightning Guardian - updated
+  - NPC title added (The Emperor's Shield)
+- npc 69948 - Gorishi Grub - updated
+  - NPC level added (48)
+- npc 69969 - Argex Irongut - updated
+  - NPC title added (Glorious Conquest Quartermaster)
+- npc 69970 - Doris Volanthius - updated
+  - NPC title added (Glorious Conquest Quartermaster)
+- npc 69974 - Knight-Lieutenant T'Maire Sydes - updated
+  - NPC title added (Honor Quartermaster)
+- npc 69975 - Captain Dirgehammer - updated
+  - NPC title added (Conquest Quartermaster)
+- npc 69995 - Silver Covenant Spellblade - updated
+  - NPC level added (90)
+
 0.2.1650
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,061 NPCs, 102 objects
 - npc 70460 - Lightning Lance - updated
@@ -198,8 +234,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 73647 - Sapmaster Vu - updated
   - NPC title added (Strange Brews)
-
-0.2.1640
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,984 NPCs, 102 objects
-- npc 68595 - Night Elf Laborer - updated
-  - NPC level added (85)
