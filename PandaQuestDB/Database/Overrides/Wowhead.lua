@@ -87157,6 +87157,7 @@ ns.Overrides.wowhead = {
         [70441] = {maxLevel = 91, minLevel = 91},
         [70443] = {subName = "Gentlecow Of Test Realm Leisure"},
         [70450] = {maxLevel = 90, minLevel = 90},
+        [70460] = {maxLevel = 1, minLevel = 1},
         [70461] = {subName = "Assistant Seed Counter"},
         [70470] = {subName = "The Acrobat"},
         [70474] = {subName = "The Living Ice"},
