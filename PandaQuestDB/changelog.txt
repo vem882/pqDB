@@ -2,6 +2,49 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1666
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,204 NPCs, 103 objects
+- npc 72944 - Mok - updated
+  - NPC title added (Shaman Trainer)
+- npc 72957 - Galakras - updated
+  - NPC title added (The Last Blood of Galakrond)
+  - NPC level added (9,999)
+- npc 72986 - Shanna Sparkfizz - updated
+  - NPC title added (Blackfuse Company)
+- npc 72990 - Whitefeather - updated
+  - NPC title added (Hawkmaster Nurong's Pet)
+  - NPC level added (90)
+- npc 72993 - Lao-Chin the Iron Belly - updated
+  - NPC title added (Brews)
+- npc 72995 - Chao the Voice - updated
+  - NPC level added (90)
+- npc 73127 - Chi-Ji - updated
+  - NPC title added (The Red Crane)
+- npc 73128 - Yu'lon - updated
+  - NPC title added (The Jade Serpent)
+- npc 73135 - Fo Sho Knucklebump - updated
+  - NPC title added (Shado-Pan)
+- npc 73141 - Doris Chiltonius - updated
+  - NPC title added (Conquest Quartermaster)
+- npc 73146 - Lok'nor Bloodfist - updated
+  - NPC title added (Honor Quartermaster)
+- npc 73151 - Deathguard Netharian - updated
+  - NPC title added (Combatant Mount Quartermaster)
+- npc 73155 - Brute Reinforcements - updated
+  - NPC level added (91)
+- npc 73214 - Taran Zhu - updated
+  - NPC title added (Lord of the Shado-Pan)
+- npc 73271 - Weaver Lyra - updated
+  - NPC title added (The Timewalkers)
+  - NPC level added (90)
+- npc 73293 - Whizzig - updated
+  - NPC title added (Merchant of Time)
+- npc 73319 - Wrathion - updated
+  - NPC title added (The Black Prince)
+  - NPC level added (90)
+- npc 73327 - Furnisher Echoroot - updated
+  - NPC title added (Training Supplies)
+
 0.2.1665
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,186 NPCs, 103 objects
 - npc 73007 - Uncle Gao - updated
@@ -180,23 +223,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 70824 - Fiery Anger - updated
   - NPC title added (Servant of Y'Shaarj)
-
-0.2.1655
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,117 NPCs, 103 objects
-- npc 70462 - Debilitating Sha - updated
-  - NPC level added (90)
-- npc 70482 - Vereesa Windrunner - updated
-  - NPC title added (Ranger General of the Silver...)
-  - NPC level added (9,999)
-- npc 70503 - Silver Covenant Hippogryph - updated
-  - NPC level added (90)
-- npc 70530 - Ra'sha - updated
-  - NPC title added (Tender of Sacrifices)
-- npc 70581 - Chains - updated
-  - NPC level added (90)
-- npc 70607 - Patch - updated
-  - NPC title added (Gob Squad)
-  - NPC level added (90)
-- npc 70608 - Volt - updated
-  - NPC title added (Gob Squad)
-  - NPC level added (90)
