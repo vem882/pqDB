@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1663
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,176 NPCs, 103 objects
+- npc 72272 - Minion of Y'Shaarj - updated
+  - NPC level added (92)
+- npc 72311 - King Varian Wrynn - updated
+  - NPC title added (King of Stormwind)
+- npc 72405 - Sovik - updated
+  - NPC title added (Engineering Supplies)
+- npc 72428 - Horthus - updated
+  - NPC title added (Reagents)
+- npc 72492 - Shimra - updated
+  - NPC title added (Trade Supplies)
+
 0.2.1662
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,171 NPCs, 103 objects
 - npc 71996 - Rook Stonetoe - updated
@@ -215,39 +228,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - object 223094 - Moss-Covered Chest - updated
   - coordinates: 1 spawn point added in Timeless Isle
-
-0.2.1652
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,089 NPCs, 102 objects
-- npc 70031 - Nellie Sattler - updated
-  - NPC title added (Jurassic Expedition)
-  - NPC level added (90)
-- npc 70032 - Dr. Ion Goldbloom - updated
-  - NPC title added (Jurassic Expedition)
-- npc 70035 - Atten Hamlock - updated
-  - NPC title added (Jurassic Expedition)
-  - NPC level added (90)
-- npc 70046 - Sunreaver Captain - updated
-  - NPC level added (90)
-- npc 70052 - Demonic Soulwell - updated
-  - NPC level added (90)
-- npc 70070 - Shan'ze Electrocutioner - updated
-  - NPC level added (92)
-- npc 70081 - Avenging Angel - updated
-  - NPC level added (93)
-- npc 70096 - War-God Dokah - updated
-  - NPC title added (Ward of Beasts)
-- npc 70099 - Shado-Pan Defender - updated
-  - NPC level added (91)
-- npc 70108 - Roo Desvin - updated
-  - NPC title added (Conquest Quartermaster)
-  - NPC level added (91)
-- npc 70121 - Zandalari Spirit-Twister - updated
-  - NPC level added (90)
-- npc 70131 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-  - NPC level added (9,999)
-- npc 70132 - Lady Jaina Proudmoore - updated
-  - NPC title added (Leader of the Kirin Tor)
-  - NPC level added (93)
-- npc 70146 - Thunderwing - updated
-  - NPC level added (90)
