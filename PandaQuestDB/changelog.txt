@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1669
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 576 NPCs, 7 objects
+
 0.2.1668
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,205 NPCs, 104 objects
 - object 221017 - Timeless Chest - updated
@@ -174,15 +177,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Engineer of Sieges)
 - npc 71527 - Melody - updated
   - NPC level added (90)
-
-0.2.1658
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,140 NPCs, 103 objects
-- npc 71121 - Wrathion - updated
-  - NPC title added (The Black Prince)
-- npc 71125 - Kor'kron Caravan Raider - updated
-  - NPC level added (90)
-- npc 71144 - Niuzao - updated
-  - NPC title added (The Black Ox)
-  - NPC level added (90)
-- npc 71227 - Tenuki - updated
-  - NPC title added (Darkspear Rebellion Quarterma...)
