@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1668
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,205 NPCs, 104 objects
+- object 221017 - Timeless Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+
 0.2.1667
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,205 NPCs, 103 objects
 - npc 68291 - Ice Wall - updated
@@ -181,22 +186,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (90)
 - npc 71227 - Tenuki - updated
   - NPC title added (Darkspear Rebellion Quarterma...)
-
-0.2.1657
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,136 NPCs, 103 objects
-- npc 70948 - Jonathan Chen - updated
-  - NPC level added (87)
-- npc 70950 - Hilda - updated
-  - NPC level added (8)
-- npc 70951 - Tom Wat - updated
-  - NPC level added (8)
-- npc 70987 - Solid Ice - updated
-  - NPC level added (90)
-- npc 70989 - Yu'lon - updated
-  - NPC title added (The Jade Serpent)
-  - NPC level added (100)
-- npc 71037 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
-- npc 71041 - Neltharion's Tears - updated
-  - NPC level added (90)
