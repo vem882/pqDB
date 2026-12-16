@@ -1786,23 +1786,6 @@ ns.Overrides.wowhead = {
                     "all means, have it. You've certainly earned it.",
             },
         },
-        [7736] = {
-            objectivesText = {
-                "Let's not waste more of my precious time with jibber jabber, <race>. It's time to focus " ..
-                    "on replenishing our dwindling fiery flux supply. What I'm gonna need from you is the " ..
-                    "following: *Incendosaur scales. *Kingsblood. *Coal. I'll take all that you can " ..
-                    "offer! And you'll do it fast if you wanna get in good with the Brotherhood.",
-            },
-        },
-        [7737] = {
-            objectivesText = {
-                "You've worked your way up through the Brotherhood's corporate hierarchy, <race>. We have " ..
-                    "begun to look favorably upon you. Quite an accomplishment! If you're interested in " ..
-                    "more work and earning more respect amongst us, listen up. We can refine the fiery " ..
-                    "flux by adding a simple Dark Iron residue to the mix. The Dark Iron residue can be " ..
-                    "found in Blackrock Depths. Bring me all the Dark Iron residue you find!",
-            },
-        },
         [7791] = {
             objectivesText = {
                 "We are currently accepting donations for wool cloth. A donation of sixty pieces of wool " ..
@@ -2287,22 +2270,6 @@ ns.Overrides.wowhead = {
         [8229] = {
             objectivesText = {
                 "There be a Fishin Contest in Booty Bay this Sunday! Here are the rules for ya!",
-            },
-        },
-        [8241] = {
-            objectivesText = {
-                "Let's not waste more of my precious time with jibber jabber, <race>. It's time to focus " ..
-                    "on replenishing our dwindling fiery flux supply. What I'm gonna need from you is the " ..
-                    "following: *Incendosaur scales. *Iron bars. *Coal. I'll take all that you can offer! " ..
-                    "And you'll do it fast if you wanna get in good with the Brotherhood.",
-            },
-        },
-        [8242] = {
-            objectivesText = {
-                "Let's not waste more of my precious time with jibber jabber, <race>. It's time to focus " ..
-                    "on replenishing our dwindling fiery flux supply. What I'm gonna need from you is the " ..
-                    "following: *Incendosaur scales. *Heavy Leather. *Coal. I'll take all that you can " ..
-                    "offer! And you'll do it fast if you wanna get in good with the Brotherhood.",
             },
         },
         [8249] = {
@@ -3111,7 +3078,6 @@ ns.Overrides.wowhead = {
         [81955] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [81956] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [84332] = {objectivesText = {"You find a small runestone at the bottom of the chest..."}},
-        [84394] = {objectivesText = {"Thanks to your donations, the library is thriving. Please, take this."}},
         [84395] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [84396] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [84397] = {objectivesText = {"Have you brought something to add to our collection?"}},
