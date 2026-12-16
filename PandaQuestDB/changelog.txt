@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1638
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,982 NPCs, 102 objects
+- npc 69654 - Lei Shen - updated
+  - NPC title added (The Thunder King)
+- npc 71842 - Small Illusionary Conqueror - updated
+  - NPC level added (93)
+
 0.2.1637
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,980 NPCs, 102 objects
 - npc 70223 - Lorewalker Cho's Image - updated
@@ -57,8 +64,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,969 NPCs, 101 objects
 - npc 68304 - Ky-Le the Traveller - updated
   - NPC level added (90)
-
-0.2.1627
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,968 NPCs, 101 objects
-- npc 65734 - Enchanted Guardian - updated
-  - coordinates: 6 spawn points added in Vale of Eternal Blossoms
