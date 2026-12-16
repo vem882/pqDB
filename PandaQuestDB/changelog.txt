@@ -2,6 +2,19 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1664
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,181 NPCs, 103 objects
+- npc 72560 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+- npc 72564 - Doomlord - updated
+  - NPC title added (Grol'dar's Minion)
+- npc 72593 - Troll Worker - updated
+  - NPC level added (1)
+- npc 72649 - Darkspear Headhunter - updated
+  - NPC level added (90)
+- npc 72832 - Overcharged Shockwave Missile - updated
+  - NPC level added (91)
+
 0.2.1663
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,176 NPCs, 103 objects
 - npc 72272 - Minion of Y'Shaarj - updated
@@ -204,27 +217,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 2 spawn points added in Vale of Eternal Blossoms
 - npc 71303 - Whale Shark - updated
   - NPC title added (Son of Whale Shark)
-
-0.2.1653
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,098 NPCs, 103 objects
-- npc 70194 - Sunreaver Ranger - updated
-  - NPC level added (90)
-- npc 70205 - Weisheng - updated
-  - NPC title added (Disciple of Iron Qon)
-- npc 70212 - Flaming Head - updated
-  - NPC title added (Head of Megaera)
-- npc 70228 - Sha Amalgamation - updated
-  - NPC level added (9,999)
-- npc 70251 - Venomous Head - updated
-  - NPC title added (Head of Megaera)
-- npc 70253 - Dawnseeker Guardian - updated
-  - NPC level added (89)
-- npc 70279 - Moira Thaurissan - updated
-  - NPC title added (Dark Iron Queen Regent)
-  - coordinates: 5 spawn points added in Dun Morogh
-- npc 70296 - Mei Lin - updated
-  - NPC title added (Riding Trainer)
-- npc 70298 - Wu Kao Ambusher - updated
-  - NPC level added (90)
-- object 223094 - Moss-Covered Chest - updated
-  - coordinates: 1 spawn point added in Timeless Isle
