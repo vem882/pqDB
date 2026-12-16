@@ -2,6 +2,18 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1658
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,140 NPCs, 103 objects
+- npc 71121 - Wrathion - updated
+  - NPC title added (The Black Prince)
+- npc 71125 - Kor'kron Caravan Raider - updated
+  - NPC level added (90)
+- npc 71144 - Niuzao - updated
+  - NPC title added (The Black Ox)
+  - NPC level added (90)
+- npc 71227 - Tenuki - updated
+  - NPC title added (Darkspear Rebellion Quarterma...)
+
 0.2.1657
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,136 NPCs, 103 objects
 - npc 70948 - Jonathan Chen - updated
@@ -235,32 +247,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC title added (Goblin Resources Manager)
 - npc 74010 - Nadina Stargem - updated
   - NPC title added (Flexible Vendor)
-
-0.2.1647
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,046 NPCs, 102 objects
-- npc 68982 - Voidbinder Lunshur - updated
-  - NPC title added (Item Upgrade)
-- npc 68984 - Ruben Holen - updated
-  - NPC title added (The Bookworm)
-- npc 68993 - Fenegan Cobbler - updated
-  - NPC title added (Stable Master)
-- npc 68994 - Brawl Enthusiast - updated
-  - NPC level added (90)
-- npc 68998 - Kromthar - updated
-  - NPC level added (90)
-- npc 69003 - Lion's Mooncaller - updated
-  - NPC level added (90)
-- npc 69005 - Lion's Arcanist - updated
-  - NPC level added (90)
-- npc 69020 - Stonebeak Foulmouth - updated
-  - NPC level added (90)
-- npc 69074 - Kor'kron Bodyguard - updated
-  - NPC level added (90)
-- npc 69095 - Test Subject - updated
-  - NPC title added (The Adored)
-- npc 69178 - Drakkari Frozen Warlord - updated
-  - NPC level added (92)
-- npc 69266 - Beastcaller Aht'lutal - updated
-  - NPC level added (90)
-- npc 69342 - Risen Ancestor - updated
-  - NPC level added (90)
