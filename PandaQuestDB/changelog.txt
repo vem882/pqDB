@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1637
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,980 NPCs, 102 objects
+- npc 70223 - Lorewalker Cho's Image - updated
+  - NPC level added (90)
+- npc 72376 - Thunder Bluff Warrior - updated
+  - NPC level added (90)
+
 0.2.1636
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,978 NPCs, 102 objects
 - npc 72314 - Navigator Brynn Fuchs - updated
@@ -55,8 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,968 NPCs, 101 objects
 - npc 65734 - Enchanted Guardian - updated
   - coordinates: 6 spawn points added in Vale of Eternal Blossoms
-
-0.2.1626
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,967 NPCs, 101 objects
-- npc 70722 - Grant Lazarby - updated
-  - NPC level added (90)
