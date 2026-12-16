@@ -2,6 +2,30 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1653
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,098 NPCs, 103 objects
+- npc 70194 - Sunreaver Ranger - updated
+  - NPC level added (90)
+- npc 70205 - Weisheng - updated
+  - NPC title added (Disciple of Iron Qon)
+- npc 70212 - Flaming Head - updated
+  - NPC title added (Head of Megaera)
+- npc 70228 - Sha Amalgamation - updated
+  - NPC level added (9,999)
+- npc 70251 - Venomous Head - updated
+  - NPC title added (Head of Megaera)
+- npc 70253 - Dawnseeker Guardian - updated
+  - NPC level added (89)
+- npc 70279 - Moira Thaurissan - updated
+  - NPC title added (Dark Iron Queen Regent)
+  - coordinates: 5 spawn points added in Dun Morogh
+- npc 70296 - Mei Lin - updated
+  - NPC title added (Riding Trainer)
+- npc 70298 - Wu Kao Ambusher - updated
+  - NPC level added (90)
+- object 223094 - Moss-Covered Chest - updated
+  - coordinates: 1 spawn point added in Timeless Isle
+
 0.2.1652
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,089 NPCs, 102 objects
 - npc 70031 - Nellie Sattler - updated
@@ -249,17 +273,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - NPC level added (92)
 - npc 73962 - Tyrande Whisperwind - updated
   - NPC title added (High Priestess of Elune)
-
-0.2.1642
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,990 NPCs, 102 objects
-- npc 68317 - Mavis Harms - updated
-  - NPC title added (Champion of the Shadows)
-- npc 68329 - Lor'themar Theron - updated
-  - NPC title added (Regent Lord of Quel'Thalas)
-  - NPC level added (93)
-- npc 70088 - Voidbinder Lunshur - updated
-  - NPC title added (Holographic Projection)
-  - NPC level added (35-90)
-- npc 71317 - Wrathion - updated
-  - NPC title added (The Black Prince)
-  - NPC level added (90)
