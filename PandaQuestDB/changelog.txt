@@ -2,6 +2,23 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1645
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,019 NPCs, 102 objects
+- npc 68775 - Riverblade Marauder - updated
+  - NPC level added (90)
+- npc 68796 - Brom Ironboot - updated
+  - NPC level added (90)
+- npc 68797 - Babby Ironboot - updated
+  - NPC level added (90)
+- npc 68799 - Sniffy Pete - updated
+  - NPC level added (90)
+- npc 68808 - Nairi the Strong - updated
+  - NPC level added (90)
+- npc 68811 - Robert Paulson - updated
+  - NPC level added (90)
+- npc 68823 - Devious Shadowfiend - updated
+  - NPC level added (92)
+
 0.2.1644
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,012 NPCs, 102 objects
 - npc 68521 - Reckless Millie - updated
@@ -111,8 +128,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1635
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 575 NPCs, 7 objects
-
-0.2.1634
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 3,976 NPCs, 101 objects
-- npc 68394 - Rebellious Darkspear Watcher - updated
-  - NPC level added (90)
