@@ -86520,6 +86520,7 @@ ns.Overrides.wowhead = {
         [67901] = {rank = 0},
         [67902] = {rank = 0},
         [67905] = {rank = 0},
+        [67913] = {rank = 0},
         [67940] = {maxLevel = 90, minLevel = 90},
         [67948] = {maxLevel = 15, minLevel = 15},
         [67951] = {rank = 0},
