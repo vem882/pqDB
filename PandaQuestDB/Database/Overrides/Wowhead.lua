@@ -87803,6 +87803,7 @@ ns.Overrides.wowhead = {
         [73632] = {subName = "Stable Master"},
         [73633] = {maxLevel = 90, minLevel = 90, subName = "Cowardly Zue's Companion"},
         [73642] = {maxLevel = 90, minLevel = 90},
+        [73645] = {maxLevel = 5, minLevel = 5},
         [73647] = {subName = "Strange Brews"},
         [73648] = {subName = "The Chuggernaut"},
         [73649] = {subName = "Food & Drink"},
