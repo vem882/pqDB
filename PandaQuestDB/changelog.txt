@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1690
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 609 NPCs, 7 objects
+
 0.2.1689
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 608 NPCs, 7 objects
 
@@ -121,6 +124,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - dropped by NPCs: -1
 - item 16723 - Lightforge Belt - updated
   - dropped by NPCs: -1
-
-0.2.1679
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 592 NPCs, 7 objects
