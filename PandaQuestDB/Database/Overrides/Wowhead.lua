@@ -87860,6 +87860,7 @@ ns.Overrides.wowhead = {
         [73657] = {subName = "Food & Drink"},
         [73666] = {maxLevel = 93, minLevel = 93},
         [73691] = {subName = "The Timewalkers"},
+        [73704] = {subName = "Southsea Captain"},
         [73712] = {subName = "Dawnchaser Chieftain"},
         [73714] = {subName = "Combat Reagents"},
         [73723] = {subName = "The Shadowmancer"},
