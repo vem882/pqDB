@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1691
+- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 613 NPCs, 7 objects
+
 0.2.1690
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 609 NPCs, 7 objects
 
@@ -31,96 +34,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1681
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 595 NPCs, 7 objects
-
-0.2.1680
-- database - rebuilt from Questie 12.21.0+v1.1.15 (was 12.20.0+v1.1.14)
-- database - Classic Era rebuilt from Questie 12.21.0+v1.1.15 (was 12.20.0+v1.1.14)
-- database - TBC Anniversary rebuilt from Questie 12.21.0+v1.1.15 (was 12.20.0+v1.1.14)
-- database - WoW Forever rebuilt from Questie 12.21.0+v1.1.15 (was 12.20.0+v1.1.14)
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 593 NPCs, 7 objects
-- database - WoW Forever: data from the PandaQuest portal: 473 quests
-- quest 410 - The Dormant Shade - updated
-  - earlier quests (any one): -1
-- quest 431 - Candles of Beckoning - updated
-  - earlier quests (any one): -1
-- quest 4941 - Eitrigg's Wisdom - updated
-  - objectives added
-  - coordinates: 1 exploration point removed in Orgrimmar
-- quest 6566 - What the Wind Carries - updated
-  - objectives added
-  - coordinates: 1 exploration point removed in Orgrimmar
-- quest 6983 - You're a Mean One... - updated
-  - level corrected (-1 -> 60)
-- quest 7043 - You're a Mean One... - updated
-  - level corrected (-1 -> 60)
-- quest 8181 - Confront Yeh'kinya - updated
-  - zone corrected (Zul'Gurub -> Zul'Gurub)
-- npc 13431 - Whulwert Copperpinch - updated
-  - coordinates in Thunder Bluff: 1 spawn point added, 1 removed
-- npc 13432 - Seersa Copperpinch - updated
-  - coordinates in Thunder Bluff: 1 spawn point added, 1 removed
-- item 1179 - Ice Cold Milk - updated
-  - dropped by NPCs: -450
-  - found in objects: -17
-- item 1205 - Melon Juice - updated
-  - dropped by NPCs: -461
-  - found in objects: -31
-- item 1645 - Moonberry Juice - updated
-  - dropped by NPCs: -404
-  - found in objects: -27
-- item 1707 - Stormwind Brie - updated
-  - dropped by NPCs: -246
-  - found in objects: -38
-- item 2070 - Darnassian Bleu - updated
-  - dropped by NPCs: -117
-  - found in objects: -9
-- item 2321 - Fine Thread - updated
-  - data rewritten, nothing a player sees changed
-- item 2325 - Black Dye - updated
-  - data rewritten, nothing a player sees changed
-- item 2604 - Red Dye - updated
-  - data rewritten, nothing a player sees changed
-- item 2692 - Hot Spices - updated
-  - data rewritten, nothing a player sees changed
-- item 3371 - Crystal Vial - updated
-  - data rewritten, nothing a player sees changed
-- item 3372 - Cracked Vial - updated
-  - dropped by NPCs: -6
-- item 3713 - Soothing Spices - updated
-  - data rewritten, nothing a player sees changed
-- item 3927 - Fine Aged Cheddar - updated
-  - dropped by NPCs: -131
-  - found in objects: -22
-- item 4289 - Salt - updated
-  - data rewritten, nothing a player sees changed
-- item 4291 - Silken Thread - updated
-  - data rewritten, nothing a player sees changed
-- item 4340 - Gray Dye - updated
-  - data rewritten, nothing a player sees changed
-- item 4341 - Yellow Dye - updated
-  - data rewritten, nothing a player sees changed
-- item 4342 - Purple Dye - updated
-  - data rewritten, nothing a player sees changed
-- item 4400 - Heavy Stock - updated
-  - data rewritten, nothing a player sees changed
-- item 4536 - Shiny Red Apple - updated
-  - dropped by NPCs: -119
-  - found in objects: -10
-- item 4537 - Tel'Abim Banana - updated
-  - dropped by NPCs: -186
-  - found in objects: -13
-- item 4538 - Snapvine Watermelon - updated
-  - dropped by NPCs: -244
-  - found in objects: -31
-- item 4539 - Goldenbark Apple - updated
-  - dropped by NPCs: -202
-  - found in objects: -37
-- item 4602 - Moon Harvest Pumpkin - updated
-  - dropped by NPCs: -129
-  - found in objects: -22
-- item 16673 - Cord of Elements - updated
-  - dropped by NPCs: -1
-- item 16713 - Shadowcraft Belt - updated
-  - dropped by NPCs: -1
-- item 16723 - Lightforge Belt - updated
-  - dropped by NPCs: -1
