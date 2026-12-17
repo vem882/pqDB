@@ -1,6 +1,6 @@
 {
   "about": "Where the PandaQuest portal's data sync left off. Written by the sync; not part of the addon.",
-  "last_change_id": 30182,
+  "last_change_id": 30188,
   "pending_change_ids": [
     26590,
     26591,
@@ -283,9 +283,10 @@
     29080,
     29082,
     29088,
-    29089
+    29089,
+    30183
   ],
   "questie": "12.21.0+v1.1.15",
-  "site_snapshot": "20261217T063112Z",
-  "version": "0.2.1705"
+  "site_snapshot": "20261217T064628Z",
+  "version": "0.2.1706"
 }
