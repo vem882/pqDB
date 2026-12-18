@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1723
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,222 NPCs, 106 objects
+- npc 74027 - Lorry Warmheart - updated
+  - NPC title added (Heroic Vendor)
+
 0.2.1722
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,221 NPCs, 106 objects
 - npc 73646 - Mugen - updated
@@ -51,8 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,213 NPCs, 105 objects
 - npc 73704 - Stinkbraid - updated
   - NPC title added (Southsea Captain)
-
-0.2.1711
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,212 NPCs, 105 objects
-- npc 67913 - Dwarven Mortar Team Engineer - updated
-  - data rewritten, nothing a player sees changed

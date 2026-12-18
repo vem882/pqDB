@@ -87904,6 +87904,7 @@ ns.Overrides.wowhead = {
         [74020] = {subName = "Raid Finder Vendor"},
         [74021] = {subName = "Raid Vendor"},
         [74022] = {subName = "Flexible Vendor"},
+        [74027] = {subName = "Heroic Vendor"},
         [74070] = {maxLevel = 92, minLevel = 92},
         [74095] = {maxLevel = 92, minLevel = 92},
         [74159] = {maxLevel = 20, minLevel = 20},
