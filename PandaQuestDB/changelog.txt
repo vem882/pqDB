@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1721
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,220 NPCs, 106 objects
+- npc 73605 - Lor'themar Theron - updated
+  - NPC title added (Regent Lord of Quel'Thalas)
+
 0.2.1720
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,219 NPCs, 106 objects
 - npc 73434 - Watcher Megana - updated
@@ -51,8 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,211 NPCs, 105 objects
 - npc 73712 - Sunwalker Dezco - updated
   - NPC title added (Dawnchaser Chieftain)
-
-0.2.1709
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,210 NPCs, 105 objects
-- npc 73510 - Warden Vorgo - updated
-  - NPC title added (The Timewalkers)
