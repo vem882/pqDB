@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1713
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,214 NPCs, 105 objects
+- npc 73949 - Commander Na'kaz - updated
+  - NPC title added (Adept of the Zar'thik)
+
 0.2.1712
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,213 NPCs, 105 objects
 - npc 73704 - Stinkbraid - updated
@@ -48,6 +53,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1703
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 636 NPCs, 7 objects
-
-0.2.1702
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 634 NPCs, 7 objects
