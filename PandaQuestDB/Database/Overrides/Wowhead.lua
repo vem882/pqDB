@@ -87864,6 +87864,7 @@ ns.Overrides.wowhead = {
         [73704] = {subName = "Southsea Captain"},
         [73712] = {subName = "Dawnchaser Chieftain"},
         [73714] = {subName = "Combat Reagents"},
+        [73715] = {subName = "Horde Supplies"},
         [73723] = {subName = "The Shadowmancer"},
         [73724] = {subName = "The Flaming Fist"},
         [73725] = {subName = "The Jade Shaper"},

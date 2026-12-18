@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1715
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,216 NPCs, 105 objects
+- npc 73715 - Rivett Clutchpop - updated
+  - NPC title added (Horde Supplies)
+
 0.2.1714
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,215 NPCs, 105 objects
 - npc 73508 - Watcher Nehru - updated
@@ -52,6 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1705
 - database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 641 NPCs, 7 objects
-
-0.2.1704
-- database - TBC Anniversary: data from the PandaQuest portal: 5,305 quests, 640 NPCs, 7 objects
