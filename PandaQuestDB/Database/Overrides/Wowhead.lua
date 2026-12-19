@@ -86626,6 +86626,7 @@ ns.Overrides.wowhead = {
         [68225] = {maxLevel = 90, minLevel = 90, subName = "Blademaster"},
         [68226] = {subName = "Flight Master"},
         [68234] = {subName = "Earthen Ring"},
+        [68236] = {subName = "Leader of the Kirin Tor"},
         [68237] = {maxLevel = 9999, minLevel = 9999, subName = "High Priestess of Elune"},
         [68242] = {subName = "King of Stormwind"},
         [68243] = {maxLevel = 85, minLevel = 85},
