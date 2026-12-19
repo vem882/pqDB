@@ -87845,6 +87845,7 @@ ns.Overrides.wowhead = {
         [73508] = {subName = "The Timewalkers"},
         [73509] = {subName = "The Timewalkers"},
         [73510] = {subName = "The Timewalkers"},
+        [73511] = {subName = "The Timewalkers"},
         [73513] = {subName = "The Timewalkers"},
         [73516] = {subName = "Guard Cat"},
         [73522] = {maxLevel = 92, minLevel = 92},
