@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1734
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,230 NPCs, 110 objects
+- object 220908 - Mist-Covered Treasure Chest - updated
+  - coordinates: 12 spawn points added in Timeless Isle
+
 0.2.1733
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,230 NPCs, 109 objects
 - npc 68079 - Ro'shak - updated
@@ -57,8 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,223 NPCs, 106 objects
 - npc 50741 - Kaxx - updated
   - coordinates: 3 spawn points added in Thousand Needles
-
-0.2.1723
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,222 NPCs, 106 objects
-- npc 74027 - Lorry Warmheart - updated
-  - NPC title added (Heroic Vendor)
