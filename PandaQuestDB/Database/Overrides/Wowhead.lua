@@ -87869,6 +87869,7 @@ ns.Overrides.wowhead = {
         },
         [73563] = {maxLevel = 89, minLevel = 89},
         [73570] = {subName = "The Timewalkers"},
+        [73584] = {subName = "Portal-Mage"},
         [73585] = {subName = "Combat Reagents"},
         [73586] = {subName = "SI:7"},
         [73588] = {maxLevel = 91, minLevel = 91},
