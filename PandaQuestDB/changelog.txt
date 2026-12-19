@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1735
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,231 NPCs, 110 objects
+- npc 67806 - Silvermoon Runeseeker - updated
+  - NPC title added (The Reliquary)
+
 0.2.1734
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,230 NPCs, 110 objects
 - object 220908 - Mist-Covered Treasure Chest - updated
@@ -57,8 +62,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,224 NPCs, 106 objects
 - npc 63041 - Golden Lotus Warrior - updated
   - coordinates: 40 spawn points added in Vale of Eternal Blossoms
-
-0.2.1724
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,223 NPCs, 106 objects
-- npc 50741 - Kaxx - updated
-  - coordinates: 3 spawn points added in Thousand Needles
