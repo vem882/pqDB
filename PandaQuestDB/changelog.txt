@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1729
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,227 NPCs, 107 objects
+- npc 73497 - Warden Ansem - updated
+  - NPC title added (The Timewalkers)
+
 0.2.1728
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,226 NPCs, 107 objects
 - npc 68236 - Lady Jaina Proudmoore - updated
@@ -50,9 +55,4 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 0.2.1719
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,218 NPCs, 106 objects
 - npc 73639 - Brie Loftis - updated
-  - NPC level added (90)
-
-0.2.1717
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,217 NPCs, 106 objects
-- npc 68174 - Unbound Nightlord - updated
   - NPC level added (90)
