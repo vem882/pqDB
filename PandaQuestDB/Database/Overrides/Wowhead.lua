@@ -86591,6 +86591,7 @@ ns.Overrides.wowhead = {
         [68068] = {subName = "Head of Megaera"},
         [68069] = {subName = "Head of Megaera"},
         [68078] = {subName = "Master of Quilen"},
+        [68079] = {subName = "The Molten Flare"},
         [68080] = {subName = "The Stormcaller"},
         [68081] = {subName = "The Frozen Sage"},
         [68084] = {subName = "Regent Lord of Quel'Thalas"},
