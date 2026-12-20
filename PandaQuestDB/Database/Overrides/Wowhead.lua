@@ -86568,6 +86568,7 @@ ns.Overrides.wowhead = {
         [68014] = {maxLevel = 90, minLevel = 90, subName = "Bodyguard"},
         [68016] = {subName = "Courier"},
         [68017] = {subName = "Prince of Stormwind"},
+        [68018] = {subName = "Master Demonologist"},
         [68019] = {subName = "Leader of the Black Harvest"},
         [68024] = {maxLevel = 92, minLevel = 92},
         [68041] = {maxLevel = 90, minLevel = 90},
