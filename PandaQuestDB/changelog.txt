@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1747
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,242 NPCs, 111 objects
+- npc 68107 - Viv Wobbledigit - updated
+  - NPC title added (Collector of Commissions)
+
 0.2.1746
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,241 NPCs, 111 objects
 - npc 68015 - Jhevha - updated
@@ -52,8 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,233 NPCs, 110 objects
 - npc 73584 - Seamus Goldenkicks - updated
   - NPC title added (Portal-Mage)
-
-0.2.1736
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,232 NPCs, 110 objects
-- npc 73511 - Warden Watsun - updated
-  - NPC title added (The Timewalkers)
