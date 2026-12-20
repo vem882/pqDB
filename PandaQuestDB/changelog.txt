@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1749
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,244 NPCs, 111 objects
+- npc 73710 - Baine Bloodhoof - updated
+  - NPC title added (High Chieftain)
+
 0.2.1748
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,243 NPCs, 111 objects
 - npc 68045 - Silver Covenant Assassin - updated
@@ -52,8 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - npc 68277 - Celia Dawnstrike - updated
   - NPC title added (Belloc's Assistant)
   - NPC level added (90)
-
-0.2.1738
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,234 NPCs, 110 objects
-- npc 73505 - Xu-Fu, Cub of Xuen - updated
-  - NPC level added (25)
