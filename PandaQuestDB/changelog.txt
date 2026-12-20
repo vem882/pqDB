@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1741
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,237 NPCs, 110 objects
+- npc 73914 - Brewmaster Tao - updated
+  - NPC title added (Pandaran Brews)
+
 0.2.1740
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,236 NPCs, 110 objects
 - npc 211340 - Kolara Dreamsmasher - updated
@@ -54,12 +59,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,228 NPCs, 108 objects
 - object 220999 - Timeless Chest - updated
   - coordinates: 4 spawn points added in Timeless Isle
-
-0.2.1730
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,228 NPCs, 107 objects
-- npc 66637 - Origami Frog - updated
-  - coordinates: 3 spawn points added in Orgrimmar
-  - coordinates: 2 spawn points added in Stormwind City
-  - coordinates: 1 spawn point added in The Storm Peaks
-  - coordinates: 1 spawn point added in Dalaran -
-  - coordinates: also changed in 2 more zones
