@@ -87927,6 +87927,7 @@ ns.Overrides.wowhead = {
         [73908] = {maxLevel = 90, minLevel = 90},
         [73910] = {subName = "Ranger General of the Silver Covenant"},
         [73913] = {maxLevel = 85, minLevel = 85, subName = "Pandaran Brews"},
+        [73914] = {subName = "Pandaran Brews"},
         [73919] = {subName = "Removes a Racing Ram's fatigue."},
         [73927] = {subName = "King of Gnomes"},
         [73929] = {maxLevel = 89, minLevel = 89},
