@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1750
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,244 NPCs, 112 objects
+- object 223099 - Moss-Covered Chest - updated
+  - coordinates: 2 spawn points added in Timeless Isle
+
 0.2.1749
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,244 NPCs, 111 objects
 - npc 73710 - Baine Bloodhoof - updated
@@ -51,9 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,236 NPCs, 110 objects
 - npc 211340 - Kolara Dreamsmasher - updated
   - NPC title added (Defiler's Scourgestone Exchange)
-
-0.2.1739
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,235 NPCs, 110 objects
-- npc 68277 - Celia Dawnstrike - updated
-  - NPC title added (Belloc's Assistant)
-  - NPC level added (90)
