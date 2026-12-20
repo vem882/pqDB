@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1748
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,243 NPCs, 111 objects
+- npc 68045 - Silver Covenant Assassin - updated
+  - NPC level added (90)
+
 0.2.1747
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,242 NPCs, 111 objects
 - npc 68107 - Viv Wobbledigit - updated
@@ -52,8 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,234 NPCs, 110 objects
 - npc 73505 - Xu-Fu, Cub of Xuen - updated
   - NPC level added (25)
-
-0.2.1737
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,233 NPCs, 110 objects
-- npc 73584 - Seamus Goldenkicks - updated
-  - NPC title added (Portal-Mage)
