@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1743
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,239 NPCs, 110 objects
+- npc 68152 - Howling Spirit - updated
+  - NPC level added (90)
+
 0.2.1742
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,238 NPCs, 110 objects
 - npc 73893 - Darkspear Forward Observer - updated
@@ -52,10 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,230 NPCs, 109 objects
 - npc 68079 - Ro'shak - updated
   - NPC title added (The Molten Flare)
-
-0.2.1732
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,229 NPCs, 109 objects
-- npc 68194 - Young Egg of Ji-Kun - updated
-  - NPC level added (92)
-- object 213967 - Blade of the Prime - updated
-  - coordinates: 2 spawn points added in Dread Wastes
