@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1746
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,241 NPCs, 111 objects
+- npc 68015 - Jhevha - updated
+  - NPC title added (Selenora's Demon)
+
 0.2.1745
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,240 NPCs, 111 objects
 - npc 68018 - Jubeka Shadowbreaker - updated
@@ -52,8 +57,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,232 NPCs, 110 objects
 - npc 73511 - Warden Watsun - updated
   - NPC title added (The Timewalkers)
-
-0.2.1735
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,231 NPCs, 110 objects
-- npc 67806 - Silvermoon Runeseeker - updated
-  - NPC title added (The Reliquary)
