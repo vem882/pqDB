@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1740
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,236 NPCs, 110 objects
+- npc 211340 - Kolara Dreamsmasher - updated
+  - NPC title added (Defiler's Scourgestone Exchange)
+
 0.2.1739
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,235 NPCs, 110 objects
 - npc 68277 - Celia Dawnstrike - updated
@@ -58,8 +63,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
   - coordinates: 1 spawn point added in The Storm Peaks
   - coordinates: 1 spawn point added in Dalaran -
   - coordinates: also changed in 2 more zones
-
-0.2.1729
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,227 NPCs, 107 objects
-- npc 73497 - Warden Ansem - updated
-  - NPC title added (The Timewalkers)
