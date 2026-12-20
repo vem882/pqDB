@@ -87908,6 +87908,7 @@ ns.Overrides.wowhead = {
         [73666] = {maxLevel = 93, minLevel = 93},
         [73691] = {subName = "The Timewalkers"},
         [73704] = {subName = "Southsea Captain"},
+        [73710] = {subName = "High Chieftain"},
         [73712] = {subName = "Dawnchaser Chieftain"},
         [73714] = {subName = "Combat Reagents"},
         [73715] = {subName = "Horde Supplies"},
