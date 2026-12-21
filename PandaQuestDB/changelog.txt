@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1752
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,246 NPCs, 112 objects
+- npc 246246 - Shadowmaster Sydow - updated
+  - NPC level added (90)
+
 0.2.1751
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,245 NPCs, 112 objects
 - npc 68228 - Echo of Hatred - updated
@@ -51,8 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,238 NPCs, 110 objects
 - npc 73893 - Darkspear Forward Observer - updated
   - NPC level added (90)
-
-0.2.1741
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,237 NPCs, 110 objects
-- npc 73914 - Brewmaster Tao - updated
-  - NPC title added (Pandaran Brews)
