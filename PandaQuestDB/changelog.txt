@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1754
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,248 NPCs, 112 objects
+- npc 65866 - Golden Lotus Defender - updated
+  - coordinates: 6 spawn points added in Vale of Eternal Blossoms
+
 0.2.1753
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,247 NPCs, 112 objects
 - npc 73674 - Blizzix Sparkshiv - updated
@@ -51,8 +56,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,239 NPCs, 111 objects
 - object 221019 - Timeless Chest - updated
   - coordinates: 3 spawn points added in Timeless Isle
-
-0.2.1743
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,239 NPCs, 110 objects
-- npc 68152 - Howling Spirit - updated
-  - NPC level added (90)
