@@ -87907,6 +87907,7 @@ ns.Overrides.wowhead = {
         [73656] = {subName = "Arms & Armor Repairs"},
         [73657] = {subName = "Food & Drink"},
         [73666] = {maxLevel = 93, minLevel = 93},
+        [73674] = {subName = "Raid Finder Vendor"},
         [73691] = {subName = "The Timewalkers"},
         [73704] = {subName = "Southsea Captain"},
         [73710] = {subName = "High Chieftain"},
