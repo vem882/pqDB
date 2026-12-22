@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.21.0+v1.1.15 (Classic Era database + corrections from QuestieDB 1.1.15). DO NOT EDIT.
--- Built: 2026-12-16T22:11:48Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.22.0+v1.1.16 (Classic Era database + corrections from QuestieDB 1.1.16). DO NOT EDIT.
+-- Built: 2026-12-22T12:09:40Z. Schema version 1.
 -- Zone tables merged like Questie's ZoneDB.Initialize() (base table + MoP override table).
 -- ns.Data.dungeons[areaId] = { name, alternativeAreaIds|nil, parentAreaId, { {areaId, x, y}, ... } entrances (Alliance),
 --   [5] = Horde entrances when they differ (Alterac Valley, Warsong Gulch) }.
@@ -3393,6 +3393,7 @@ ns.Data.zoneIds = {
   ["HOWLING_FJORD"] = 495,
   ["HROTHGARS_LANDING"] = 4742,
   ["HYJAL_SUMMIT"] = 3606,
+  ["HYJAL_SUMMIT_FOREVER"] = 16597,
   ["ICECROWN"] = 210,
   ["ICECROWN_CITADEL"] = 4812,
   ["ICECROWN_CITADEL_DEATHBRINGERS_RISE"] = 10071,
@@ -3630,6 +3631,7 @@ ns.Data.zoneIds = {
   ["THE_ARCATRAZ_STASIS_BLOCK_MAXIMUS"] = 10045,
   ["THE_ARCHIVUM"] = 4657,
   ["THE_BARRENS"] = 17,
+  ["THE_BARROW_DEEPS"] = 16871,
   ["THE_BASTION_OF_TWILIGHT"] = 5334,
   ["THE_BLACKWALD"] = 16764,
   ["THE_BLACK_MORASS"] = 2366,
@@ -6360,6 +6362,7 @@ ns.Data.zoneNames = {
   [16577] = "Thalassian Vanguard Camp",
   [16591] = "Riverglades",
   [16593] = "Zephras Isle",
+  [16597] = "Hyjal Summit Forever",
   [16602] = "Bandarion Keep",
   [16603] = "Warsong Gulch Winter",
   [16604] = "Warsong Gulch Winter Silverwing Hold",
@@ -6453,6 +6456,7 @@ ns.Data.zoneNames = {
   [16866] = "Dae Gun",
   [16867] = "Shrine Of Aviana",
   [16868] = "Mournings Rest",
+  [16871] = "The Barrow Deeps",
   [16876] = "Whelgars Excavation Site Forever",
   [16877] = "Excavation Site Wetlands Lost Marsh",
   [16878] = "Excavation Site Wetlands Stalkers Thicket",
