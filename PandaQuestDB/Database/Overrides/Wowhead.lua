@@ -87888,6 +87888,7 @@ ns.Overrides.wowhead = {
         [73591] = {subName = "The Earthen Ring"},
         [73592] = {subName = "King of Stormwind"},
         [73593] = {subName = "Lord of the Shado-Pan"},
+        [73603] = {subName = "High Chieftain"},
         [73604] = {subName = "Leader of the Bilgewater Cartel"},
         [73605] = {subName = "Regent Lord of Quel'Thalas"},
         [73606] = {subName = "Banshee Queen"},
