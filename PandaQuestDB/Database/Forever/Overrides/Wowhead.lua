@@ -2357,10 +2357,74 @@ ns.Overrides.wowhead = {
                     "discovery. Here, allow me to reward you proportionately.",
             },
         },
+        [8316] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
+            },
+        },
         [8324] = {
             objectivesText = {
                 "Find any more encrypted texts? Bring me a good batch of them, this decoding work takes " ..
                     "some time.",
+            },
+        },
+        [8376] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
+            },
+        },
+        [8377] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
+            },
+        },
+        [8378] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
+            },
+        },
+        [8379] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
+            },
+        },
+        [8380] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
+            },
+        },
+        [8381] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
+            },
+        },
+        [8382] = {
+            objectivesText = {
+                "War comes, <name>, and with it comes untold horrors. You have done all that could be " ..
+                    "asked of you and for that you should be rewarded. Should this... this prophecy ever " ..
+                    "come to pass... The future of us all could be at an end. These armaments will prove " ..
+                    "invaluable to your campaign in this desert.",
             },
         },
         [8383] = {
@@ -3053,13 +3117,6 @@ ns.Overrides.wowhead = {
         [79095] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [79096] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [79097] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [79535] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [79947] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [79948] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [79949] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [79950] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [79951] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [79952] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [81944] = {
             objectivesText = {
                 "I... cannot explain this, <race>, but I think I have something you need. I came to this " ..
@@ -3070,13 +3127,6 @@ ns.Overrides.wowhead = {
                     "Please, take this totem. Use it well in service of An'she... in service of",
             },
         },
-        [81947] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [81949] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [81952] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [81953] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [81954] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [81955] = {objectivesText = {"Have you brought something to add to our collection?"}},
-        [81956] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [84332] = {objectivesText = {"You find a small runestone at the bottom of the chest..."}},
         [84395] = {objectivesText = {"Have you brought something to add to our collection?"}},
         [84396] = {objectivesText = {"Have you brought something to add to our collection?"}},
@@ -3258,15 +3308,6 @@ ns.Overrides.wowhead = {
             objectivesText = {
                 "Your actions show you are one who respects knowledge. The library is open for use in " ..
                     "your studies.",
-            },
-        },
-        [98372] = {
-            objectivesText = {
-                "The deceased Night Watchman lying before you is covered in deep gashes and cuts. It's " ..
-                    "clear to see that he was mauled by some sort of large beast. You notice that the " ..
-                    "corpse has an unlit torch in his hand. You reach down and pry it from his stiff " ..
-                    "fingers. This could be useful in your travels through Duskwood and beyond to reveal " ..
-                    "things hidden by darkness.",
             },
         },
         [98476] = {

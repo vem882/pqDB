@@ -1,5 +1,5 @@
--- AUTO-GENERATED from Questie 12.21.0+v1.1.15 (Forever database + corrections from QuestieDB 1.1.15). DO NOT EDIT.
--- Built: 2026-12-16T22:11:48Z. Schema version 1.
+-- AUTO-GENERATED from Questie 12.22.0+v1.1.16 (Forever database + corrections from QuestieDB 1.1.16). DO NOT EDIT.
+-- Built: 2026-12-22T12:09:40Z. Schema version 1.
 -- Zone tables merged like Questie's ZoneDB.Initialize() (base table + MoP override table).
 -- ns.Data.dungeons[areaId] = { name, alternativeAreaIds|nil, parentAreaId, { {areaId, x, y}, ... } entrances (Alliance),
 --   [5] = Horde entrances when they differ (Alterac Valley, Warsong Gulch) }.
@@ -3714,11 +3714,13 @@ ns.Data.dungeons = {
   [16544] = {"City of Dalaran",nil,36,{{36,8.46,59.21}}},
   [16550] = {"The Drowned City",nil,33,{{33,21.24,27.81}}},
   [16554] = {"Blackmaw Hold",nil,16,{{16,38.58,33.22}}},
+  [16597] = {"Hyjal Summit",nil,616,{{616,89.6,32.7}}},
   [16611] = {"Ruins of Lordaeron",nil,1497,{{1497,72.41,11.37}}},
   [16620] = {"Alcaz Prison",nil,15,{{15,75.27,14.09}}},
   [16667] = {"The Shaper's Terrace",nil,490,{{490,48,6.03}}},
   [16732] = {"Excavation Site: Wetlands",nil,11,{{11,47.79,56.16}}},
   [16842] = {"Krol'dok Stronghold",nil,16591,{{16591,37.45,37.3}}},
+  [16871] = {"The Barrow Deeps",nil,616,{{616,68.7,62.5},{618,49.9,47.3}}},
   [16919] = {"The Hall of Thanes",nil,1537,{{1537,27.63,47.83}}},
 }
 ns.Data.instanceIdToAreaId = {
@@ -3844,6 +3846,7 @@ ns.Data.instanceIdToAreaId = {
   [2959] = 16544,
   [2970] = 16550,
   [2974] = 16554,
+  [2981] = 16597,
   [2994] = 16620,
   [2997] = 16606,
   [2998] = 16732,
@@ -3851,6 +3854,7 @@ ns.Data.instanceIdToAreaId = {
   [3001] = 16667,
   [3005] = 16653,
   [3039] = 16842,
+  [3052] = 16871,
   [3065] = 16919,
   [3109] = 17191,
 }
@@ -4086,6 +4090,7 @@ ns.Data.zoneIds = {
   ["HOWLING_FJORD"] = 495,
   ["HROTHGARS_LANDING"] = 4742,
   ["HYJAL_SUMMIT"] = 3606,
+  ["HYJAL_SUMMIT_FOREVER"] = 16597,
   ["ICECROWN"] = 210,
   ["ICECROWN_CITADEL"] = 4812,
   ["ICECROWN_CITADEL_DEATHBRINGERS_RISE"] = 10071,
@@ -4323,6 +4328,7 @@ ns.Data.zoneIds = {
   ["THE_ARCATRAZ_STASIS_BLOCK_MAXIMUS"] = 10045,
   ["THE_ARCHIVUM"] = 4657,
   ["THE_BARRENS"] = 17,
+  ["THE_BARROW_DEEPS"] = 16871,
   ["THE_BASTION_OF_TWILIGHT"] = 5334,
   ["THE_BLACKWALD"] = 16764,
   ["THE_BLACK_MORASS"] = 2366,
@@ -7046,6 +7052,7 @@ ns.Data.zoneNames = {
   [16577] = "Thalassian Vanguard Camp",
   [16591] = "Riverglades",
   [16593] = "Zephras Isle",
+  [16597] = "Hyjal Summit Forever",
   [16602] = "Bandarion Keep",
   [16603] = "Warsong Gulch Winter",
   [16604] = "Warsong Gulch Winter Silverwing Hold",
@@ -7139,6 +7146,7 @@ ns.Data.zoneNames = {
   [16866] = "Dae'gun",
   [16867] = "Shrine of Aviana",
   [16868] = "Mourning's Rest",
+  [16871] = "The Barrow Deeps",
   [16876] = "Whelgars Excavation Site Forever",
   [16877] = "Lost Marsh",
   [16878] = "Stalker's Thicket",
