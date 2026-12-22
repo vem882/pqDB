@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1757
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,250 NPCs, 112 objects
+- npc 73948 - Commander Ik'tal - updated
+  - NPC title added (Might of the Kor'thik)
+
 0.2.1756
 - database - rebuilt from Questie 12.22.0+v1.1.16 (was 12.21.0+v1.1.15)
 - database - Classic Era rebuilt from Questie 12.22.0+v1.1.16 (was 12.21.0+v1.1.15)
@@ -226,8 +231,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,242 NPCs, 111 objects
 - npc 68107 - Viv Wobbledigit - updated
   - NPC title added (Collector of Commissions)
-
-0.2.1746
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,241 NPCs, 111 objects
-- npc 68015 - Jhevha - updated
-  - NPC title added (Selenora's Demon)

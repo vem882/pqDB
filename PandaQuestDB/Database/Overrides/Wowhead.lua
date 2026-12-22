@@ -87946,6 +87946,7 @@ ns.Overrides.wowhead = {
         [73927] = {subName = "King of Gnomes"},
         [73929] = {maxLevel = 89, minLevel = 89},
         [73941] = {subName = "High Chieftain"},
+        [73948] = {subName = "Might of the Kor'thik"},
         [73949] = {subName = "Adept of the Zar'thik"},
         [73951] = {subName = "Expert of the Sri'thik"},
         [73962] = {subName = "High Priestess of Elune"},
