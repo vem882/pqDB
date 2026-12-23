@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1768
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,257 NPCs, 112 objects
+- npc 68008 - Razorleaf - updated
+  - NPC title added (Ancient of War)
+
 0.2.1767
 - database - advisor suggestions: 0 items, 13,536 quests from 3 game versions
 
@@ -45,8 +50,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,251 NPCs, 112 objects
 - npc 73603 - Baine Bloodhoof - updated
   - NPC title added (High Chieftain)
-
-0.2.1757
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,250 NPCs, 112 objects
-- npc 73948 - Commander Ik'tal - updated
-  - NPC title added (Might of the Kor'thik)

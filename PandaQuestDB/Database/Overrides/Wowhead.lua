@@ -86567,6 +86567,7 @@ ns.Overrides.wowhead = {
         [68004] = {maxLevel = 90, minLevel = 90, subName = "Prince of Stormwind"},
         [68005] = {maxLevel = 90, minLevel = 90},
         [68006] = {maxLevel = 90, minLevel = 90},
+        [68008] = {subName = "Ancient of War"},
         [68009] = {subName = "The Miserable"},
         [68013] = {maxLevel = 90, minLevel = 90, subName = "Hareem Helheim's Minion"},
         [68014] = {maxLevel = 90, minLevel = 90, subName = "Bodyguard"},
