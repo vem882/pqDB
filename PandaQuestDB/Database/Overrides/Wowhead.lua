@@ -87882,6 +87882,12 @@ ns.Overrides.wowhead = {
             spawns = {[1637] = {{66.8, 37}}, [5840] = {{61, 21.2}, {62.2, 20}, {86.6, 64}}},
             zoneID = 5840,
         },
+        [73560] = {
+            maxLevel = 1,
+            minLevel = 1,
+            spawns = {[5842] = {{37.8, 64.4}}, [6138] = {{41.4, 68.2}}},
+            zoneID = 5842,
+        },
         [73563] = {maxLevel = 89, minLevel = 89},
         [73570] = {subName = "The Timewalkers"},
         [73584] = {subName = "Portal-Mage"},
