@@ -2,6 +2,13 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1765
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,255 NPCs, 112 objects
+- npc 73560 - Fire Familiar - updated
+  - NPC level added (1)
+  - coordinates: 1 spawn point added in Townlong Steppes
+  - coordinates: 1 spawn point added in Dread Wastes
+
 0.2.1764
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 201 NPCs, 10 objects
 
@@ -220,8 +227,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,249 NPCs, 112 objects
 - npc 73895 - Supply Worker - updated
   - NPC level added (88)
-
-0.2.1754
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,248 NPCs, 112 objects
-- npc 65866 - Golden Lotus Defender - updated
-  - coordinates: 6 spawn points added in Vale of Eternal Blossoms
