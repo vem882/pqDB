@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1760
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,252 NPCs, 112 objects
+- npc 73347 - Captain Huan - updated
+  - NPC title added (Celestial Guard)
+
 0.2.1759
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 199 NPCs, 10 objects
 
@@ -224,8 +229,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,244 NPCs, 112 objects
 - object 223099 - Moss-Covered Chest - updated
   - coordinates: 2 spawn points added in Timeless Isle
-
-0.2.1749
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,244 NPCs, 111 objects
-- npc 73710 - Baine Bloodhoof - updated
-  - NPC title added (High Chieftain)
