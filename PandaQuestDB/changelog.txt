@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1761
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,253 NPCs, 112 objects
+- npc 68255 - Dippy - updated
+  - NPC level added (92)
+
 0.2.1760
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,252 NPCs, 112 objects
 - npc 73347 - Captain Huan - updated
@@ -224,8 +229,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,245 NPCs, 112 objects
 - npc 68228 - Echo of Hatred - updated
   - NPC level added (90)
-
-0.2.1750
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,244 NPCs, 112 objects
-- object 223099 - Moss-Covered Chest - updated
-  - coordinates: 2 spawn points added in Timeless Isle
