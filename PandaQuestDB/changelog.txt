@@ -2,6 +2,11 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1763
+- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,254 NPCs, 112 objects
+- npc 68088 - Garrosh Hellscream - updated
+  - NPC title added (Warchief)
+
 0.2.1762
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 200 NPCs, 10 objects
 
@@ -222,8 +227,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,247 NPCs, 112 objects
 - npc 73674 - Blizzix Sparkshiv - updated
   - NPC title added (Raid Finder Vendor)
-
-0.2.1752
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,246 NPCs, 112 objects
-- npc 246246 - Shadowmaster Sydow - updated
-  - NPC level added (90)
