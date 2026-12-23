@@ -86604,6 +86604,7 @@ ns.Overrides.wowhead = {
         [68081] = {subName = "The Frozen Sage"},
         [68084] = {subName = "Regent Lord of Quel'Thalas"},
         [68086] = {subName = "Kirin Tor"},
+        [68088] = {subName = "Warchief"},
         [68095] = {maxLevel = 90, minLevel = 90},
         [68096] = {maxLevel = 90, minLevel = 90},
         [68098] = {maxLevel = 90, minLevel = 90},
