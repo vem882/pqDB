@@ -16964,6 +16964,9 @@ ns.PQ_ADVISOR = {
         [11443] = {
             {kind = "zone", n = 0, score = 0.05, x = 0, y = 0, zone = "quest guide"},
         },
+        [11446] = {
+            {kind = "zone", n = 0, score = 0.05, x = 0, y = 0, zone = "quest guide"},
+        },
         [11448] = {
             {kind = "zone", n = 0, score = 0.05, x = 0, y = 0, zone = "quest guide"},
         },
