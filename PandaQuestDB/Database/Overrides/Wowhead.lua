@@ -87963,6 +87963,7 @@ ns.Overrides.wowhead = {
         [73962] = {subName = "High Priestess of Elune"},
         [74003] = {maxLevel = 85, minLevel = 85},
         [74010] = {subName = "Flexible Vendor"},
+        [74012] = {subName = "Raid Vendor"},
         [74019] = {subName = "Heroic Vendor"},
         [74020] = {subName = "Raid Finder Vendor"},
         [74021] = {subName = "Raid Vendor"},
