@@ -2,6 +2,9 @@
 - Include distinct datasets for MoP Classic, Classic Era, TBC Anniversary and WoW Forever.
 Older data syncs: see each version's GitHub release notes and https://pd.zroot.it/changelog
 
+0.2.1772
+- database - Classic Era: data from the PandaQuest portal: 3,685 quests, 202 NPCs, 10 objects
+
 0.2.1771
 - database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,260 NPCs, 112 objects
 - npc 68159 - Fire Head - updated
@@ -47,8 +50,3 @@ Older data syncs: see each version's GitHub release notes and https://pd.zroot.i
 
 0.2.1762
 - database - Classic Era: data from the PandaQuest portal: 3,685 quests, 200 NPCs, 10 objects
-
-0.2.1761
-- database - Wowhead data as the PandaQuest portal read it: 8,261 quests, 4,253 NPCs, 112 objects
-- npc 68255 - Dippy - updated
-  - NPC level added (92)
